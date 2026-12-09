@@ -6,8 +6,9 @@ plugins {
 static def getDate() { return new Date().format('yyyyMMdd') }
 
 def getVersionName = {
-    // Show clean "Evara Launcher v3.1" style version names.
+    // Show clean "Evara Launcher v1.0" style version names.
     String semVer = "1.0.0"
+    String versionSuffix = project.findProperty("versionSuffix") ?: ""
     
     // Try to get a git tag for the full version
     ByteArrayOutputStream TAG = new ByteArrayOutputStream()
@@ -28,7 +29,7 @@ def getVersionName = {
         }
     }
     
-    return "v" + semVer
+    return "v" + semVer + versionSuffix
 }
 
 def getCFApiKey = {

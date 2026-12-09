@@ -375,7 +375,7 @@ public class ModItemAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
             chip.setGravity(android.view.Gravity.CENTER);
             chip.setIncludeFontPadding(false);
             chip.setTextSize(8f);
-            chip.setTextColor(android.graphics.Color.parseColor("#A3A6B0"));
+            chip.setTextColor(android.graphics.Color.parseColor("#a6a6a6"));
             chip.setBackgroundResource(R.drawable.sf_tag_chip);
             chip.setTypeface(android.graphics.Typeface.MONOSPACE);
             int padH = (int) (6 * d);
@@ -584,12 +584,12 @@ public class ModItemAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
             String modId = item.id;
             boolean isLiked = mLikedPrefs.getBoolean(modId, false);
             mLikeButton.setImageResource(isLiked ? R.drawable.ic_heart_filled : R.drawable.ic_heart_outline);
-            mLikeButton.setColorFilter(isLiked ? Color.parseColor("#FF2D55") : Color.parseColor("#7C7C88"));
+            mLikeButton.setColorFilter(isLiked ? Color.parseColor("#5d5d5d") : Color.parseColor("#7d7d7d"));
             mLikeButton.setOnClickListener(v -> {
                 boolean nowLiked = !mLikedPrefs.getBoolean(modId, false);
                 mLikedPrefs.edit().putBoolean(modId, nowLiked).apply();
                 mLikeButton.setImageResource(nowLiked ? R.drawable.ic_heart_filled : R.drawable.ic_heart_outline);
-                mLikeButton.setColorFilter(nowLiked ? Color.parseColor("#FF2D55") : Color.parseColor("#7C7C88"));
+                mLikeButton.setColorFilter(nowLiked ? Color.parseColor("#5d5d5d") : Color.parseColor("#7d7d7d"));
                 if (nowLiked) {
                     v.animate().cancel();
                     v.setScaleX(0.7f); v.setScaleY(0.7f);
@@ -632,17 +632,17 @@ public class ModItemAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
                     mInstallButton.setVisibility(View.GONE);
                     mInstallStatePill.setVisibility(View.VISIBLE);
                     mInstallStatePill.setBackgroundResource(R.drawable.bg_cs_installed_pill);
-                    mInstallStateIcon.setColorFilter(Color.parseColor("#E6E9EF"));
+                    mInstallStateIcon.setColorFilter(Color.parseColor("#e9e9e9"));
                     mInstallStateText.setText(installedLabel(info, false));
-                    mInstallStateText.setTextColor(Color.parseColor("#D2D6DE"));
+                    mInstallStateText.setTextColor(Color.parseColor("#d6d6d6"));
                     break;
                 case InstalledContentTracker.STATE_INSTALLED_NEWER:
                     mInstallButton.setVisibility(View.GONE);
                     mInstallStatePill.setVisibility(View.VISIBLE);
                     mInstallStatePill.setBackgroundResource(R.drawable.bg_cs_installed_pill);
-                    mInstallStateIcon.setColorFilter(Color.parseColor("#E6E9EF"));
+                    mInstallStateIcon.setColorFilter(Color.parseColor("#e9e9e9"));
                     mInstallStateText.setText(installedLabel(info, true));
-                    mInstallStateText.setTextColor(Color.parseColor("#D2D6DE"));
+                    mInstallStateText.setTextColor(Color.parseColor("#d6d6d6"));
                     break;
                 case InstalledContentTracker.STATE_UPDATE_AVAILABLE:
                     // The old card displayed UPDATE and INSTALL controls together,
@@ -663,9 +663,9 @@ public class ModItemAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
                                 .hasJarMatchingTitle(mInstallContentDir, item.title)) {
                         mInstallStatePill.setVisibility(View.VISIBLE);
                         mInstallStatePill.setBackgroundResource(R.drawable.bg_cs_installed_pill);
-                        mInstallStateIcon.setColorFilter(Color.parseColor("#FFC46B"));
+                        mInstallStateIcon.setColorFilter(Color.parseColor("#cacaca"));
                         mInstallStateText.setText("IN FOLDER");
-                        mInstallStateText.setTextColor(Color.parseColor("#F5D9A8"));
+                        mInstallStateText.setTextColor(Color.parseColor("#dbdbdb"));
                         showInstallAction(false);
                         break;
                     }

@@ -25,7 +25,7 @@
             android:layout_height="@dimen/lh_dock_icon_inner"
             android:layout_gravity="center"
             android:src="@drawable/ic_menu_home"
-            app:tint="#FFFFFF"
+            app:tint="#ffffff"
             android:contentDescription="Home" />
         </FrameLayout>
 
@@ -42,7 +42,7 @@
             android:layout_height="@dimen/lh_dock_icon_inner"
             android:layout_gravity="center"
             android:src="@drawable/ic_mouse_pointer"
-            app:tint="#C7C1DA"
+            app:tint="#c4c4c4"
             android:contentDescription="Cursor" />
         </FrameLayout>
 
@@ -59,7 +59,7 @@
             android:layout_height="@dimen/lh_dock_icon_inner"
             android:layout_gravity="center"
             android:src="@drawable/ic_menu_custom_controls"
-            app:tint="#C7C1DA"
+            app:tint="#c4c4c4"
             android:contentDescription="Controls" />
         </FrameLayout>
 
@@ -76,7 +76,7 @@
             android:layout_height="@dimen/lh_dock_icon_inner"
             android:layout_gravity="center"
             android:src="@drawable/ic_info"
-            app:tint="#C7C1DA"
+            app:tint="#c4c4c4"
             android:contentDescription="About" />
         </FrameLayout>
 
@@ -93,7 +93,7 @@
             android:layout_height="@dimen/lh_dock_icon_inner"
             android:layout_gravity="center"
             android:src="@drawable/ic_menu_settings"
-            app:tint="#C7C1DA"
+            app:tint="#c4c4c4"
             android:contentDescription="Settings" />
         </FrameLayout>
     </LinearLayout>

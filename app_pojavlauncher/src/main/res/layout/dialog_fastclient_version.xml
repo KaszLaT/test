@@ -12,7 +12,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="🚀  Select FastClient Version"
-        android:textColor="#FFFFFF"
+        android:textColor="#ffffff"
         android:textSize="@dimen/_14ssp"
         android:textStyle="bold"
         android:layout_marginBottom="@dimen/_16sdp" />
@@ -20,7 +20,7 @@
     <View
         android:layout_width="match_parent"
         android:layout_height="1dp"
-        android:background="#2A2A2A"
+        android:background="#2a2a2a"
         android:layout_marginBottom="@dimen/_12sdp" />
 
     <RadioGroup
@@ -34,10 +34,10 @@
             android:layout_width="match_parent"
             android:layout_height="@dimen/_44sdp"
             android:text="FastClient  v1.6.2   [LATEST]"
-            android:textColor="#FFFFFF"
+            android:textColor="#ffffff"
             android:textSize="@dimen/_12ssp"
             android:checked="true"
-            android:buttonTint="#FFFFFF"
+            android:buttonTint="#ffffff"
             android:paddingStart="@dimen/_10sdp"
             android:background="@drawable/bg_version_item_selected"
             android:layout_marginBottom="6dp" />
@@ -47,9 +47,9 @@
             android:layout_width="match_parent"
             android:layout_height="@dimen/_44sdp"
             android:text="FastClient  v1.6.1"
-            android:textColor="#DADDE5"
+            android:textColor="#dddddd"
             android:textSize="@dimen/_12ssp"
-            android:buttonTint="#FFFFFF"
+            android:buttonTint="#ffffff"
             android:paddingStart="@dimen/_10sdp"
             android:background="@drawable/bg_version_item_normal"
             android:layout_marginBottom="6dp" />
@@ -59,9 +59,9 @@
             android:layout_width="match_parent"
             android:layout_height="@dimen/_44sdp"
             android:text="FastClient  v1.6.0"
-            android:textColor="#DADDE5"
+            android:textColor="#dddddd"
             android:textSize="@dimen/_12ssp"
-            android:buttonTint="#FFFFFF"
+            android:buttonTint="#ffffff"
             android:paddingStart="@dimen/_10sdp"
             android:background="@drawable/bg_version_item_normal"
             android:layout_marginBottom="6dp" />
@@ -71,9 +71,9 @@
             android:layout_width="match_parent"
             android:layout_height="@dimen/_44sdp"
             android:text="FastClient  v1.5.9"
-            android:textColor="#DADDE5"
+            android:textColor="#dddddd"
             android:textSize="@dimen/_12ssp"
-            android:buttonTint="#FFFFFF"
+            android:buttonTint="#ffffff"
             android:paddingStart="@dimen/_10sdp"
             android:background="@drawable/bg_version_item_normal" />
 
@@ -82,7 +82,7 @@
     <View
         android:layout_width="match_parent"
         android:layout_height="1dp"
-        android:background="#2A2A2A"
+        android:background="#2a2a2a"
         android:layout_marginTop="@dimen/_16sdp"
         android:layout_marginBottom="@dimen/_14sdp" />
 
@@ -97,7 +97,7 @@
             android:layout_width="wrap_content"
             android:layout_height="@dimen/_38sdp"
             android:text="CANCEL"
-            android:textColor="#7C7C88"
+            android:textColor="#7d7d7d"
             android:textSize="@dimen/_12ssp"
             android:textStyle="bold"
             android:gravity="center"

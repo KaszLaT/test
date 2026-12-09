@@ -44,7 +44,7 @@
             android:fontFamily="sans-serif-medium"
             android:letterSpacing="0.18"
             android:text="FREE  ·  ELY.BY"
-            android:textColor="#8A909C"
+            android:textColor="#909090"
             android:textSize="9sp" />
 
         <TextView
@@ -53,7 +53,7 @@
             android:layout_marginTop="4dp"
             android:fontFamily="sans-serif-medium"
             android:text="Sign in"
-            android:textColor="#F4F6F9"
+            android:textColor="#f6f6f6"
             android:textSize="22sp" />
 
         <TextView
@@ -62,7 +62,7 @@
             android:layout_marginTop="6dp"
             android:lineSpacingMultiplier="1.2"
             android:text="A free account with your own skin and cape, accepted on ely-enabled servers."
-            android:textColor="#8A909C"
+            android:textColor="#909090"
             android:textSize="11sp" />
 
         <LinearLayout
@@ -86,7 +86,7 @@
             android:layout_height="wrap_content"
             android:fontFamily="monospace"
             android:text="NO ACCOUNT YET?"
-            android:textColor="#5C6068"
+            android:textColor="#606060"
             android:textSize="9sp" />
 
         <TextView
@@ -99,7 +99,7 @@
             android:gravity="center"
             android:letterSpacing="0.06"
             android:text="CREATE FREE ACCOUNT  ↗"
-            android:textColor="#E6E9EF"
+            android:textColor="#e9e9e9"
             android:textSize="11sp" />
     </LinearLayout>
 
@@ -139,7 +139,7 @@
                         android:fontFamily="sans-serif-medium"
                         android:letterSpacing="0.16"
                         android:text="CREDENTIALS"
-                        android:textColor="#8A909C"
+                        android:textColor="#909090"
                         android:textSize="9.5sp" />
 
                     <View
@@ -147,7 +147,7 @@
                         android:layout_height="1dp"
                         android:layout_marginStart="12dp"
                         android:layout_weight="1"
-                        android:background="#2B2F38" />
+                        android:background="#2f2f2f" />
 
                     <TextView
                         android:layout_width="wrap_content"
@@ -158,7 +158,7 @@
                         android:gravity="center"
                         android:paddingHorizontal="7dp"
                         android:text="TLS"
-                        android:textColor="#8A909C"
+                        android:textColor="#909090"
                         android:textSize="8.5sp" />
                 </LinearLayout>
 
@@ -180,7 +180,7 @@
                         android:layout_height="wrap_content"
                         android:fontFamily="monospace"
                         android:text="@"
-                        android:textColor="#5C6068"
+                        android:textColor="#606060"
                         android:textSize="14sp" />
 
                     <EditText
@@ -195,8 +195,8 @@
                         android:importantForAutofill="no"
                         android:inputType="textEmailAddress"
                         android:maxLines="1"
-                        android:textColor="#F4F6F9"
-                        android:textColorHint="#4F5460"
+                        android:textColor="#f6f6f6"
+                        android:textColorHint="#545454"
                         android:textSize="14sp" />
                 </LinearLayout>
 
@@ -218,7 +218,7 @@
                         android:layout_height="wrap_content"
                         android:fontFamily="monospace"
                         android:text="*"
-                        android:textColor="#5C6068"
+                        android:textColor="#606060"
                         android:textSize="14sp" />
 
                     <EditText
@@ -233,8 +233,8 @@
                         android:importantForAutofill="no"
                         android:inputType="textPassword"
                         android:maxLines="1"
-                        android:textColor="#F4F6F9"
-                        android:textColorHint="#4F5460"
+                        android:textColor="#f6f6f6"
+                        android:textColorHint="#545454"
                         android:textSize="14sp" />
                 </LinearLayout>
 
@@ -244,7 +244,7 @@
                     android:layout_marginTop="8dp"
                     android:fontFamily="monospace"
                     android:text="// 2FA enabled? append :code to your password (e.g. secret:123456)"
-                    android:textColor="#5C6068"
+                    android:textColor="#606060"
                     android:textSize="9.5sp" />
 
                 <TextView
@@ -257,7 +257,7 @@
                     android:gravity="center"
                     android:letterSpacing="0.1"
                     android:text="LOGIN"
-                    android:textColor="#141519"
+                    android:textColor="#151515"
                     android:textSize="13sp" />
             </LinearLayout>
         </FrameLayout>

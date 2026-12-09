@@ -30,7 +30,7 @@
             android:contentDescription="@string/global_back"
             android:padding="10dp"
             android:src="@drawable/ic_chevron_left"
-            app:tint="#EAECEF" />
+            app:tint="#ececec" />
 
         <FrameLayout
             android:layout_width="34dp"
@@ -43,7 +43,7 @@
                 android:layout_gravity="center"
                 android:contentDescription="@null"
                 android:src="@drawable/ic_folder"
-                app:tint="#E6E8EE" />
+                app:tint="#e8e8e8" />
         </FrameLayout>
 
         <LinearLayout
@@ -58,7 +58,7 @@
                 android:layout_height="wrap_content"
                 android:letterSpacing="0.2"
                 android:text="PROFILE"
-                android:textColor="#7C828E"
+                android:textColor="#828282"
                 android:textSize="7.5sp"
                 android:textStyle="bold" />
 
@@ -69,7 +69,7 @@
                 android:ellipsize="end"
                 android:maxLines="1"
                 android:text="@string/mcl_button_manage_mods"
-                android:textColor="#FFFFFF"
+                android:textColor="#ffffff"
                 android:textSize="14.5sp"
                 android:textStyle="bold" />
         </LinearLayout>
@@ -83,7 +83,7 @@
             android:contentDescription="@string/global_add"
             android:padding="9dp"
             android:src="@drawable/ic_add"
-            app:tint="#14151A" />
+            app:tint="#151515" />
     </LinearLayout>
 
     <!-- ── MOD LIST (cascade entrance) ─────────────────────────────── -->
@@ -121,7 +121,7 @@
                 android:layout_gravity="center"
                 android:contentDescription="@null"
                 android:src="@drawable/ic_folder"
-                app:tint="#7C828E" />
+                app:tint="#828282" />
         </FrameLayout>
 
         <TextView
@@ -130,7 +130,7 @@
             android:layout_marginTop="14dp"
             android:gravity="center"
             android:text="@string/manage_mods_empty"
-            android:textColor="#9AA0AE"
+            android:textColor="#a0a0a0"
             android:textSize="12.5sp"
             android:textStyle="bold" />
 
@@ -140,7 +140,7 @@
             android:layout_marginTop="5dp"
             android:gravity="center"
             android:text="Tap the + button to browse and install mods."
-            android:textColor="#5C6070"
+            android:textColor="#606060"
             android:textSize="10.5sp" />
     </LinearLayout>
 

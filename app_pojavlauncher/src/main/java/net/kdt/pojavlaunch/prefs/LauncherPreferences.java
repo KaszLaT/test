@@ -85,10 +85,13 @@ public class LauncherPreferences {
 
     public static boolean PREF_MOUSE_GRAB_FORCE = false;
 
+    public static boolean PREF_DISCORD_RPC_ENABLED = false;
+    public static String PREF_DISCORD_RPC_TOKEN = "";
+
     public static String PREF_CUSTOM_CURSOR_PATH = null;
     public static boolean PREF_CUSTOM_CURSOR_ENABLED = false;
     public static int PREF_CUSTOM_CURSOR_GLOW_RADIUS = 0;
-    public static int PREF_CUSTOM_CURSOR_GLOW_COLOR = Color.parseColor("#A6FF3D");
+    public static int PREF_CUSTOM_CURSOR_GLOW_COLOR = Color.parseColor("#dedede");
     public static float PREF_CUSTOM_CURSOR_SCALE = 100f; // stored as percentage (25 to 300)
     public static float PREF_CUSTOM_CURSOR_OPACITY = 1f; // stored as float (0.0 to 1.0)
 
@@ -98,7 +101,7 @@ public class LauncherPreferences {
         boolean isDevicePowerful = isDevicePowerful(ctx);
 
         if (DEFAULT_PREF == null) {
-            DEFAULT_PREF = ctx.getSharedPreferences("cslauncher_settings", Context.MODE_PRIVATE);
+            DEFAULT_PREF = ctx.getSharedPreferences("evara_settings", Context.MODE_PRIVATE);
         }
 
         // The launcher and the game are two processes with two independent copies of this file.
@@ -161,6 +164,8 @@ public class LauncherPreferences {
         PREF_FORCE_ENABLE_TOUCHCONTROLLER = DEFAULT_PREF.getBoolean("forceEnableTouchController", false);
         PREF_TOUCHCONTROLLER_VIBRATE_LENGTH = DEFAULT_PREF.getInt("touchControllerVibrateLength", 100);
         PREF_MOUSE_GRAB_FORCE = DEFAULT_PREF.getBoolean("always_grab_mouse", false);
+        PREF_DISCORD_RPC_ENABLED = DEFAULT_PREF.getBoolean("discord_rpc_enabled", false);
+        PREF_DISCORD_RPC_TOKEN = DEFAULT_PREF.getString("discord_rpc_token", "");
  
         String argLwjglLibname = "-Dorg.lwjgl.opengl.libname=";
         for (String arg : JREUtils.parseJavaArguments(PREF_CUSTOM_JAVA_ARGS)) {
@@ -184,7 +189,7 @@ public class LauncherPreferences {
         PREF_CUSTOM_CURSOR_PATH = DEFAULT_PREF.getString("custom_cursor_path", null);
         PREF_CUSTOM_CURSOR_ENABLED = DEFAULT_PREF.getBoolean("custom_cursor_enabled", false);
         PREF_CUSTOM_CURSOR_GLOW_RADIUS = DEFAULT_PREF.getInt("custom_cursor_glow_radius", 0);
-        PREF_CUSTOM_CURSOR_GLOW_COLOR = DEFAULT_PREF.getInt("custom_cursor_glow_color", Color.parseColor("#A6FF3D"));
+        PREF_CUSTOM_CURSOR_GLOW_COLOR = DEFAULT_PREF.getInt("custom_cursor_glow_color", Color.parseColor("#dedede"));
         PREF_CUSTOM_CURSOR_SCALE = DEFAULT_PREF.getFloat("custom_cursor_scale", 100f);
         PREF_CUSTOM_CURSOR_OPACITY = DEFAULT_PREF.getInt("custom_cursor_opacity", 100) / 100f;
         try {

@@ -30,7 +30,7 @@
             android:fontFamily="sans-serif-medium"
             android:letterSpacing="0.18"
             android:text="GAME MENU"
-            android:textColor="#8A909C"
+            android:textColor="#909090"
             android:textSize="9.5sp" />
 
         <TextView
@@ -42,7 +42,7 @@
             android:gravity="center"
             android:paddingHorizontal="8dp"
             android:text="SWIPE ›"
-            android:textColor="#5C6068"
+            android:textColor="#606060"
             android:textSize="9sp" />
     </LinearLayout>
 
@@ -55,7 +55,7 @@
         android:fontFamily="sans-serif-medium"
         android:maxLines="1"
         android:text="Profile"
-        android:textColor="#F4F6F9"
+        android:textColor="#f6f6f6"
         android:textSize="17sp" />
 
     <TextView
@@ -67,12 +67,12 @@
         android:fontFamily="monospace"
         android:maxLines="1"
         android:text="1.21"
-        android:textColor="#8A909C"
+        android:textColor="#909090"
         android:textSize="10.5sp" />
 
     <View
         android:layout_width="match_parent"
         android:layout_height="1dp"
         android:layout_marginTop="12dp"
-        android:background="#2B2F38" />
+        android:background="#2f2f2f" />
 </LinearLayout>

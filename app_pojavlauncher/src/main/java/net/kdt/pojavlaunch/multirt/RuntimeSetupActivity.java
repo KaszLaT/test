@@ -172,7 +172,7 @@ public class RuntimeSetupActivity extends BaseActivity {
 
             if (r.installed) {
                 r.meta.setText(arch + "  ·  already on this phone");
-                setChip(r, getString(R.string.rw_installed), R.drawable.rt_chip_light, 0xFF141519);
+                setChip(r, getString(R.string.rw_installed), R.drawable.rt_chip_light, 0xFF151515);
                 r.root.setAlpha(0.62f);
                 r.check.setSelected(true);
                 r.check.setAlpha(0.6f);
@@ -180,7 +180,7 @@ public class RuntimeSetupActivity extends BaseActivity {
                 r.meta.setText(arch + "  ·  ~" + SIZE_ESTIMATE_MB[i] + " MB");
                 boolean recommended = r.major == 17 || r.major == 21;
                 r.selected = recommended;
-                if (recommended) setChip(r, getString(R.string.rw_recommended), R.drawable.rt_chip, 0xFFC9CED8);
+                if (recommended) setChip(r, getString(R.string.rw_recommended), R.drawable.rt_chip, 0xFFCECECE);
                 applySelection(r, false);
                 r.root.setOnClickListener(v -> {
                     v.performHapticFeedback(android.view.HapticFeedbackConstants.VIRTUAL_KEY);
@@ -285,7 +285,7 @@ public class RuntimeSetupActivity extends BaseActivity {
                 r.state = ST_QUEUED;
                 r.root.setSelected(false);
                 r.check.setVisibility(View.INVISIBLE);
-                setChip(r, getString(R.string.rw_queued), R.drawable.rt_chip, 0xFFC9CED8);
+                setChip(r, getString(R.string.rw_queued), R.drawable.rt_chip, 0xFFCECECE);
                 r.liveRow.setAlpha(0f);
                 r.liveRow.setVisibility(View.VISIBLE);
                 r.liveRow.animate().alpha(1f).setStartDelay(120).setDuration(260).start();
@@ -360,7 +360,7 @@ public class RuntimeSetupActivity extends BaseActivity {
             pool.execute(() -> {
                 runOnUiThreadSafe(() -> {
                     row.state = ST_DOWNLOADING;
-                    setChip(row, getString(R.string.rw_downloading), R.drawable.rt_chip_light, 0xFF141519);
+                    setChip(row, getString(R.string.rw_downloading), R.drawable.rt_chip_light, 0xFF151515);
                     mOverallStep.setText("Downloading Java " + row.major);
                     mStatusLine.setText(R.string.rs_stats_preparing);
                 });
@@ -371,7 +371,7 @@ public class RuntimeSetupActivity extends BaseActivity {
                     runOnUiThreadSafe(() -> {
                         setBar(row, 100, true);
                         row.stateText.setText("100%");
-                        setChip(row, "READY", R.drawable.rt_chip, 0xFFC9CED8);
+                        setChip(row, "READY", R.drawable.rt_chip, 0xFFCECECE);
                         refreshAggregate();
                     });
                 } catch (RuntimeException e) {
@@ -390,7 +390,7 @@ public class RuntimeSetupActivity extends BaseActivity {
             if (row.state != ST_VERIFIED || row.archive == null) continue;
             runOnUiThreadSafe(() -> {
                 row.state = ST_INSTALLING;
-                setChip(row, "INSTALLING", R.drawable.rt_chip_light, 0xFF141519);
+                setChip(row, "INSTALLING", R.drawable.rt_chip_light, 0xFF151515);
                 mOverallStep.setText(getString(R.string.rs_step_installing, row.major));
                 mStatusLine.setText(getString(R.string.rs_stats_installing, row.major));
                 pulse(row.well);
@@ -411,7 +411,7 @@ public class RuntimeSetupActivity extends BaseActivity {
 
     private void markDone(Row row) {
         row.installed = true;
-        setChip(row, getString(R.string.rw_installed), R.drawable.rt_chip_light, 0xFF141519);
+        setChip(row, getString(R.string.rw_installed), R.drawable.rt_chip_light, 0xFF151515);
         row.stateText.setText("Done");
         row.check.setVisibility(View.VISIBLE);
         row.check.setSelected(true);
@@ -422,7 +422,7 @@ public class RuntimeSetupActivity extends BaseActivity {
     }
 
     private void failRow(Row row, String stage) {
-        setChip(row, "FAILED · TAP TO RETRY", R.drawable.rt_chip_warn, 0xFFFFB4B8);
+        setChip(row, "FAILED · TAP TO RETRY", R.drawable.rt_chip_warn, 0xFFC4C4C4);
         row.stateText.setText("!");
         row.root.setOnClickListener(v -> retryRow(row));
         net.kdt.pojavlaunch.Anime.shake(row.root);
@@ -438,7 +438,7 @@ public class RuntimeSetupActivity extends BaseActivity {
         row.archive = null;
         setBar(row, 0, false);
         row.stateText.setText("0%");
-        setChip(row, getString(R.string.rw_downloading), R.drawable.rt_chip_light, 0xFF141519);
+        setChip(row, getString(R.string.rw_downloading), R.drawable.rt_chip_light, 0xFF151515);
         mFinishRow.setVisibility(View.GONE);
         mInstalling = true;
         mInstallButton.setEnabled(false);
@@ -455,7 +455,7 @@ public class RuntimeSetupActivity extends BaseActivity {
                 row.state = ST_INSTALLING;
                 runOnUiThreadSafe(() -> {
                     setBar(row, 100, true);
-                    setChip(row, "INSTALLING", R.drawable.rt_chip_light, 0xFF141519);
+                    setChip(row, "INSTALLING", R.drawable.rt_chip_light, 0xFF151515);
                     mOverallStep.setText(getString(R.string.rs_step_installing, row.major));
                 });
                 NewJREUtil.installRuntimeArchive(row.archive, row.major);

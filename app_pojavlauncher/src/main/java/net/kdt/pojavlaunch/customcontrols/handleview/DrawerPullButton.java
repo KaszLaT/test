@@ -33,7 +33,7 @@ public class DrawerPullButton extends View {
         mDrawable = VectorDrawableCompat.create(getResources(), R.drawable.ic_sharp_settings_24, null);
         if (mDrawable != null) mDrawable.setTint(Color.WHITE);
         setAlpha(0.95f); setClickable(true); setFocusable(true);
-        mBackgroundPaint.setColor(0xFF1F212B);
+        mBackgroundPaint.setColor(0xFF212121);
         loadImage();
     }
 

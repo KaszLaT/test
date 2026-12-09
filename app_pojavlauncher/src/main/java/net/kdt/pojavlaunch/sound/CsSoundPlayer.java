@@ -32,7 +32,7 @@ public final class CsSoundPlayer {
 
     private CsSoundPlayer() { /* no instances */ }
 
-    /** Play the CS Launcher Plus welcome chime, if the sound file is bundled. */
+    /** Play the Evara Launcher welcome chime, if the sound file is bundled. */
     public static void playWelcome(Context ctx) {
         try {
             int id = welcomeId(ctx);

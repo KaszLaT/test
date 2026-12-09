@@ -55,7 +55,7 @@
             android:ellipsize="end"
             android:maxLines="1"
             android:text="PlantMC"
-            android:textColor="#FFFFFF"
+            android:textColor="#ffffff"
             android:textSize="18sp"
             android:textStyle="bold" />
 
@@ -68,7 +68,7 @@
             android:ellipsize="end"
             android:maxLines="1"
             android:text="play.plantmc.fun:25627"
-            android:textColor="#8B95A3"
+            android:textColor="#949494"
             android:textSize="11sp" />
 
         <TextView
@@ -78,7 +78,7 @@
             android:layout_marginHorizontal="16dp"
             android:layout_marginTop="12dp"
             android:text="Play now, or just save it to your list?"
-            android:textColor="#D7DCE4"
+            android:textColor="#dcdcdc"
             android:textSize="13sp" />
 
         <LinearLayout
@@ -95,7 +95,7 @@
                 android:background="@drawable/bg_dialog_ghost_btn"
                 android:gravity="center"
                 android:text="SAVE"
-                android:textColor="#E7EAF0"
+                android:textColor="#eaeaea"
                 android:textSize="12sp"
                 android:textStyle="bold" />
 
@@ -109,7 +109,7 @@
                 android:elevation="2dp"
                 android:gravity="center"
                 android:text="PLAY"
-                android:textColor="#07130B"
+                android:textColor="#101010"
                 android:textSize="12sp"
                 android:textStyle="bold" />
         </LinearLayout>
@@ -123,7 +123,7 @@
             android:background="@drawable/bg_featured_discord"
             android:gravity="center"
             android:text="JOIN DISCORD"
-            android:textColor="#FFFFFF"
+            android:textColor="#ffffff"
             android:textSize="12sp"
             android:textStyle="bold"
             tools:visibility="visible" />

@@ -2,7 +2,7 @@
 <!-- ════════════════════════════════════════════════════════════════
      CS GLASS DIALOG — premium popup surface (item-4).
      Controller-page master recipe: obsidian graphite gradient @135°,
-     unified 20dp radius, hairline #2D2D35 stroke. Alpha kept at 95%
+     unified 20dp radius, hairline #2e2e2e stroke. Alpha kept at 95%
      so the dimmed launcher faintly reads through (glass feel) while
      legibility stays perfect on any content behind.
      ════════════════════════════════════════════════════════════════ -->
@@ -11,7 +11,7 @@
     <corners android:radius="20dp" />
     <gradient
         android:angle="135"
-        android:startColor="#F21B1B22"
-        android:endColor="#F2131318" />
-    <stroke android:width="0.75dp" android:color="#2D2D35" />
+        android:startColor="#f21c1c1c"
+        android:endColor="#f2131313" />
+    <stroke android:width="0.75dp" android:color="#2e2e2e" />
 </shape>

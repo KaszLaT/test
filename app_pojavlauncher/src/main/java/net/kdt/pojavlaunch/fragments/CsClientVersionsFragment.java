@@ -19,7 +19,7 @@ import net.kdt.pojavlaunch.csclient.CsClientSelection;
 import java.util.List;
 
 /**
- * CS Client — version picker (Aurora design, CS Launcher Plus V1.0).
+ * Evara Client — version picker (Aurora design, Evara Launcher V1.0).
  *
  * <p>Hero brand card + version cards that cascade in with the shared
  * {@code aur_cascade} layout animation; each card uses the new
@@ -76,7 +76,7 @@ public class CsClientVersionsFragment extends Fragment {
                     if (!isAdded()) return;
                     load.setVisibility(View.GONE);
                     Toast.makeText(requireContext(),
-                            "Could not load bundled CS Client versions", Toast.LENGTH_LONG).show();
+                            "Could not load bundled Evara Client versions", Toast.LENGTH_LONG).show();
                 });
             }
         });
@@ -98,7 +98,7 @@ public class CsClientVersionsFragment extends Fragment {
         TextView badge = new TextView(requireContext());
         badge.setBackgroundResource(R.drawable.csc_medallion);
         badge.setGravity(android.view.Gravity.CENTER);
-        badge.setTextColor(0xFFE6E9EF);
+        badge.setTextColor(0xFFE9E9E9);
         badge.setTextSize(15f);
         badge.setTypeface(null, 1);
         badge.setIncludeFontPadding(false);
@@ -115,9 +115,9 @@ public class CsClientVersionsFragment extends Fragment {
         text.setOrientation(LinearLayout.VERTICAL);
         text.setLayoutParams(new LinearLayout.LayoutParams(0, -2, 1f));
 
-        TextView tag = t("MINECRAFT  •  FABRIC  •  VERIFIED", 7, 0xFF9AA0AC, true);
-        TextView title = t("Minecraft " + mc, 17, 0xFFF4F6F9, true);
-        TextView sub = t("CS Client " + e.build + " • bundled & verified", 9, 0xFF8A909C, false);
+        TextView tag = t("MINECRAFT  •  FABRIC  •  VERIFIED", 7, 0xFFA0A0A0, true);
+        TextView title = t("Minecraft " + mc, 17, 0xFFF6F6F6, true);
+        TextView sub = t("Evara Client " + e.build + " • bundled & verified", 9, 0xFF909090, false);
         LinearLayout.LayoutParams subLp = new LinearLayout.LayoutParams(-2, -2);
         subLp.topMargin = dp(2);
         text.addView(tag);
@@ -133,7 +133,7 @@ public class CsClientVersionsFragment extends Fragment {
         chev.setText("›");
         chev.setTextSize(26f);
         chev.setGravity(android.view.Gravity.CENTER);
-        chev.setTextColor(0xFF8A8F99);
+        chev.setTextColor(0xFF8F8F8F);
         chev.setIncludeFontPadding(false);
         LinearLayout.LayoutParams cp = new LinearLayout.LayoutParams(dp(28), dp(40));
         chev.setLayoutParams(cp);

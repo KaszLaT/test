@@ -37,7 +37,7 @@
                 android:layout_gravity="center"
                 android:fontFamily="monospace"
                 android:text="J"
-                android:textColor="#F4F6F9"
+                android:textColor="#f6f6f6"
                 android:textSize="17sp"
                 android:textStyle="bold" />
         </FrameLayout>
@@ -56,7 +56,7 @@
                 android:fontFamily="sans-serif-medium"
                 android:letterSpacing="0.16"
                 android:text="SELECT"
-                android:textColor="#8A909C"
+                android:textColor="#909090"
                 android:textSize="9.5sp" />
 
             <TextView
@@ -66,7 +66,7 @@
                 android:layout_marginTop="1dp"
                 android:fontFamily="sans-serif-medium"
                 android:text="Java runtime"
-                android:textColor="#F4F6F9"
+                android:textColor="#f6f6f6"
                 android:textSize="17sp" />
 
             <TextView
@@ -75,7 +75,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="2dp"
                 android:text="Which JVM launches this profile"
-                android:textColor="#9AA0AC"
+                android:textColor="#a0a0a0"
                 android:textSize="11.5sp" />
         </LinearLayout>
 
@@ -89,14 +89,14 @@
             android:text="ESC"
             android:fontFamily="sans-serif-medium"
             android:letterSpacing="0.08"
-            android:textColor="#C9CED8"
+            android:textColor="#cecece"
             android:textSize="10sp" />
     </LinearLayout>
 
     <View
         android:layout_width="match_parent"
         android:layout_height="1dp"
-        android:background="#2B2F38" />
+        android:background="#2f2f2f" />
 
     <!-- rows -->
     <ScrollView
@@ -125,6 +125,6 @@
         android:paddingHorizontal="18dp"
         android:paddingTop="6dp"
         android:text="Tap a row to select — the choice applies when you save the profile."
-        android:textColor="#5C6068"
+        android:textColor="#606060"
         android:textSize="10.5sp" />
 </LinearLayout>

@@ -6,16 +6,16 @@
         <shape android:shape="rectangle">
             <gradient
                 android:angle="90"
-                android:startColor="#F01A1330"
-                android:endColor="#F013101F" />
+                android:startColor="#f0171717"
+                android:endColor="#f0121212" />
             <corners android:radius="22dp" />
-            <stroke android:width="1dp" android:color="#43385F" />
+            <stroke android:width="1dp" android:color="#3d3d3d" />
         </shape>
     </item>
     <!-- top inner sheen -->
     <item android:top="1dp" android:left="1dp" android:right="1dp" android:bottom="40dp">
         <shape android:shape="rectangle">
-            <gradient android:angle="270" android:startColor="#18FFFFFF" android:endColor="#00FFFFFF" />
+            <gradient android:angle="270" android:startColor="#18ffffff" android:endColor="#00ffffff" />
             <corners android:topLeftRadius="21dp" android:topRightRadius="21dp" />
         </shape>
     </item>

@@ -23,7 +23,7 @@
         android:fontFamily="monospace"
         android:gravity="center"
         android:text="17"
-        android:textColor="#E6E9EF"
+        android:textColor="#e9e9e9"
         android:textSize="12sp"
         android:textStyle="bold" />
 
@@ -42,7 +42,7 @@
             android:fontFamily="sans-serif-medium"
             android:maxLines="1"
             android:text="Java 17"
-            android:textColor="#F4F6F9"
+            android:textColor="#f6f6f6"
             android:textSize="14sp" />
 
         <TextView
@@ -54,7 +54,7 @@
             android:fontFamily="monospace"
             android:maxLines="2"
             android:text="jre-17 · aarch64"
-            android:textColor="#8A909C"
+            android:textColor="#909090"
             android:textSize="10.5sp" />
     </LinearLayout>
 
@@ -69,7 +69,7 @@
         android:text="DEFAULT"
         android:fontFamily="sans-serif-medium"
         android:letterSpacing="0.08"
-        android:textColor="#C9CED8"
+        android:textColor="#cecece"
         android:textSize="8.5sp"
         android:visibility="gone" />
 

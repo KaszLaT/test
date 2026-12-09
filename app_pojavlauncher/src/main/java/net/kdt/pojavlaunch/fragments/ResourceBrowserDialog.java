@@ -294,8 +294,8 @@ public final class ResourceBrowserDialog extends DialogFragment {
         boolean packs = mType == TYPE_PACKS;
         mTabPacks.setBackgroundResource(packs ? R.drawable.bg_cs_tab_pill_active : R.drawable.bg_cs_tab_pill_idle);
         mTabShaders.setBackgroundResource(packs ? R.drawable.bg_cs_tab_pill_idle : R.drawable.bg_cs_tab_pill_active);
-        mTabPacks.setTextColor(packs ? 0xFF151518 : 0xFFD0D0D0);
-        mTabShaders.setTextColor(packs ? 0xFFD0D0D0 : 0xFF151518);
+        mTabPacks.setTextColor(packs ? 0xFF151515 : 0xFFD0D0D0);
+        mTabShaders.setTextColor(packs ? 0xFFD0D0D0 : 0xFF151515);
     }
 
     // ───────────────────────── Modrinth catalogue ─────────────────────────
@@ -448,7 +448,7 @@ public final class ResourceBrowserDialog extends DialogFragment {
         try {
             android.content.SharedPreferences p = net.kdt.pojavlaunch.prefs.LauncherPreferences.DEFAULT_PREF;
             if (p == null && getContext() != null) {
-                p = getContext().getSharedPreferences("cslauncher_settings", android.content.Context.MODE_PRIVATE);
+                p = getContext().getSharedPreferences("evara_settings", android.content.Context.MODE_PRIVATE);
             }
             return p != null ? p.getString(
                     net.kdt.pojavlaunch.prefs.LauncherPreferences.PREF_KEY_CURRENT_PROFILE, null) : null;
@@ -502,19 +502,19 @@ public final class ResourceBrowserDialog extends DialogFragment {
                     h.install.setEnabled(false);
                     h.install.setText("INSTALLED");
                     h.install.setBackgroundResource(R.drawable.bg_cs_installed_pill);
-                    h.install.setTextColor(0xFF7BE3A8);
+                    h.install.setTextColor(0xFFC9C9C9);
                     break;
                 case ST_ERROR:
                     h.install.setEnabled(true);
                     h.install.setText("RETRY");
                     h.install.setBackgroundResource(R.drawable.bg_cs_tab_pill_active);
-                    h.install.setTextColor(0xFF151518);
+                    h.install.setTextColor(0xFF151515);
                     break;
                 default:
                     h.install.setEnabled(true);
                     h.install.setText("INSTALL");
                     h.install.setBackgroundResource(R.drawable.bg_cs_tab_pill_active);
-                    h.install.setTextColor(0xFF151518);
+                    h.install.setTextColor(0xFF151515);
             }
         }
 

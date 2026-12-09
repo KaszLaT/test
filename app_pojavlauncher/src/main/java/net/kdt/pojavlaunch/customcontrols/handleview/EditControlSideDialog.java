@@ -528,18 +528,18 @@ public class EditControlSideDialog extends SideDialogView {
 
         if (forcedMessage != null) {
             mCommandStatusView.setText(forcedMessage);
-            mCommandStatusView.setTextColor(0xFFBAC0C8);
+            mCommandStatusView.setTextColor(0xFFBFBFBF);
         } else if (!result.isValid()) {
             mCommandStatusView.setText(ctx.getString(R.string.customctrl_command_error_line,
                     result.errorLine, result.error));
-            mCommandStatusView.setTextColor(0xFFDE9A96);
+            mCommandStatusView.setTextColor(0xFFA8A8A8);
         } else if (result.steps.isEmpty()) {
             mCommandStatusView.setText(R.string.customctrl_command_empty);
-            mCommandStatusView.setTextColor(0xFF868D97);
+            mCommandStatusView.setTextColor(0xFF8C8C8C);
         } else {
             mCommandStatusView.setText(ctx.getString(R.string.customctrl_command_ready,
                     result.steps.size()));
-            mCommandStatusView.setTextColor(0xFFA9C6B4);
+            mCommandStatusView.setTextColor(0xFFBFBFBF);
         }
     }
 
@@ -772,7 +772,7 @@ public class EditControlSideDialog extends SideDialogView {
                     props.bgColor = 0x00000000;
                     props.strokeWidth = 0f;
                 } else {
-                    props.bgColor = mFpsSavedBgColor != 0 ? mFpsSavedBgColor : 0x8C141519;
+                    props.bgColor = mFpsSavedBgColor != 0 ? mFpsSavedBgColor : 0x8C151515;
                 }
                 internalChanges = true;
                 mStrokeWidthSeekbar.setProgress((int) props.strokeWidth * 10);

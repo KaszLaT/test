@@ -235,7 +235,7 @@ public class mcAccountSpinner extends AppCompatSpinner implements AdapterView.On
             if(pos==0){
                 row.setBackgroundResource(R.drawable.acc_row_add);
                 ImageView head=row.findViewById(R.id.account_head);
-                head.setColorFilter(0xFFC9CED8);
+                head.setColorFilter(0xFFCECECE);
             }else{
                 MinecraftAccount acc=source.accountCache.get(source.getItem(pos));
                 boolean active=source.selected(source.getItem(pos));

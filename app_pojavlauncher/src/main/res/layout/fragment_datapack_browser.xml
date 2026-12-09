@@ -34,7 +34,7 @@
                 android:layout_height="17dp"
                 android:src="@drawable/ic_arrow_back"
                 android:contentDescription="@string/cs_back"
-                app:tint="#FFFFFF" />
+                app:tint="#ffffff" />
         </LinearLayout>
 
         <LinearLayout
@@ -48,7 +48,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/cs_datapacks_title"
-                android:textColor="#FFFFFF"
+                android:textColor="#ffffff"
                 android:textSize="16.5sp"
                 android:textStyle="bold" />
 
@@ -58,7 +58,7 @@
                 android:layout_height="wrap_content"
                 android:ellipsize="end"
                 android:maxLines="1"
-                android:textColor="#6B7280"
+                android:textColor="#727272"
                 android:textSize="10.5sp"
                 tools:text="My Survival Base" />
         </LinearLayout>
@@ -70,7 +70,7 @@
             android:gravity="center"
             android:paddingHorizontal="10dp"
             android:background="@drawable/bg_cs_chip"
-            android:textColor="#9CA3AF"
+            android:textColor="#a2a2a2"
             android:textSize="10.5sp"
             android:textStyle="bold"
             android:visibility="gone"
@@ -92,7 +92,7 @@
             android:layout_width="16dp"
             android:layout_height="16dp"
             android:src="@drawable/ic_cs_search"
-            app:tint="#6B7280" />
+            app:tint="#727272" />
 
         <EditText
             android:id="@+id/dpb_search_input"
@@ -105,8 +105,8 @@
             android:imeOptions="actionSearch"
             android:inputType="text"
             android:maxLines="1"
-            android:textColor="#FFFFFF"
-            android:textColorHint="#6B7280"
+            android:textColor="#ffffff"
+            android:textColorHint="#727272"
             android:textSize="13.5sp" />
     </LinearLayout>
 
@@ -135,7 +135,7 @@
                 style="@style/CsSortChip"
                 android:drawablePadding="6dp"
                 android:drawableStart="@drawable/ic_nav_general"
-                android:drawableTint="#9CA3AF"
+                android:drawableTint="#a2a2a2"
                 android:text="@string/cs_dp_version_all" />
         </LinearLayout>
     </HorizontalScrollView>
@@ -153,13 +153,13 @@
         android:id="@+id/dpb_footer_path"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="#F20D0D10"
+        android:background="#f20d0d0d"
         android:ellipsize="end"
         android:gravity="center"
         android:maxLines="1"
         android:paddingVertical="8dp"
         android:paddingHorizontal="14dp"
-        android:textColor="#6B7280"
+        android:textColor="#727272"
         android:textSize="9.5sp"
         tools:text="Installs into: saves/My Survival Base/datapacks" />
 </LinearLayout>

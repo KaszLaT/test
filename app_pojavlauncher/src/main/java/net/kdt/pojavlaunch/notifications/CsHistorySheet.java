@@ -50,8 +50,8 @@ final class CsHistorySheet {
         card.setOrientation(LinearLayout.VERTICAL);
         GradientDrawable bg = new GradientDrawable();
         bg.setCornerRadius(20 * dp);
-        bg.setColor(0xF415121A);
-        bg.setStroke(Math.max(1, (int) dp), 0xFF2B2734);
+        bg.setColor(0xF4131313);
+        bg.setStroke(Math.max(1, (int) dp), 0xFF292929);
         card.setBackground(bg);
         card.setElevation(18 * dp);
         int pad = (int) (16 * dp);
@@ -64,7 +64,7 @@ final class CsHistorySheet {
 
         TextView title = new TextView(activity);
         title.setText("Recent Activity");
-        title.setTextColor(0xFFF2F2F5);
+        title.setTextColor(0xFFF2F2F2);
         title.setTextSize(14f);
         title.setTypeface(Typeface.DEFAULT_BOLD);
         title.setIncludeFontPadding(false);
@@ -73,7 +73,7 @@ final class CsHistorySheet {
         int n = history.size();
         sub.setText(n == 0 ? "Nothing yet — downloads, launches and errors land here"
                 : "Last " + n + " launcher event" + (n == 1 ? "" : "s"));
-        sub.setTextColor(0xFF8F8A9E);
+        sub.setTextColor(0xFF8D8D8D);
         sub.setTextSize(10.5f);
         sub.setIncludeFontPadding(false);
         LinearLayout.LayoutParams slp = new LinearLayout.LayoutParams(
@@ -111,7 +111,7 @@ final class CsHistorySheet {
             colLp.leftMargin = (int) (9 * dp);
             TextView t1 = new TextView(activity);
             t1.setText(e.title);
-            t1.setTextColor(0xFFE9E6F2);
+            t1.setTextColor(0xFFE8E8E8);
             t1.setTextSize(11.5f);
             t1.setTypeface(Typeface.DEFAULT_BOLD);
             t1.setIncludeFontPadding(false);
@@ -119,7 +119,7 @@ final class CsHistorySheet {
             t1.setEllipsize(android.text.TextUtils.TruncateAt.END);
             TextView t2 = new TextView(activity);
             t2.setText((e.text == null ? "" : e.text) + "   ·  " + fmt.format(new Date(e.at)));
-            t2.setTextColor(0xFF8F8A9E);
+            t2.setTextColor(0xFF8D8D8D);
             t2.setTextSize(10f);
             t2.setIncludeFontPadding(false);
             t2.setSingleLine(true);

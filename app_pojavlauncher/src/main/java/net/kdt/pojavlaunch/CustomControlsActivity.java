@@ -270,7 +270,7 @@ public class CustomControlsActivity extends BaseActivity implements EditorExitab
                 fpsData.setHeight(net.kdt.pojavlaunch.Tools.dpToPx(32));
                 // Graphite defaults — all of these stay editable in the inspector.
                 fpsData.opacity = 0.9f;
-                fpsData.bgColor = 0xB30B0D10;
+                fpsData.bgColor = 0xB30D0D0D;
                 fpsData.strokeColor = 0x3DFFFFFF;
                 fpsData.strokeWidth = 1f;
                 fpsData.cornerRadius = 60f;

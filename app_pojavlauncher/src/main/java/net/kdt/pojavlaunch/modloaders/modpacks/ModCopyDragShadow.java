@@ -37,13 +37,13 @@ public class ModCopyDragShadow extends DragShadowBuilder {
         String name = modFile != null ? modFile.getName() : "mod";
         if (name.length() > 26) name = name.substring(0, 25) + "…";
         mLabel = name;
-        mTextPaint.setColor(Color.parseColor("#F2F3F7"));
+        mTextPaint.setColor(Color.parseColor("#f3f3f3"));
         mTextPaint.setTextSize(12f * density);
         mTextPaint.setFakeBoldText(true);
-        mIconPaint.setColor(Color.parseColor("#4ADE80"));
-        mBg.setColor(Color.parseColor("#E616171C"));
+        mIconPaint.setColor(Color.parseColor("#b8b8b8"));
+        mBg.setColor(Color.parseColor("#E6171717"));
         mBg.setCornerRadius(11f * density);
-        mBg.setStroke((int) (1f * density), Color.parseColor("#3A3D47"));
+        mBg.setStroke((int) (1f * density), Color.parseColor("#3d3d3d"));
         Rect bounds = new Rect();
         mTextPaint.getTextBounds(mLabel, 0, mLabel.length(), bounds);
         int iconAndGaps = (int) ((14f + 8f + 12f + 12f) * density);
@@ -66,9 +66,9 @@ public class ModCopyDragShadow extends DragShadowBuilder {
         float ix = 12f * mDensity + r;
         // A "file" glyph: two overlapping sheets, the front one green — reads
         // as "a copy is being carried" without needing an icon resource here.
-        mIconPaint.setColor(Color.parseColor("#2E3240"));
+        mIconPaint.setColor(Color.parseColor("#323232"));
         canvas.drawRect(ix - r, cy - r - 2f * mDensity, ix + r, cy + r - 2f * mDensity, mIconPaint);
-        mIconPaint.setColor(Color.parseColor("#4ADE80"));
+        mIconPaint.setColor(Color.parseColor("#b8b8b8"));
         canvas.drawRect(ix - r, cy - r + 1.5f * mDensity, ix + r, cy + r + 2f * mDensity, mIconPaint);
         canvas.drawText(mLabel, ix + r + 8f * mDensity,
                 cy - (mTextPaint.ascent() + mTextPaint.descent()) / 2f, mTextPaint);

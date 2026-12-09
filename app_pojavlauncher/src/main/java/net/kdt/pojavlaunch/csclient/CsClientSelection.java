@@ -3,7 +3,7 @@ package net.kdt.pojavlaunch.csclient;
 import java.util.ArrayList;
 import java.util.List;
 
-/** In-memory draft shared by CS Client builder and its picker pages. */
+/** In-memory draft shared by Evara Client builder and its picker pages. */
 public final class CsClientSelection {
     public static final List<CsClientCatalog.ProjectEntry> mods = new ArrayList<>();
     public static CsClientCatalog.ProjectEntry modpack;

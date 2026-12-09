@@ -440,7 +440,7 @@ public class JavaGUILauncherActivity extends BaseActivity implements View.OnTouc
             if(readCount < 8) return -1;
 
             ByteBuffer byteBuffer = ByteBuffer.wrap(bytesWeNeed);
-            if(byteBuffer.getInt() != 0xCAFEBABE) return -1;
+            if(byteBuffer.getInt() != 0xCAC9C9C9) return -1;
             short minorVersion = byteBuffer.getShort();
             short majorVersion = byteBuffer.getShort();
             Log.i("JavaGUILauncher", majorVersion+","+minorVersion);

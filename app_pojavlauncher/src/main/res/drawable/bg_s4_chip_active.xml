@@ -4,8 +4,8 @@
     <item android:id="@android:id/background">
         <shape android:shape="rectangle">
             <corners android:radius="999dp" />
-            <gradient android:angle="0" android:startColor="#F4F4FA" android:endColor="#D0D0D0" />
-            <stroke android:width="1dp" android:color="#B9BBC4" />
+            <gradient android:angle="0" android:startColor="#f4f4f4" android:endColor="#d0d0d0" />
+            <stroke android:width="1dp" android:color="#bbbbbb" />
         </shape>
     </item>
 </ripple>

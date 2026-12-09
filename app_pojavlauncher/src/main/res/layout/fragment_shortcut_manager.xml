@@ -4,14 +4,14 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#0A0B10"
+    android:background="#0b0b0b"
     android:orientation="vertical">
 
     <!-- ── Header ─────────────────────────────────────────────────── -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="#10131B"
+        android:background="#131313"
         android:gravity="center_vertical"
         android:orientation="horizontal"
         android:paddingHorizontal="16dp"
@@ -25,7 +25,7 @@
             android:background="@drawable/st_btn_ghost"
             android:contentDescription="@string/global_back"
             android:src="@drawable/ic_arrow_back_white"
-            app:tint="#C5C8D4" />
+            app:tint="#c8c8c8" />
 
         <LinearLayout
             android:layout_width="0dp"
@@ -38,7 +38,7 @@
                 android:layout_height="wrap_content"
                 android:fontFamily="sans-serif-medium"
                 android:text="@string/shortcut_manage_title"
-                android:textColor="#FFFFFF"
+                android:textColor="#ffffff"
                 android:textSize="16sp"
                 android:textStyle="bold" />
 
@@ -47,7 +47,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="1dp"
-                android:textColor="#7C8494"
+                android:textColor="#838383"
                 android:textSize="11sp" />
         </LinearLayout>
 
@@ -58,13 +58,13 @@
             android:background="@drawable/st_btn_ghost"
             android:contentDescription="@string/shortcut_remove_all"
             android:src="@drawable/ic_menu_delete_forever"
-            app:tint="#FF6B6B" />
+            app:tint="#8a8a8a" />
     </LinearLayout>
 
     <View
         android:layout_width="match_parent"
         android:layout_height="1dp"
-        android:background="#1A1E2C" />
+        android:background="#1e1e1e" />
 
     <!-- ── List ───────────────────────────────────────────────────── -->
     <androidx.recyclerview.widget.RecyclerView
@@ -94,7 +94,7 @@
             android:alpha="0.4"
             android:contentDescription="@null"
             android:src="@drawable/ic_shortcut_add"
-            app:tint="#4E5568" />
+            app:tint="#555555" />
 
         <TextView
             android:layout_width="wrap_content"
@@ -102,7 +102,7 @@
             android:layout_marginTop="14dp"
             android:fontFamily="sans-serif-medium"
             android:text="@string/shortcut_manage_empty"
-            android:textColor="#C5C8D4"
+            android:textColor="#c8c8c8"
             android:textSize="14sp"
             android:textStyle="bold" />
 
@@ -112,7 +112,7 @@
             android:layout_marginTop="6dp"
             android:gravity="center"
             android:text="@string/shortcut_manage_empty_hint"
-            android:textColor="#7C8494"
+            android:textColor="#838383"
             android:textSize="11.5sp" />
     </LinearLayout>
 

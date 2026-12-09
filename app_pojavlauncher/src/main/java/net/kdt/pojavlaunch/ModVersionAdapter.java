@@ -131,7 +131,7 @@ public class ModVersionAdapter extends RecyclerView.Adapter<ModVersionAdapter.Vi
             holder.tvBadgeStable.setBackgroundResource(R.drawable.bg_mp_stable_pill);
         } else {
             holder.tvBadgeStable.setText(type.substring(0, 1).toUpperCase() + type.substring(1));
-            holder.tvBadgeStable.setTextColor(0xFFFFC107);
+            holder.tvBadgeStable.setTextColor(0xFFC1C1C1);
             holder.tvBadgeStable.setBackgroundResource(R.drawable.bg_mp_pill);
         }
 

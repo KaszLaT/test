@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
   ═══════════════════════════════════════════════════════════════════
-  CS LAUNCHER PLUS — RUNTIME INSTALLER (V4 REDESIGN)
+  EVARA LAUNCHER — RUNTIME INSTALLER (V4 REDESIGN)
   Brand new dark graphite + obsidian landscape console.
   Left pane: Title + live installation telemetry deck with ring view.
   Right pane: Scrollable list of selectable Java runtimes.
@@ -57,7 +57,7 @@
                         android:paddingEnd="10dp"
                         android:paddingBottom="3dp"
                         android:text="JAVA RUNTIME ENGINE"
-                        android:textColor="#94A3B8"
+                        android:textColor="#a1a1a1"
                         android:textSize="10sp" />
                 </LinearLayout>
 
@@ -68,7 +68,7 @@
                     android:layout_marginTop="8dp"
                     android:fontFamily="sans-serif-medium"
                     android:text="Java for Minecraft"
-                    android:textColor="#F8FAFC"
+                    android:textColor="#fafafa"
                     android:textSize="25sp" />
 
                 <TextView
@@ -78,7 +78,7 @@
                     android:layout_marginTop="6dp"
                     android:lineSpacingExtra="3dp"
                     android:text="Minecraft requires Java to run on your device. Choose which versions to install — Java 17 and 21 are recommended for modern Minecraft."
-                    android:textColor="#94A3B8"
+                    android:textColor="#a1a1a1"
                     android:textSize="13sp" />
 
                 <TextView
@@ -92,7 +92,7 @@
                     android:paddingEnd="12dp"
                     android:paddingBottom="6dp"
                     android:text="@string/rs_offline_note"
-                    android:textColor="#FFB4B8"
+                    android:textColor="#c4c4c4"
                     android:textSize="12sp"
                     android:visibility="gone" />
 
@@ -146,7 +146,7 @@
                                 android:fontFamily="sans-serif-medium"
                                 android:gravity="center"
                                 android:text="0%"
-                                android:textColor="#F8FAFC"
+                                android:textColor="#fafafa"
                                 android:textSize="15sp" />
                         </FrameLayout>
 
@@ -165,7 +165,7 @@
                                 android:maxLines="1"
                                 android:ellipsize="end"
                                 android:text="@string/rs_step_starting"
-                                android:textColor="#F8FAFC"
+                                android:textColor="#fafafa"
                                 android:textSize="15sp" />
 
                             <TextView
@@ -176,7 +176,7 @@
                                 android:maxLines="2"
                                 android:ellipsize="end"
                                 android:text="@string/rs_stats_starting"
-                                android:textColor="#94A3B8"
+                                android:textColor="#a1a1a1"
                                 android:textSize="12sp" />
 
                             <LinearLayout
@@ -195,7 +195,7 @@
                                     android:paddingEnd="10dp"
                                     android:paddingBottom="3dp"
                                     android:text="0 MB"
-                                    android:textColor="#E2E8F0"
+                                    android:textColor="#e7e7e7"
                                     android:textSize="11sp" />
 
                                 <TextView
@@ -209,7 +209,7 @@
                                     android:paddingEnd="10dp"
                                     android:paddingBottom="3dp"
                                     android:text="— MB/s"
-                                    android:textColor="#E2E8F0"
+                                    android:textColor="#e7e7e7"
                                     android:textSize="11sp" />
 
                                 <TextView
@@ -223,7 +223,7 @@
                                     android:paddingEnd="10dp"
                                     android:paddingBottom="3dp"
                                     android:text="—"
-                                    android:textColor="#E2E8F0"
+                                    android:textColor="#e7e7e7"
                                     android:textSize="11sp" />
                             </LinearLayout>
                         </LinearLayout>
@@ -255,7 +255,7 @@
                             android:paddingStart="18dp"
                             android:paddingEnd="18dp"
                             android:text="@string/rw_finish_anyway"
-                            android:textColor="#E2E8F0"
+                            android:textColor="#e7e7e7"
                             android:textSize="13sp" />
 
                         <TextView
@@ -269,7 +269,7 @@
                             android:paddingStart="22dp"
                             android:paddingEnd="22dp"
                             android:text="@string/rs_done_cta"
-                            android:textColor="#090A0E"
+                            android:textColor="#0a0a0a"
                             android:textSize="13.5sp" />
                     </LinearLayout>
                 </LinearLayout>
@@ -319,7 +319,7 @@
                 android:paddingStart="20dp"
                 android:paddingEnd="20dp"
                 android:text="@string/rs_skip"
-                android:textColor="#C9CED8"
+                android:textColor="#cecece"
                 android:textSize="14sp" />
 
             <TextView
@@ -334,7 +334,7 @@
                 android:paddingStart="24dp"
                 android:paddingEnd="24dp"
                 android:text="Install Selected"
-                android:textColor="#090A0E"
+                android:textColor="#0a0a0a"
                 android:textSize="14.5sp" />
         </LinearLayout>
     </LinearLayout>

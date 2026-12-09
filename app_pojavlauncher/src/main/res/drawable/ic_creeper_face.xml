@@ -13,17 +13,17 @@
 
     <!-- Face bg -->
     <path
-        android:fillColor="#4CAF50"
+        android:fillColor="#939393"
         android:pathData="M2,2h16v16h-16z" />
 
     <!-- Eyes (dark) -->
     <path
-        android:fillColor="#1A1A1A"
+        android:fillColor="#1a1a1a"
         android:pathData="M4,5h4v4h-4z M12,5h4v4h-4z" />
 
     <!-- Mouth pattern -->
     <path
-        android:fillColor="#1A1A1A"
+        android:fillColor="#1a1a1a"
         android:pathData="M7,10h2v2h-2z M11,10h2v2h-2z M7,12h6v2h-6z M5,14h2v2h-2z M13,14h2v2h-2z" />
 
 </vector>

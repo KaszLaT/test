@@ -109,7 +109,7 @@ public class ActionRow extends LinearLayout {
     static void stylePill(android.widget.Button b, boolean danger) {
         float d = b.getResources().getDisplayMetrics().density;
         b.setBackgroundResource(danger ? R.drawable.ce_action_pill_danger : R.drawable.ce_action_pill);
-        b.setTextColor(danger ? 0xFFF08A92 : 0xFFE6E9EF);
+        b.setTextColor(danger ? 0xFFA0A0A0 : 0xFFE9E9E9);
         b.setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 10f);
         b.setTypeface(android.graphics.Typeface.create("sans-serif-medium", android.graphics.Typeface.NORMAL));
         b.setLetterSpacing(0.08f);

@@ -230,7 +230,7 @@ public class ModCopyTargetFragment extends Fragment {
             String type = t.profile.type == null ? "" : t.profile.type;
             if (t.blockedReason != null) {
                 h.meta.setText(mc + " • " + t.blockedReason);
-                h.meta.setTextColor(0xFFFF8A8A);
+                h.meta.setTextColor(0xFFA3A3A3);
                 h.itemView.setAlpha(0.45f);
                 h.itemView.setOnClickListener(v -> toast(t.blockedReason));
             } else {
@@ -246,13 +246,13 @@ public class ModCopyTargetFragment extends Fragment {
                             : " • no mods yet");
                 }
                 h.meta.setText(meta);
-                h.meta.setTextColor(0xFF8D93A1);
+                h.meta.setTextColor(0xFF939393);
                 h.itemView.setAlpha(1f);
                 if (info != null && info.alreadyHasCurrent) {
                     // The warning the page was missing: "I copied it and nothing
                     // happened" is almost always this, said out loud.
                     h.meta.append("\n• already contains " + mModFile.getName());
-                    h.meta.setTextColor(0xFFF0B26B);
+                    h.meta.setTextColor(0xFFBABABA);
                 }
                 h.itemView.setOnClickListener(v -> copyTo(t));
             }

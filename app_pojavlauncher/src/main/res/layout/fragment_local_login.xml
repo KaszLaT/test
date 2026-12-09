@@ -61,7 +61,7 @@
                     android:fontFamily="monospace"
                     android:letterSpacing="0.16"
                     android:text="PLAYER BADGE"
-                    android:textColor="#8A909C"
+                    android:textColor="#909090"
                     android:textSize="9sp" />
 
                 <TextView
@@ -73,7 +73,7 @@
                     android:gravity="center"
                     android:paddingHorizontal="6dp"
                     android:text="LOCAL"
-                    android:textColor="#C9CED8"
+                    android:textColor="#cecece"
                     android:textSize="8.5sp" />
             </LinearLayout>
 
@@ -121,7 +121,7 @@
                         android:fontFamily="monospace"
                         android:letterSpacing="0.14"
                         android:text="NAME"
-                        android:textColor="#5C6068"
+                        android:textColor="#606060"
                         android:textSize="8.5sp" />
 
                     <TextView
@@ -133,7 +133,7 @@
                         android:fontFamily="sans-serif-medium"
                         android:maxLines="1"
                         android:text="Player"
-                        android:textColor="#F4F6F9"
+                        android:textColor="#f6f6f6"
                         android:textSize="22sp" />
 
                     <TextView
@@ -143,7 +143,7 @@
                         android:fontFamily="monospace"
                         android:letterSpacing="0.14"
                         android:text="ACCESS"
-                        android:textColor="#5C6068"
+                        android:textColor="#606060"
                         android:textSize="8.5sp" />
 
                     <TextView
@@ -152,7 +152,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="2dp"
                         android:text="Offline &amp; LAN worlds · skin from your file or a matching Mojang name"
-                        android:textColor="#8A909C"
+                        android:textColor="#909090"
                         android:textSize="10.5sp" />
                 </LinearLayout>
             </LinearLayout>
@@ -172,8 +172,8 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:fontFamily="monospace"
-                    android:text="CS LAUNCHER PLUS  ·  NO PASSWORD"
-                    android:textColor="#4F5460"
+                    android:text="EVARA LAUNCHER  ·  NO PASSWORD"
+                    android:textColor="#545454"
                     android:textSize="8.5sp" />
 
                 <View
@@ -207,7 +207,7 @@
                     android:layout_weight="1"
                     android:fontFamily="sans-serif-medium"
                     android:text="Mint a local profile"
-                    android:textColor="#F4F6F9"
+                    android:textColor="#f6f6f6"
                     android:textSize="18sp" />
 
                 <TextView
@@ -219,7 +219,7 @@
                     android:gravity="center"
                     android:paddingHorizontal="8dp"
                     android:text="0 / 16"
-                    android:textColor="#8A909C"
+                    android:textColor="#909090"
                     android:textSize="9.5sp" />
             </LinearLayout>
 
@@ -228,7 +228,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
                 android:text="Type the name other players will see. Nothing leaves your device."
-                android:textColor="#8A909C"
+                android:textColor="#909090"
                 android:textSize="11sp" />
 
             <!-- prompt-style field -->
@@ -247,7 +247,7 @@
                     android:layout_height="wrap_content"
                     android:fontFamily="monospace"
                     android:text="&gt;_"
-                    android:textColor="#C9CED8"
+                    android:textColor="#cecece"
                     android:textSize="14sp" />
 
                 <EditText
@@ -264,8 +264,8 @@
                     android:inputType="textNoSuggestions|textVisiblePassword"
                     android:maxLength="16"
                     android:maxLines="1"
-                    android:textColor="#F4F6F9"
-                    android:textColorHint="#4F5460"
+                    android:textColor="#f6f6f6"
+                    android:textColorHint="#545454"
                     android:textSize="15sp" />
             </LinearLayout>
 
@@ -303,7 +303,7 @@
                 android:gravity="center"
                 android:letterSpacing="0.1"
                 android:text="MINT PROFILE"
-                android:textColor="#141519"
+                android:textColor="#151515"
                 android:textSize="13sp" />
         </LinearLayout>
     </LinearLayout>

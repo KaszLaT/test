@@ -39,7 +39,7 @@ public final class ProfileGifSupport {
     private static final String TAG = "ProfileGifSupport";
 
     /**
-     * Official default animated profile background for CS Launcher Plus.
+     * Official default animated profile background for Evara Launcher.
      * Phase 8: bundled in the APK ({@code res/raw/cs_default_profile_bg.gif}) so it
      * plays instantly, offline, on a fresh install — no download, no blank card.
      * The value is a resource key understood by {@link #isBundledKey(String)}.

@@ -287,11 +287,11 @@ public final class WorldListAdapter extends RecyclerView.Adapter<WorldListAdapte
         }
         if (iconFile == null) {
             into.setImageResource(R.drawable.ic_nav_worlds);
-            into.setColorFilter(0xFF6B7280);
+            into.setColorFilter(0xFF727272);
             return;
         }
         into.setImageResource(R.drawable.ic_nav_worlds);
-        into.setColorFilter(0xFF6B7280);
+        into.setColorFilter(0xFF727272);
         PojavApplication.sExecutorService.execute(() -> {
             Bitmap bmp = decodeSampled(iconFile);
             if (bmp != null) {

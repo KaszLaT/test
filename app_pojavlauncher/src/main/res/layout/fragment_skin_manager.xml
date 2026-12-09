@@ -68,7 +68,7 @@
                     android:ellipsize="end"
                     android:maxLines="1"
                     android:text="Skin Studio"
-                    android:textColor="#FFFFFF"
+                    android:textColor="#ffffff"
                     android:textSize="14.5sp"
                     android:textStyle="bold" />
 
@@ -81,7 +81,7 @@
                     android:letterSpacing="0.05"
                     android:maxLines="1"
                     android:text="Slot 1"
-                    android:textColor="#7C828E"
+                    android:textColor="#828282"
                     android:textSize="8.5sp"
                     android:textStyle="bold" />
             </LinearLayout>
@@ -96,7 +96,7 @@
                 android:letterSpacing="0.08"
                 android:paddingHorizontal="9dp"
                 android:text="LOCAL SKIN SERVER"
-                android:textColor="#9AA0AE"
+                android:textColor="#a0a0a0"
                 android:textSize="7sp"
                 android:textStyle="bold" />
         </LinearLayout>
@@ -106,7 +106,7 @@
             android:layout_width="match_parent"
             android:layout_height="1dp"
             android:layout_marginTop="10dp"
-            android:background="#1AFFFFFF" />
+            android:background="#1affffff" />
 
         <!-- ══════════ BODY: preview on top, tools below (portrait) ══════════ -->
         <LinearLayout
@@ -157,7 +157,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_gravity="bottom"
-                    android:background="#B3101116"
+                    android:background="#b3111111"
                     android:gravity="center_vertical"
                     android:orientation="horizontal"
                     android:paddingStart="12dp"
@@ -180,7 +180,7 @@
                             android:letterSpacing="0.06"
                             android:maxLines="1"
                             android:text="FLAT SKIN"
-                            android:textColor="#F2F2F4"
+                            android:textColor="#f2f2f2"
                             android:textSize="10sp"
                             android:textStyle="bold" />
 
@@ -191,7 +191,7 @@
                             android:layout_marginTop="2dp"
                             android:ellipsize="end"
                             android:maxLines="1"
-                            android:textColor="#8A8D98"
+                            android:textColor="#8d8d8d"
                             android:textSize="8.5sp" />
                     </LinearLayout>
 
@@ -204,7 +204,7 @@
                         android:letterSpacing="0.1"
                         android:paddingHorizontal="8dp"
                         android:text="CLASSIC"
-                        android:textColor="#B3FFFFFF"
+                        android:textColor="#b3ffffff"
                         android:textSize="7sp"
                         android:textStyle="bold" />
 
@@ -220,7 +220,7 @@
                         android:letterSpacing="0.08"
                         android:paddingHorizontal="11dp"
                         android:text="CLOSE"
-                        android:textColor="#E9E9EB"
+                        android:textColor="#e9e9e9"
                         android:textSize="8sp"
                         android:textStyle="bold" />
                 </LinearLayout>
@@ -243,7 +243,7 @@
                     android:letterSpacing="0.08"
                     android:paddingHorizontal="9dp"
                     android:text="EMPTY SLOT"
-                    android:textColor="#9AA0AE"
+                    android:textColor="#a0a0a0"
                     android:textSize="7sp"
                     android:textStyle="bold" />
 
@@ -269,7 +269,7 @@
                         android:letterSpacing="0.1"
                         android:paddingHorizontal="10dp"
                         android:text="2D"
-                        android:textColor="#C9CDD8"
+                        android:textColor="#cdcdcd"
                         android:textSize="9sp"
                         android:textStyle="bold" />
 
@@ -285,7 +285,7 @@
                             android:layout_height="wrap_content"
                             android:layout_gravity="center"
                             android:text="⤢"
-                            android:textColor="#C9CDD8"
+                            android:textColor="#cdcdcd"
                             android:textSize="13sp"
                             android:textStyle="bold" />
                     </FrameLayout>
@@ -303,7 +303,7 @@
                             android:layout_height="wrap_content"
                             android:layout_gravity="center"
                             android:text="✕"
-                            android:textColor="#C9CDD8"
+                            android:textColor="#cdcdcd"
                             android:textSize="12sp"
                             android:textStyle="bold" />
                     </FrameLayout>
@@ -325,7 +325,7 @@
                         android:ellipsize="end"
                         android:maxLines="1"
                         android:text="No skin in selected slot"
-                        android:textColor="#F0F1F5"
+                        android:textColor="#f1f1f1"
                         android:textSize="12sp"
                         android:textStyle="bold" />
 
@@ -337,7 +337,7 @@
                         android:ellipsize="end"
                         android:maxLines="1"
                         android:text="Drag to rotate  •  Pinch to zoom  •  Double-tap to reset"
-                        android:textColor="#7C828E"
+                        android:textColor="#828282"
                         android:textSize="8.5sp" />
                 </LinearLayout>
             </FrameLayout>
@@ -371,7 +371,7 @@
                             android:layout_weight="1"
                             android:letterSpacing="0.16"
                             android:text="YOUR SKINS"
-                            android:textColor="#7C828E"
+                            android:textColor="#828282"
                             android:textSize="7.5sp"
                             android:textStyle="bold" />
 
@@ -384,7 +384,7 @@
                             android:letterSpacing="0.08"
                             android:paddingHorizontal="8dp"
                             android:text="3 SLOTS"
-                            android:textColor="#9AA0AE"
+                            android:textColor="#a0a0a0"
                             android:textSize="6.8sp"
                             android:textStyle="bold" />
                     </LinearLayout>
@@ -413,7 +413,7 @@
                             android:layout_height="wrap_content"
                             android:letterSpacing="0.16"
                             android:text="SKIN FILE"
-                            android:textColor="#7C828E"
+                            android:textColor="#828282"
                             android:textSize="7.5sp"
                             android:textStyle="bold" />
 
@@ -423,7 +423,7 @@
                             android:layout_marginTop="5dp"
                             android:lineSpacingExtra="2dp"
                             android:text="Import a Minecraft skin PNG into the selected slot, or clear it."
-                            android:textColor="#8D93A1"
+                            android:textColor="#939393"
                             android:textSize="9.5sp" />
 
                         <LinearLayout
@@ -441,7 +441,7 @@
                                 android:gravity="center"
                                 android:letterSpacing="0.1"
                                 android:text="IMPORT SKIN"
-                                android:textColor="#14151A"
+                                android:textColor="#151515"
                                 android:textSize="10sp"
                                 android:textStyle="bold" />
 
@@ -455,7 +455,7 @@
                                 android:gravity="center"
                                 android:letterSpacing="0.1"
                                 android:text="CLEAR SLOT"
-                                android:textColor="#E5A0A6"
+                                android:textColor="#afafaf"
                                 android:textSize="10sp"
                                 android:textStyle="bold" />
                         </LinearLayout>
@@ -485,7 +485,7 @@
                                 android:layout_weight="1"
                                 android:letterSpacing="0.16"
                                 android:text="CAPE"
-                                android:textColor="#7C828E"
+                                android:textColor="#828282"
                                 android:textSize="7.5sp"
                                 android:textStyle="bold" />
 
@@ -494,7 +494,7 @@
                                 android:layout_height="wrap_content"
                                 android:letterSpacing="0.05"
                                 android:text="optional"
-                                android:textColor="#5F6572"
+                                android:textColor="#656565"
                                 android:textSize="7.5sp"
                                 android:textStyle="bold" />
                         </LinearLayout>
@@ -507,7 +507,7 @@
                             android:ellipsize="end"
                             android:maxLines="1"
                             android:text="No custom cape selected"
-                            android:textColor="#C9CDD8"
+                            android:textColor="#cdcdcd"
                             android:textSize="10sp"
                             android:textStyle="bold" />
 
@@ -526,7 +526,7 @@
                                 android:gravity="center"
                                 android:letterSpacing="0.08"
                                 android:text="BROWSE CAPES"
-                                android:textColor="#14151A"
+                                android:textColor="#151515"
                                 android:textSize="10sp"
                                 android:textStyle="bold" />
 
@@ -540,7 +540,7 @@
                                 android:gravity="center"
                                 android:letterSpacing="0.08"
                                 android:text="IMPORT PNG"
-                                android:textColor="#C9CDD8"
+                                android:textColor="#cdcdcd"
                                 android:textSize="10sp"
                                 android:textStyle="bold" />
 
@@ -554,7 +554,7 @@
                                 android:gravity="center"
                                 android:letterSpacing="0.08"
                                 android:text="CLEAR"
-                                android:textColor="#9AA0AE"
+                                android:textColor="#a0a0a0"
                                 android:textSize="10sp"
                                 android:textStyle="bold" />
                         </LinearLayout>
@@ -577,7 +577,7 @@
                             android:layout_height="wrap_content"
                             android:letterSpacing="0.16"
                             android:text="GRAB A PLAYER SKIN"
-                            android:textColor="#7C828E"
+                            android:textColor="#828282"
                             android:textSize="7.5sp"
                             android:textStyle="bold" />
 
@@ -599,8 +599,8 @@
                                 android:inputType="text"
                                 android:paddingHorizontal="12dp"
                                 android:singleLine="true"
-                                android:textColor="#F0F1F5"
-                                android:textColorHint="#5F6572"
+                                android:textColor="#f1f1f1"
+                                android:textColorHint="#656565"
                                 android:textSize="11sp" />
 
                             <TextView
@@ -613,7 +613,7 @@
                                 android:letterSpacing="0.1"
                                 android:paddingHorizontal="16dp"
                                 android:text="FETCH"
-                                android:textColor="#14151A"
+                                android:textColor="#151515"
                                 android:textSize="10sp"
                                 android:textStyle="bold" />
                         </LinearLayout>
@@ -635,7 +635,7 @@
                             android:gravity="center"
                             android:letterSpacing="0.12"
                             android:text="SET AS ACTIVE SKIN"
-                            android:textColor="#14151A"
+                            android:textColor="#151515"
                             android:textSize="11.5sp"
                             android:textStyle="bold" />
 
@@ -648,7 +648,7 @@
                             android:gravity="center"
                             android:letterSpacing="0.1"
                             android:text="RESET ALL SLOTS"
-                            android:textColor="#9AA0AE"
+                            android:textColor="#a0a0a0"
                             android:textSize="10sp"
                             android:textStyle="bold" />
                     </LinearLayout>

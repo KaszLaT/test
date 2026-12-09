@@ -3,19 +3,19 @@
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
     <item>
         <shape android:shape="oval">
-            <solid android:color="#2ED0D0D0" />
+            <solid android:color="#2ed0d0d0" />
             <size android:width="26dp" android:height="26dp" />
         </shape>
     </item>
     <item android:left="5dp" android:top="5dp" android:right="5dp" android:bottom="5dp">
         <shape android:shape="oval">
-            <solid android:color="#F2F2F6" />
-            <stroke android:width="1dp" android:color="#8E929E" />
+            <solid android:color="#f2f2f2" />
+            <stroke android:width="1dp" android:color="#929292" />
         </shape>
     </item>
     <item android:left="10dp" android:top="10dp" android:right="10dp" android:bottom="10dp">
         <shape android:shape="oval">
-            <solid android:color="#1C1C22" />
+            <solid android:color="#1c1c1c" />
         </shape>
     </item>
 </layer-list>

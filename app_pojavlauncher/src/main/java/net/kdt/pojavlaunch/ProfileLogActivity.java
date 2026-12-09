@@ -114,7 +114,7 @@ public class ProfileLogActivity extends AppCompatActivity {
                         }
                         out.append(line).append('\n'); lines++;
                     }
-                    if (truncated) out.append("\n[CS LAUNCHER PLUS] Display truncated at the mclo.gs safety limit.\n");
+                    if (truncated) out.append("\n[EVARA LAUNCHER] Display truncated at the mclo.gs safety limit.\n");
                     content = out.toString();
                 } catch (Exception e) {
                     content = "Unable to read this profile log:\n" + e.getMessage();
@@ -144,9 +144,9 @@ public class ProfileLogActivity extends AppCompatActivity {
             if (end < 0) end = text.length();
             String line = text.substring(start, end).toLowerCase(java.util.Locale.ROOT);
             int color = 0xFFF2F2F2;
-            if (line.contains("error") || line.contains("exception") || line.contains("fatal")) color = 0xFFFF737D;
-            else if (line.contains("warn")) color = 0xFFFFC857;
-            else if (line.contains("debug") || line.contains("trace")) color = 0xFF8A8C92;
+            if (line.contains("error") || line.contains("exception") || line.contains("fatal")) color = 0xFF919191;
+            else if (line.contains("warn")) color = 0xFFCCCCCC;
+            else if (line.contains("debug") || line.contains("trace")) color = 0xFF8C8C8C;
             styled.setSpan(new android.text.style.ForegroundColorSpan(color), start, end, android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
             start = end + 1;
         }
@@ -210,7 +210,7 @@ public class ProfileLogActivity extends AppCompatActivity {
         conn.setRequestProperty("Accept", "application/json");
         conn.setRequestProperty("User-Agent", "CSLauncher/" + BuildConfig.VERSION_NAME);
         JSONObject body = new JSONObject();
-        body.put("content", content); body.put("source", "CS LAUNCHER PLUS");
+        body.put("content", content); body.put("source", "EVARA LAUNCHER");
         JSONArray metadata = new JSONArray();
         metadata.put(meta("profile", mProfileName, "Profile"));
         metadata.put(meta("minecraft_version", mVersion, "Minecraft Version"));

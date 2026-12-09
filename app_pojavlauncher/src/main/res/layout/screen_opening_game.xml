@@ -11,7 +11,7 @@
     android:id="@+id/sg_root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#0B0B0E"
+    android:background="#0b0b0b"
     android:clickable="true"
     android:focusable="true">
 
@@ -59,7 +59,7 @@
             android:layout_marginTop="22dp"
             android:letterSpacing="0.24"
             android:text="@string/sg_boot_eyebrow"
-            android:textColor="#7C7C88"
+            android:textColor="#7d7d7d"
             android:textSize="10.5sp"
             android:textStyle="bold" />
 
@@ -70,7 +70,7 @@
             android:layout_marginTop="6dp"
             android:fontFamily="sans-serif-light"
             android:text="@string/sg_opening_game"
-            android:textColor="#F2F2F5"
+            android:textColor="#f2f2f2"
             android:textSize="27sp" />
 
         <TextView
@@ -82,7 +82,7 @@
             android:fontFamily="sans-serif-medium"
             android:maxLines="1"
             android:maxWidth="280dp"
-            android:textColor="#F0F0F3"
+            android:textColor="#f0f0f0"
             android:textSize="15sp"
             tools:text="Survival World" />
 
@@ -94,7 +94,7 @@
             android:background="@drawable/bg_settings_chip"
             android:paddingHorizontal="12dp"
             android:paddingVertical="5dp"
-            android:textColor="#9C9CA8"
+            android:textColor="#9d9d9d"
             android:textSize="10.5sp"
             android:visibility="gone"
             tools:text="1.21.1 • Fabric"
@@ -109,7 +109,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="30dp"
         android:indeterminate="true"
-        android:indeterminateTint="#B9BBC4"
+        android:indeterminateTint="#bbbbbb"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toBottomOf="@id/sg_column" />
@@ -133,7 +133,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:fontFamily="sans-serif-light"
-            android:textColor="#F2F2F5"
+            android:textColor="#f2f2f2"
             android:textSize="26sp"
             tools:text="42%" />
 
@@ -152,7 +152,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="11dp"
-            android:textColor="#9C9CA8"
+            android:textColor="#9d9d9d"
             android:textSize="11.5sp"
             tools:text="Verifying game files…" />
     </LinearLayout>

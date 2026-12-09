@@ -5,9 +5,9 @@
         <shape android:shape="rectangle">
             <gradient
                 android:angle="270"
-                android:startColor="#141821"
-                android:centerColor="#0D1016"
-                android:endColor="#090B10"
+                android:startColor="#181818"
+                android:centerColor="#101010"
+                android:endColor="#0b0b0b"
                 android:centerY="0.3" />
         </shape>
     </item>
@@ -18,7 +18,7 @@
                 android:gradientRadius="520dp"
                 android:centerX="0.5"
                 android:centerY="0.0"
-                android:startColor="#142B3D55"
+                android:startColor="#143b3b3b"
                 android:endColor="#00000000" />
         </shape>
     </item>

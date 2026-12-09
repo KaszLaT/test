@@ -54,7 +54,7 @@ public class FabricVersionAdapter extends ArrayAdapter<FabricVersion> {
             TextView subtitle = view.findViewById(R.id.fabric_version_subtitle);
             if (subtitle != null) {
                 subtitle.setText(item.stable ? "Recommended" : "Preview");
-                subtitle.setTextColor(item.stable ? 0xFF8BFF8B : 0xFF9CA3AF);
+                subtitle.setTextColor(item.stable ? 0xFFDEDEDE : 0xFFA2A2A2);
             }
         }
 

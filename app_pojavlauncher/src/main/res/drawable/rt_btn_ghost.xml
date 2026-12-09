@@ -3,15 +3,15 @@
     <item android:state_pressed="true">
         <shape android:shape="rectangle">
             <corners android:radius="16dp" />
-            <solid android:color="#2A2F3E" />
-            <stroke android:width="1.2dp" android:color="#4F5870" />
+            <solid android:color="#2f2f2f" />
+            <stroke android:width="1.2dp" android:color="#585858" />
         </shape>
     </item>
     <item>
         <shape android:shape="rectangle">
             <corners android:radius="16dp" />
-            <solid android:color="#141720" />
-            <stroke android:width="1.2dp" android:color="#2E3444" />
+            <solid android:color="#171717" />
+            <stroke android:width="1.2dp" android:color="#343434" />
         </shape>
     </item>
 </selector>

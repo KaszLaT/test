@@ -48,7 +48,7 @@ import net.kdt.pojavlaunch.value.launcherprofiles.MinecraftProfile;
  */
 public final class LaunchOverlayView extends View {
 
-    private static final int SCRIM_COLOR = 0xEC0B0B0E;
+    private static final int SCRIM_COLOR = 0xEC0B0B0B;
     private static final int PARTICLE_COUNT = 16;
     private static final long PHASE_DWELL_MS = 420L;
     private static final long BEAM_PERIOD_MS = 1150L;
@@ -121,16 +121,16 @@ public final class LaunchOverlayView extends View {
         mCardPaint.setColor(0xFF1C1C1C);
         mCardBorderPaint.setStyle(Paint.Style.STROKE);
         mCardBorderPaint.setStrokeWidth(dp(1.2f));
-        mCardBorderPaint.setColor(0x5534343A);
+        mCardBorderPaint.setColor(0x55343434);
         mGlowPaint.setStyle(Paint.Style.FILL);
         mBeamBasePaint.setStyle(Paint.Style.FILL);
-        mBeamBasePaint.setColor(0xFF242426);
+        mBeamBasePaint.setColor(0xFF242424);
         mBeamGlowPaint.setStyle(Paint.Style.FILL);
         mParticlePaint.setStyle(Paint.Style.FILL);
         mNamePaint.setColor(0xFFFFFFFF);
         mNamePaint.setTextSize(dp(17));
         mNamePaint.setFakeBoldText(true);
-        mStatusPaint.setColor(0xFFB9BBC4);
+        mStatusPaint.setColor(0xFFBBBBBB);
         mStatusPaint.setTextSize(dp(11.5f));
         mChipPaint.setColor(0xFF0D0D0D);
         mChipPaint.setTextSize(dp(10));

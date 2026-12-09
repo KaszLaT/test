@@ -3,7 +3,7 @@
     <item>
         <shape android:shape="rectangle">
             <gradient
-                android:startColor="#0A0A0A"
+                android:startColor="#0a0a0a"
                 android:endColor="#050505"
                 android:angle="270"/>
         </shape>
@@ -11,7 +11,7 @@
     <item android:gravity="bottom">
         <shape android:shape="rectangle">
             <size android:height="1dp"/>
-            <solid android:color="#1F1F1F"/>
+            <solid android:color="#1f1f1f"/>
         </shape>
     </item>
 </layer-list>

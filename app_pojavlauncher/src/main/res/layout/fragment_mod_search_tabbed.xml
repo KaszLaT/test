@@ -56,7 +56,7 @@
                 android:contentDescription="@string/global_back"
                 android:padding="9dp"
                 android:src="@drawable/ic_arrow_back"
-                app:tint="#C9CCD5" />
+                app:tint="#cccccc" />
 
             <TextView
                 android:id="@+id/mod_store_title"
@@ -66,7 +66,7 @@
                 android:includeFontPadding="false"
                 android:letterSpacing="-0.01"
                 android:text="@string/browse_title"
-                android:textColor="#F3F4F7"
+                android:textColor="#f4f4f4"
                 android:textSize="14sp"
                 android:textStyle="bold" />
 
@@ -79,7 +79,7 @@
                 android:ellipsize="end"
                 android:maxLines="1"
                 android:text="Mods, resource packs and shaders for this profile"
-                android:textColor="#6B6F7C"
+                android:textColor="#6f6f6f"
                 android:textSize="10sp"
                 android:visibility="gone" />
 
@@ -100,7 +100,7 @@
                     android:layout_marginStart="12dp"
                     android:contentDescription="@null"
                     android:src="@drawable/ic_search"
-                    app:tint="#6E7280" />
+                    app:tint="#727272" />
 
                 <EditText
                     android:id="@+id/search_mod_edittext"
@@ -115,8 +115,8 @@
                     android:paddingStart="9dp"
                     android:paddingEnd="4dp"
                     android:singleLine="true"
-                    android:textColor="#F2F3F7"
-                    android:textColorHint="#666A78"
+                    android:textColor="#f3f3f3"
+                    android:textColorHint="#6a6a6a"
                     android:textSize="12.5sp" />
 
                 <ImageButton
@@ -129,7 +129,7 @@
                     android:padding="4.5dp"
                     android:src="@drawable/ic_mr_close"
                     android:visibility="gone"
-                    app:tint="#9DA0AA" />
+                    app:tint="#a0a0a0" />
 
                 <!-- No platinum SEARCH pill: typing already searches, and the
                      keyboard action needs one code path, not a second button.
@@ -155,7 +155,7 @@
                     android:contentDescription="@string/browse_filter_cd"
                     android:padding="8dp"
                     android:src="@drawable/ic_filter"
-                    app:tint="#C9CCD5" />
+                    app:tint="#cccccc" />
 
                 <View
                     android:id="@+id/search_mod_filter_dot"
@@ -223,7 +223,7 @@
     <View
         android:layout_width="match_parent"
         android:layout_height="1dp"
-        android:background="#22242B" />
+        android:background="#242424" />
 
     <!-- ══════════════════ GRID + page-level progress ══════════════════ -->
     <FrameLayout

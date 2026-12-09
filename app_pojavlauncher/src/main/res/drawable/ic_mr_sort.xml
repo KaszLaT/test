@@ -2,8 +2,8 @@
     android:width="24dp" android:height="24dp"
     android:viewportWidth="24" android:viewportHeight="24"
     android:tint="?attr/colorControlNormal">
-    <path android:fillColor="#FF000000"
+    <path android:fillColor="#ff000000"
         android:pathData="M7,20l4,-4 4,4z" />
-    <path android:fillColor="#FF000000"
+    <path android:fillColor="#ff000000"
         android:pathData="M7,4l4,4 4,-4z" />
 </vector>

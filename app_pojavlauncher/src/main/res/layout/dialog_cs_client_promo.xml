@@ -2,7 +2,7 @@
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#B0000000"
+    android:background="#b0000000"
     android:clickable="true"
     android:focusable="true"
     android:gravity="center">
@@ -49,8 +49,8 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:fontFamily="sans-serif-medium"
-                    android:text="CS CLIENT"
-                    android:textColor="#FFFFFF"
+                    android:text="EVARA CLIENT"
+                    android:textColor="#ffffff"
                     android:textSize="17sp"
                     android:textStyle="bold" />
 
@@ -62,7 +62,7 @@
                     android:gravity="center"
                     android:paddingHorizontal="7dp"
                     android:text="V1.0"
-                    android:textColor="#FFFFFF"
+                    android:textColor="#ffffff"
                     android:textSize="8sp"
                     android:textStyle="bold" />
 
@@ -71,7 +71,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginStart="6dp"
                     android:text="— 80% DONE!"
-                    android:textColor="#FFFFFF"
+                    android:textColor="#ffffff"
                     android:textSize="14sp"
                     android:textStyle="bold" />
             </LinearLayout>
@@ -82,7 +82,7 @@
                 android:layout_marginTop="4dp"
                 android:letterSpacing="0.06"
                 android:text="OFFICIAL MOBILE OPTIMIZED CLIENT • PLUS V1.0"
-                android:textColor="#9AA3B0"
+                android:textColor="#a2a2a2"
                 android:textSize="10sp"
                 android:textStyle="bold" />
         </LinearLayout>
@@ -90,7 +90,7 @@
         <View
             android:layout_width="match_parent"
             android:layout_height="1dp"
-            android:background="#1E242E"
+            android:background="#232323"
             android:layout_marginBottom="14dp" />
 
         <ScrollView
@@ -104,8 +104,8 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:lineSpacingExtra="4dp"
-                android:text="CS Client — our premier Mobile Optimized Minecraft Client featuring built-in FPS boosts, advanced rendering optimizations, custom HUD overlays, and maximum gameplay features.\n\nWe are currently at 80% completion! Want early access and release day launch?\n\nHelp us reach 1,000 Subscribers on the official Craft Studio YouTube channel and we will launch CS Client immediately!"
-                android:textColor="#EDEDF2"
+                android:text="Evara Client — our premier Mobile Optimized Minecraft Client featuring built-in FPS boosts, advanced rendering optimizations, custom HUD overlays, and maximum gameplay features.\n\nWe are currently at 80% completion! Want early access and release day launch?\n\nHelp us reach 1,000 Subscribers on the official Evara YouTube channel and we will launch Evara Client immediately!"
+                android:textColor="#ededed"
                 android:textSize="13.5sp" />
         </ScrollView>
 
@@ -118,7 +118,7 @@
             android:focusable="true"
             android:gravity="center"
             android:text="► SUBSCRIBE ON YOUTUBE (1K GOAL) — PLUS V1.0"
-            android:textColor="#FFFFFF"
+            android:textColor="#ffffff"
             android:textSize="12sp"
             android:textStyle="bold"
             android:layout_marginBottom="10dp" />
@@ -132,7 +132,7 @@
             android:focusable="true"
             android:gravity="center"
             android:text="CLOSE"
-            android:textColor="#FFFFFF"
+            android:textColor="#ffffff"
             android:textSize="12.5sp"
             android:textStyle="bold" />
 

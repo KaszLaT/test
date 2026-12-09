@@ -574,7 +574,7 @@ public class LauncherPreferenceFragment extends Fragment {
             case "Miscellaneous":
                 return "Verification, capes, and extra compatibility switches that support special cases.";
             case "Sponsors":
-                return "Official partners who keep CS LAUNCHER PLUS fast, free, and professionally backed.";
+                return "Official partners who keep EVARA LAUNCHER fast, free, and professionally backed.";
             case "Performance":
                 return "Live FPS, memory telemetry and low-pause runtime tuning for steadier gameplay.";
             default:
@@ -652,7 +652,7 @@ public class LauncherPreferenceFragment extends Fragment {
         try {
             net.kdt.pojavlaunch.prefs.SharedSettings.syncIntoPreferences(context);
         } catch (Throwable ignored) {}
-        SharedPreferences mainPrefs = context.getSharedPreferences("cslauncher_settings", Context.MODE_PRIVATE);
+        SharedPreferences mainPrefs = context.getSharedPreferences("evara_settings", Context.MODE_PRIVATE);
         SharedPreferences draftPrefs = SettingsSaveManager.getDraftPrefs(context);
         SharedPreferences.Editor editor = draftPrefs.edit();
         editor.clear();
@@ -687,7 +687,7 @@ public class LauncherPreferenceFragment extends Fragment {
                 items.add(new SettingItem("perf_presets_general", SettingItem.TYPE_PRESET_PANEL,
                         "Quick Device Optimizer", "1-Click auto-tuning for your device", null));
                 items.add(new SettingItem("check_for_update_btn", SettingItem.TYPE_ACTION,
-                        "Check for updates", "See if a newer CS Launcher Plus is available", null)
+                        "Check for updates", "See if a newer Evara Launcher is available", null)
                         .setAction(() -> net.kdt.pojavlaunch.remote.FirebaseSyncManager.checkForUpdateManual(requireActivity())));
                 items.add(new SettingItem("launcher_animations", SettingItem.TYPE_DROPDOWN,
                         "Animations", "Turn launcher animations on or off", "full")
@@ -712,6 +712,40 @@ public class LauncherPreferenceFragment extends Fragment {
                         "Verify file integrity", "Validate game asset SHA checksums before launching", true));
                 items.add(new SettingItem("notification_permission_request", SettingItem.TYPE_SWITCH,
                         "Notifications", "Show download and launch notifications", false));
+                items.add(new SettingItem("discord_rpc_enabled", SettingItem.TYPE_SWITCH,
+                        "Discord Rich Presence", "Show your launcher and game activity in Discord", false));
+                items.add(new SettingItem("discord_rpc_token", SettingItem.TYPE_INPUT,
+                        "Discord account token",
+                        "Paste your Discord token (see evara.app/rpc-guide on how to find it)", ""));
+                items.add(new SettingItem("discord_rpc_test", SettingItem.TYPE_ACTION,
+                        "Test Rich Presence", "Check the Discord connection status", null)
+                        .setAction(() -> {
+                            net.kdt.pojavlaunch.discord.DiscordRichPresence.Status status =
+                                    net.kdt.pojavlaunch.discord.DiscordRichPresence.getStatus();
+                            String message;
+                            switch (status) {
+                                case CONNECTED:
+                                    message = "Connected — your activity is visible in Discord";
+                                    break;
+                                case CONNECTING:
+                                    message = "Connecting to Discord…";
+                                    break;
+                                case NO_TOKEN:
+                                    message = "Save your Discord account token first";
+                                    break;
+                                case BAD_TOKEN:
+                                    message = "Discord rejected this token — paste a fresh one";
+                                    break;
+                                case FAILED:
+                                    message = "Could not reach Discord — check your connection";
+                                    break;
+                                case DISABLED:
+                                default:
+                                    message = "Discord Rich Presence is turned off";
+                                    break;
+                            }
+                            Toast.makeText(requireContext(), message, Toast.LENGTH_LONG).show();
+                        }));
                 break;
             case "Game": {
                 int maxRAM = Tools.getMaximumRamAllocation(requireContext());
@@ -874,7 +908,7 @@ public class LauncherPreferenceFragment extends Fragment {
                     launcherItems.add(new SettingItem("perf_presets_launcher", SettingItem.TYPE_PRESET_PANEL, "Performance Presets", "", null));
                     launcherItems.add(new SettingItem("check_for_update_btn", SettingItem.TYPE_ACTION,
                             "Check for Update",
-                            "Check online for the latest CS LAUNCHER PLUS release",
+                            "Check online for the latest EVARA LAUNCHER release",
                             null).setAction(() -> {
                         net.kdt.pojavlaunch.remote.FirebaseSyncManager.checkForUpdateManual(requireActivity());
                     }));
@@ -1018,7 +1052,7 @@ public class LauncherPreferenceFragment extends Fragment {
                     List<SettingItem> advItems = new ArrayList<>();
                     advItems.add(new SettingItem("check_for_update_adv_btn", SettingItem.TYPE_ACTION,
                             "Check for Update",
-                            "Check online for the latest CS LAUNCHER PLUS release",
+                            "Check online for the latest EVARA LAUNCHER release",
                             null).setAction(() -> {
                         net.kdt.pojavlaunch.remote.FirebaseSyncManager.checkForUpdateManual(requireActivity());
                     }));
@@ -1036,7 +1070,7 @@ public class LauncherPreferenceFragment extends Fragment {
                                 .setMessage("Are you sure you want to reset all settings to defaults?")
                                 .setPositiveButton("Reset", (dialog, which) -> {
                                     mDraftPrefs.edit().clear().commit();
-                                    requireContext().getSharedPreferences("cslauncher_settings", Context.MODE_PRIVATE).edit().clear().commit();
+                                    requireContext().getSharedPreferences("evara_settings", Context.MODE_PRIVATE).edit().clear().commit();
                                     LauncherPreferences.loadPreferences(requireContext());
                                     Toast.makeText(requireContext(), "Settings reset successfully", Toast.LENGTH_SHORT).show();
                                     requireActivity().recreate();
@@ -1095,10 +1129,10 @@ public class LauncherPreferenceFragment extends Fragment {
                     }
                     sponsorItems.add(new SettingItem("infrawire_partner_info", SettingItem.TYPE_INFO,
                             "Infrawire — Official Hosting Partner",
-                            "High-Performance VPS & Cloud Hosting • Official Cloud Hosting Partner of CS LAUNCHER PLUS", null));
+                            "High-Performance VPS & Cloud Hosting • Official Cloud Hosting Partner of EVARA LAUNCHER", null));
                     sponsorItems.add(new SettingItem("infrawire_about_info", SettingItem.TYPE_INFO,
                             "Official Sponsor",
-                            "Infrawire powers CS LAUNCHER PLUS with latest-generation VPS & cloud infrastructure — NVMe SSD storage, DDR4 memory, a 10 Gbps independent global network, multi-layer Anti-DDoS protection, hourly billing from €0.007/hour and 24/7 expert support.", null));
+                            "Infrawire powers EVARA LAUNCHER with latest-generation VPS & cloud infrastructure — NVMe SSD storage, DDR4 memory, a 10 Gbps independent global network, multi-layer Anti-DDoS protection, hourly billing from €0.007/hour and 24/7 expert support.", null));
                     sponsorItems.add(new SettingItem("infrawire_view_partner_page", SettingItem.TYPE_ACTION,
                             "View Partner Page", "Plans, benefits, and promotions — inside the launcher", null)
                             .setAction(() -> Tools.swapFragment(requireActivity(),
@@ -1251,7 +1285,7 @@ public class LauncherPreferenceFragment extends Fragment {
     private void refreshFavoriteStar(@NonNull android.widget.ImageButton star, @NonNull String key) {
         boolean fav = net.kdt.pojavlaunch.prefs.SettingsMetaStore.isFavorite(star.getContext(), key);
         star.setImageResource(fav ? R.drawable.ic_csp_star_filled : R.drawable.ic_csp_star_outline);
-        star.setColorFilter(fav ? 0xFFFFFFFF : 0xFF6B7280);
+        star.setColorFilter(fav ? 0xFFFFFFFF : 0xFF727272);
     }
 
     // ══ Focus-jump: open a page and softly flash the target row ══
@@ -1470,7 +1504,7 @@ public class LauncherPreferenceFragment extends Fragment {
         boolean prevLandscape = mDraftPrefs.getBoolean("force_landscape", false);
         boolean prevNotch = LauncherPreferences.PREF_IGNORE_NOTCH;
 
-        SharedPreferences mainPrefs = context.getSharedPreferences("cslauncher_settings", Context.MODE_PRIVATE);
+        SharedPreferences mainPrefs = context.getSharedPreferences("evara_settings", Context.MODE_PRIVATE);
         SharedPreferences.Editor editor = mainPrefs.edit();
         for (Map.Entry<String, ?> entry : mDraftPrefs.getAll().entrySet()) {
             String key = entry.getKey();
@@ -1512,7 +1546,7 @@ public class LauncherPreferenceFragment extends Fragment {
     }
 
     private boolean verifySavedSettings(Context context) {
-        SharedPreferences mainPrefs = context.getSharedPreferences("cslauncher_settings", Context.MODE_PRIVATE);
+        SharedPreferences mainPrefs = context.getSharedPreferences("evara_settings", Context.MODE_PRIVATE);
         SharedPreferences draftPrefs = SettingsSaveManager.getDraftPrefs(context);
         Map<String, ?> mainMap = mainPrefs.getAll();
         Map<String, ?> draftMap = draftPrefs.getAll();
@@ -1888,6 +1922,12 @@ public class LauncherPreferenceFragment extends Fragment {
                             mPrefs.edit().putBoolean(item.key, checkedVal).apply();
                             net.kdt.pojavlaunch.prefs.SharedSettings.mirror(getContext(), item.key, checkedVal);
                             markDirty();
+                            if ("discord_rpc_enabled".equals(item.key)) {
+                                LauncherPreferences.PREF_DISCORD_RPC_ENABLED = checkedVal;
+                                try {
+                                    net.kdt.pojavlaunch.discord.DiscordRichPresence.refresh();
+                                } catch (Throwable ignored) {}
+                            }
                         }
 
                         if (item.key.equals("enableGyro") || item.key.equals("disableGestures")
@@ -2048,7 +2088,12 @@ public class LauncherPreferenceFragment extends Fragment {
                     tvSummary.setText(item.summary);
 
                     String curVal = mPrefs.getString(item.key, (String) item.defaultValue);
-                    tvSpinner.setText(curVal != null && !curVal.isEmpty() ? curVal : "Default");
+                    boolean isSecret = "discord_rpc_token".equals(item.key);
+                    if (isSecret) {
+                        tvSpinner.setText(curVal != null && !curVal.isEmpty() ? "Token saved" : "Not set");
+                    } else {
+                        tvSpinner.setText(curVal != null && !curVal.isEmpty() ? curVal : "Default");
+                    }
                     View inputChevron = itemView.findViewById(R.id.setting_chevron);
                     if (inputChevron instanceof ImageView) ((ImageView) inputChevron).setImageResource(R.drawable.ic_chevron_right);
 
@@ -2064,8 +2109,18 @@ public class LauncherPreferenceFragment extends Fragment {
                                 .setPositiveButton(android.R.string.ok, (dialog, which) -> {
                                     String input = et.getText().toString();
                                     mPrefs.edit().putString(item.key, input).apply();
-                                    tvSpinner.setText(input.isEmpty() ? "Default" : input);
+                                    if (isSecret) {
+                                        tvSpinner.setText(input.isEmpty() ? "Not set" : "Token saved");
+                                    } else {
+                                        tvSpinner.setText(input.isEmpty() ? "Default" : input);
+                                    }
                                     markDirty();
+                                    if (isSecret) {
+                                        LauncherPreferences.PREF_DISCORD_RPC_TOKEN = input.trim();
+                                        try {
+                                            net.kdt.pojavlaunch.discord.DiscordRichPresence.refresh();
+                                        } catch (Throwable ignored) {}
+                                    }
                                 })
                                 .setNegativeButton(android.R.string.cancel, null)
                                 .show();
@@ -2469,7 +2524,7 @@ public class LauncherPreferenceFragment extends Fragment {
             try {
                 android.content.SharedPreferences p = LauncherPreferences.DEFAULT_PREF != null
                         ? LauncherPreferences.DEFAULT_PREF
-                        : ctx.getSharedPreferences("cslauncher_settings", Context.MODE_PRIVATE);
+                        : ctx.getSharedPreferences("evara_settings", Context.MODE_PRIVATE);
                 android.content.SharedPreferences.Editor e = p.edit();
                 e.putInt("allocation", ram);
                 e.putInt("resolutionRatio", resolution);
@@ -2526,7 +2581,7 @@ public class LauncherPreferenceFragment extends Fragment {
             try {
                 android.content.SharedPreferences p = LauncherPreferences.DEFAULT_PREF != null
                         ? LauncherPreferences.DEFAULT_PREF
-                        : panel.getContext().getSharedPreferences("cslauncher_settings", Context.MODE_PRIVATE);
+                        : panel.getContext().getSharedPreferences("evara_settings", Context.MODE_PRIVATE);
                 cur = p.getString("perfPreset", null);
             } catch (Throwable ignored) {}
             if ("low".equals(cur)) { state.setText("4GB ACTIVE"); state.setVisibility(View.VISIBLE); }
@@ -2576,21 +2631,21 @@ public class LauncherPreferenceFragment extends Fragment {
 
             TextView overlineView = new TextView(context);
             overlineView.setText(overline);
-            overlineView.setTextColor(Color.parseColor("#B9BBC4"));
+            overlineView.setTextColor(Color.parseColor("#bbbbbb"));
             overlineView.setTextSize(10);
             overlineView.setTypeface(overlineView.getTypeface(), android.graphics.Typeface.BOLD);
             overlineView.setLetterSpacing(0.12f);
 
             TextView titleView = new TextView(context);
             titleView.setText(title);
-            titleView.setTextColor(Color.parseColor("#F0F0F3"));
+            titleView.setTextColor(Color.parseColor("#f0f0f0"));
             titleView.setTextSize(16);
             titleView.setTypeface(titleView.getTypeface(), android.graphics.Typeface.BOLD);
             titleView.setPadding(0, dp(4), 0, 0);
 
             TextView summaryView = new TextView(context);
             summaryView.setText(summary);
-            summaryView.setTextColor(Color.parseColor("#9C9CA8"));
+            summaryView.setTextColor(Color.parseColor("#9d9d9d"));
             summaryView.setTextSize(12);
             summaryView.setPadding(0, dp(4), 0, 0);
 
@@ -2649,7 +2704,7 @@ public class LauncherPreferenceFragment extends Fragment {
                 android.widget.ImageView glyph = card.findViewById(R.id.pin_card_glyph);
                 glyph.setImageResource(isFavorite
                         ? R.drawable.ic_csp_star_filled : R.drawable.ic_csp_recent);
-                glyph.setColorFilter(isFavorite ? 0xFFFFFFFF : 0xFF9CA3AF);
+                glyph.setColorFilter(isFavorite ? 0xFFFFFFFF : 0xFFA2A2A2);
 
                 View remove = card.findViewById(R.id.pin_card_remove);
                 if (isFavorite) {

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- ═══════════════════════════════════════════════════════════════════
-     CS LAUNCHER PLUS • HOME SHORTCUT CREATOR — NEXT-GEN REDESIGN
+     EVARA LAUNCHER • HOME SHORTCUT CREATOR — NEXT-GEN REDESIGN
      IDs and widget contracts 100% preserved.
      ═══════════════════════════════════════════════════════════════════ -->
 <androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
@@ -8,7 +8,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#0A0B10"
+    android:background="#0b0b0b"
     android:fillViewport="true"
     android:overScrollMode="never">
 
@@ -34,7 +34,7 @@
                 android:background="@drawable/st_btn_ghost"
                 android:contentDescription="@string/global_back"
                 android:src="@drawable/ic_arrow_back_white"
-                app:tint="#C5C8D4" />
+                app:tint="#c8c8c8" />
 
             <LinearLayout
                 android:layout_width="0dp"
@@ -48,7 +48,7 @@
                     android:layout_height="wrap_content"
                     android:fontFamily="sans-serif-medium"
                     android:text="1-Tap Shortcut Creator"
-                    android:textColor="#FFFFFF"
+                    android:textColor="#ffffff"
                     android:textSize="17sp"
                     android:textStyle="bold" />
 
@@ -60,7 +60,7 @@
                     android:ellipsize="end"
                     android:maxLines="1"
                     android:text="Pin instant launch shortcut to Home Screen"
-                    android:textColor="#7C8494"
+                    android:textColor="#838383"
                     android:textSize="11.5sp" />
             </LinearLayout>
 
@@ -71,7 +71,7 @@
                 android:background="@drawable/st_btn_ghost"
                 android:contentDescription="@string/shortcut_manage_title"
                 android:src="@drawable/ic_shortcut_manage"
-                app:tint="#5BD097" />
+                app:tint="#b3b3b3" />
         </LinearLayout>
 
         <!-- ── Unsupported Launcher Warning Banner ────────────────── -->
@@ -84,7 +84,7 @@
             android:fontFamily="sans-serif-medium"
             android:padding="12dp"
             android:text="@string/shortcut_pin_unsupported"
-            android:textColor="#D8C79A"
+            android:textColor="#c7c7c7"
             android:textSize="11.5sp"
             android:visibility="gone" />
 
@@ -125,7 +125,7 @@
                     android:gravity="center"
                     android:maxLines="1"
                     android:text="Vanilla 1.21"
-                    android:textColor="#FFFFFF"
+                    android:textColor="#ffffff"
                     android:textSize="10.5sp" />
             </LinearLayout>
 
@@ -141,7 +141,7 @@
                     android:layout_height="wrap_content"
                     android:fontFamily="monospace"
                     android:text="HOME SCREEN PREVIEW"
-                    android:textColor="#5BD097"
+                    android:textColor="#b3b3b3"
                     android:textSize="10sp"
                     android:textStyle="bold" />
 
@@ -152,7 +152,7 @@
                     android:layout_marginTop="4dp"
                     android:lineSpacingExtra="2dp"
                     android:text="Your launcher or home screen will render this exact icon with high-DPI scaling and dynamic badge."
-                    android:textColor="#8890A0"
+                    android:textColor="#8f8f8f"
                     android:textSize="11.5sp" />
             </LinearLayout>
         </LinearLayout>
@@ -187,11 +187,11 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="6dp"
-            app:boxBackgroundColor="#10131B"
-            app:boxStrokeColor="#5BD097"
+            app:boxBackgroundColor="#131313"
+            app:boxStrokeColor="#b3b3b3"
             app:counterEnabled="true"
             app:counterMaxLength="25"
-            app:hintTextColor="#5BD097"
+            app:hintTextColor="#b3b3b3"
             android:hint="Home Tile Label">
 
             <com.google.android.material.textfield.TextInputEditText
@@ -201,7 +201,7 @@
                 android:fontFamily="sans-serif-medium"
                 android:inputType="text"
                 android:maxLines="1"
-                android:textColor="#FFFFFF"
+                android:textColor="#ffffff"
                 android:textSize="14sp" />
         </com.google.android.material.textfield.TextInputLayout>
 
@@ -227,9 +227,9 @@
                 android:insetTop="0dp"
                 android:insetBottom="0dp"
                 android:text="Profile"
-                android:textColor="#FFFFFF"
+                android:textColor="#ffffff"
                 android:textSize="10.5sp"
-                app:backgroundTint="#181B26"
+                app:backgroundTint="#1b1b1b"
                 app:cornerRadius="8dp" />
 
             <com.google.android.material.button.MaterialButton
@@ -242,9 +242,9 @@
                 android:insetTop="0dp"
                 android:insetBottom="0dp"
                 android:text="Skin Face"
-                android:textColor="#FFFFFF"
+                android:textColor="#ffffff"
                 android:textSize="10.5sp"
-                app:backgroundTint="#181B26"
+                app:backgroundTint="#1b1b1b"
                 app:cornerRadius="8dp" />
 
             <com.google.android.material.button.MaterialButton
@@ -257,9 +257,9 @@
                 android:insetTop="0dp"
                 android:insetBottom="0dp"
                 android:text="Loader"
-                android:textColor="#FFFFFF"
+                android:textColor="#ffffff"
                 android:textSize="10.5sp"
-                app:backgroundTint="#181B26"
+                app:backgroundTint="#1b1b1b"
                 app:cornerRadius="8dp" />
 
             <com.google.android.material.button.MaterialButton
@@ -272,9 +272,9 @@
                 android:insetTop="0dp"
                 android:insetBottom="0dp"
                 android:text="Custom"
-                android:textColor="#FFFFFF"
+                android:textColor="#ffffff"
                 android:textSize="10.5sp"
-                app:backgroundTint="#181B26"
+                app:backgroundTint="#1b1b1b"
                 app:cornerRadius="8dp" />
         </LinearLayout>
 
@@ -299,9 +299,9 @@
                 android:layout_height="40dp"
                 android:layout_weight="1"
                 android:text="Squircle"
-                android:textColor="#C5C8D4"
+                android:textColor="#c8c8c8"
                 android:textSize="10sp"
-                app:strokeColor="#222736" />
+                app:strokeColor="#272727" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/shape_circle"
@@ -310,9 +310,9 @@
                 android:layout_height="40dp"
                 android:layout_weight="1"
                 android:text="Circle"
-                android:textColor="#C5C8D4"
+                android:textColor="#c8c8c8"
                 android:textSize="10sp"
-                app:strokeColor="#222736" />
+                app:strokeColor="#272727" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/shape_rounded"
@@ -321,9 +321,9 @@
                 android:layout_height="40dp"
                 android:layout_weight="1"
                 android:text="Rounded"
-                android:textColor="#C5C8D4"
+                android:textColor="#c8c8c8"
                 android:textSize="10sp"
-                app:strokeColor="#222736" />
+                app:strokeColor="#272727" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/shape_square"
@@ -332,9 +332,9 @@
                 android:layout_height="40dp"
                 android:layout_weight="1"
                 android:text="Square"
-                android:textColor="#C5C8D4"
+                android:textColor="#c8c8c8"
                 android:textSize="10sp"
-                app:strokeColor="#222736" />
+                app:strokeColor="#272727" />
         </com.google.android.material.button.MaterialButtonToggleGroup>
 
         <!-- ── Section: Advanced Settings & Badging ───────────────── -->
@@ -358,7 +358,7 @@
                 android:checked="true"
                 android:fontFamily="sans-serif-medium"
                 android:text="@string/shortcut_option_adaptive"
-                android:textColor="#FFFFFF"
+                android:textColor="#ffffff"
                 android:textSize="12.5sp" />
 
             <TextView
@@ -370,7 +370,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
                 android:layout_marginVertical="10dp"
-                android:background="#161924" />
+                android:background="#191919" />
 
             <com.google.android.material.materialswitch.MaterialSwitch
                 android:id="@+id/shortcut_switch_badge"
@@ -379,7 +379,7 @@
                 android:checked="true"
                 android:fontFamily="sans-serif-medium"
                 android:text="@string/shortcut_option_badge"
-                android:textColor="#FFFFFF"
+                android:textColor="#ffffff"
                 android:textSize="12.5sp" />
 
             <TextView
@@ -391,7 +391,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
                 android:layout_marginVertical="10dp"
-                android:background="#161924" />
+                android:background="#191919" />
 
             <com.google.android.material.materialswitch.MaterialSwitch
                 android:id="@+id/shortcut_switch_dynamic"
@@ -400,7 +400,7 @@
                 android:checked="true"
                 android:fontFamily="sans-serif-medium"
                 android:text="@string/shortcut_option_dynamic"
-                android:textColor="#FFFFFF"
+                android:textColor="#ffffff"
                 android:textSize="12.5sp" />
 
             <TextView
@@ -418,7 +418,7 @@
             android:background="@drawable/st_btn_primary"
             android:letterSpacing="0.06"
             android:text="+ PIN SHORTCUT TO HOME SCREEN"
-            android:textColor="#0B0B0E"
+            android:textColor="#0b0b0b"
             android:textSize="13sp"
             android:textStyle="bold" />
 

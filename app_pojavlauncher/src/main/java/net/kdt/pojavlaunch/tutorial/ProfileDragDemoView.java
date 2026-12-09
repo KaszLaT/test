@@ -59,14 +59,14 @@ import net.kdt.pojavlaunch.R;
  */
 public final class ProfileDragDemoView extends FrameLayout {
 
-    private static final int   FINGER_COLOR     = 0xFF8B5CF6;
-    private static final int   FINGER_HIGHLIGHT = 0xFFA78BFA;
-    private static final int   FINGER_SHADOW    = 0x446B3FC6;
-    private static final int   FINGER_BORDER    = 0xFFC4B5FD;
+    private static final int   FINGER_COLOR     = 0xFF717171;
+    private static final int   FINGER_HIGHLIGHT = 0xFF999999;
+    private static final int   FINGER_SHADOW    = 0x44525252;
+    private static final int   FINGER_BORDER    = 0xFFBDBDBD;
     private static final float FINGER_SIZE_DP   = 46f;
 
-    private static final int   GLOW_COLOR  = 0x3D8B5CF6;
-    private static final int   GLOW_BORDER = 0xCC9F7BFF;
+    private static final int   GLOW_COLOR  = 0x3D717171;
+    private static final int   GLOW_BORDER = 0xCC8C8C8C;
 
     private static final long  T_APPROACH = 420;
     private static final long  T_PRESS    = 260;
@@ -393,7 +393,7 @@ public final class ProfileDragDemoView extends FrameLayout {
         chip.setTextSize(11f);
         chip.setGravity(Gravity.CENTER);
         chip.setPadding(dp(12), dp(5), dp(12), dp(5));
-        chip.setBackgroundColor(0xE6140F24);
+        chip.setBackgroundColor(0xE6121212);
         try {
             Typeface mc = ResourcesCompat.getFont(getContext(), R.font.minecraftia);
             chip.setTypeface(mc);

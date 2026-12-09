@@ -1,0 +1,46 @@
+name: Build Evara APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ['vibe/**', 'apk/**']
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      - name: Accept Android SDK licenses
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+
+      - name: Build release APK
+        run: |
+          chmod +x gradlew
+          ./gradlew :app_pojavlauncher:assembleRelease --no-daemon -PversionSuffix=".${{ github.run_number }}"
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Evara-APK-build-${{ github.run_number }}
+          path: app_pojavlauncher/build/outputs/apk/release/*.apk
+          if-no-files-found: error
+          retention-days: 90
+
+      - name: Deliver to Discord
+        if: env.DISCORD_WEBHOOK != ''
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        run: |
+          APK=$(ls app_pojavlauncher/build/outputs/apk/release/*.apk | head -1)
+          curl -s -F "payload_json={\"content\":\"🚀 **Evara Launcher test build #${{ github.run_number }}** — download and install\"}" \
+               -F "file1=@${APK}" \
+               "$DISCORD_WEBHOOK"

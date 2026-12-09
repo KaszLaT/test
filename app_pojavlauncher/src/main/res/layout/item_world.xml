@@ -53,7 +53,7 @@
                 android:includeFontPadding="false"
                 android:letterSpacing="0.02"
                 android:maxLines="1"
-                android:textColor="#FFFFFF"
+                android:textColor="#ffffff"
                 android:textSize="13.5sp"
                 tools:text="My Survival Base" />
 
@@ -64,7 +64,7 @@
                 android:layout_marginTop="3dp"
                 android:ellipsize="end"
                 android:maxLines="1"
-                android:textColor="#9CA3AF"
+                android:textColor="#a2a2a2"
                 android:textSize="9.5sp"
                 tools:text="1.20.1  •  2d ago" />
         </LinearLayout>
@@ -78,7 +78,7 @@
             android:contentDescription="@string/cs_world_actions"
             android:padding="7dp"
             android:src="@drawable/ic_cs_more"
-            app:tint="#9CA3AF" />
+            app:tint="#a2a2a2" />
     </LinearLayout>
 
     <!-- ── Bottom row: chips ── -->
@@ -95,7 +95,7 @@
             android:background="@drawable/bg_cs_chip"
             android:gravity="center"
             android:paddingHorizontal="8dp"
-            android:textColor="#9CA3AF"
+            android:textColor="#a2a2a2"
             android:textSize="9sp"
             android:textStyle="bold"
             tools:text="842 MB" />
@@ -108,7 +108,7 @@
             android:background="@drawable/bg_cs_chip_accent"
             android:gravity="center"
             android:paddingHorizontal="8dp"
-            android:textColor="#FFFFFF"
+            android:textColor="#ffffff"
             android:textSize="9sp"
             android:textStyle="bold"
             android:visibility="gone"

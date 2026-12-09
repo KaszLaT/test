@@ -2,7 +2,7 @@
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#B0000000"
+    android:background="#b0000000"
     android:gravity="center"
     android:clickable="true"
     android:focusable="true">
@@ -32,7 +32,7 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:text="UPDATE"
-                android:textColor="#FFFFFF"
+                android:textColor="#ffffff"
                 android:textSize="17sp"
                 android:textStyle="bold"
                 android:letterSpacing="0.05" />
@@ -45,7 +45,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="New version available"
-            android:textColor="#D0D0D0"
+            android:textColor="#d0d0d0"
             android:textSize="13.5sp"
             android:textStyle="bold"
             android:layout_marginBottom="12dp" />
@@ -68,7 +68,7 @@
                 android:id="@+id/tv_update_changelog"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:textColor="#EDEDF2"
+                android:textColor="#ededed"
                 android:textSize="13sp"
                 android:lineSpacingExtra="3dp"
                 android:text="New features / changes" />
@@ -89,7 +89,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="Downloading update... 0%"
-                android:textColor="#FFFFFF"
+                android:textColor="#ffffff"
                 android:textSize="12.5sp"
                 android:textStyle="bold"
                 android:layout_marginBottom="6dp" />
@@ -119,7 +119,7 @@
                 android:layout_height="42dp"
                 android:layout_weight="1"
                 android:text="Later"
-                android:textColor="#D0D0D0"
+                android:textColor="#d0d0d0"
                 android:textSize="13.5sp"
                 android:textStyle="bold"
                 android:gravity="center"
@@ -134,7 +134,7 @@
                 android:layout_height="42dp"
                 android:layout_weight="1"
                 android:text="UPDATE"
-                android:textColor="#FFFFFF"
+                android:textColor="#ffffff"
                 android:textSize="13.5sp"
                 android:textStyle="bold"
                 android:gravity="center"

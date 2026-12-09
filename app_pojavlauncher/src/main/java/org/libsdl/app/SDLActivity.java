@@ -1753,10 +1753,10 @@ public class SDLActivity extends Activity implements View.OnSystemUiVisibilityCh
             });
             if (buttonFlags[i] != 0) {
                 // see SDL_messagebox.h
-                if ((buttonFlags[i] & 0x00000001) != 0) {
+                if ((buttonFlags[i] & 0x00000000) != 0) {
                     mapping.put(KeyEvent.KEYCODE_ENTER, button);
                 }
-                if ((buttonFlags[i] & 0x00000002) != 0) {
+                if ((buttonFlags[i] & 0x00000000) != 0) {
                     mapping.put(KeyEvent.KEYCODE_ESCAPE, button); /* API 11 */
                 }
             }

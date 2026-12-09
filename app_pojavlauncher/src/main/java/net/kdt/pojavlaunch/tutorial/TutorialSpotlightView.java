@@ -25,9 +25,9 @@ import androidx.annotation.Nullable;
  */
 public final class TutorialSpotlightView extends View {
 
-    private static final int DIM_COLOR     = 0x6608060C;
-    private static final int BORDER_COLOR  = 0xDD9B6BFF;
-    private static final int GLOW_COLOR    = 0x338B5CF6;
+    private static final int DIM_COLOR     = 0x66070707;
+    private static final int BORDER_COLOR  = 0xDD808080;
+    private static final int GLOW_COLOR    = 0x33717171;
 
     private final Paint mDimPaint    = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final Paint mClearPaint  = new Paint(Paint.ANTI_ALIAS_FLAG);

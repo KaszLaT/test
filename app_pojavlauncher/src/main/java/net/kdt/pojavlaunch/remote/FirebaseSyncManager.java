@@ -43,7 +43,7 @@ import java.util.Map;
 import java.util.concurrent.atomic.AtomicBoolean;
 
 /**
- * CS Launcher Plus — Firebase real-time sync (admin panel driven).
+ * Evara Launcher — Firebase real-time sync (admin panel driven).
  *
  * Uses the official Firebase SDK (google-services.json):
  *   • announcements  → /announcements/{id}   (popup / card / page, markdown)
@@ -120,7 +120,7 @@ public final class FirebaseSyncManager {
     private static SharedPreferences prefs(Context ctx) {
         return LauncherPreferences.DEFAULT_PREF != null
                 ? LauncherPreferences.DEFAULT_PREF
-                : ctx.getSharedPreferences("cslauncher_settings", Context.MODE_PRIVATE);
+                : ctx.getSharedPreferences("evara_settings", Context.MODE_PRIVATE);
     }
 
     private static String dbUrlFromPrefs(Context ctx) {
@@ -655,7 +655,7 @@ public final class FirebaseSyncManager {
         if (hasUpdate()) {
             checkForUpdate(act);
         } else {
-            CsPopup.show(act, "✅ CS LAUNCHER PLUS is up to date!");
+            CsPopup.show(act, "✅ EVARA LAUNCHER is up to date!");
         }
     }
 }

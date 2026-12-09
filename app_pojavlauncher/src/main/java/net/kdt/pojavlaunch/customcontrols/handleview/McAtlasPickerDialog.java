@@ -132,14 +132,14 @@ public final class McAtlasPickerDialog {
         rootColumn.setOrientation(LinearLayout.VERTICAL);
         TextView title = new TextView(context);
         title.setText("MINECRAFT SPRITE ATLAS");
-        title.setTextColor(0xFFF0F1F5);
+        title.setTextColor(0xFFF1F1F1);
         title.setTextSize(12);
         title.setTypeface(null, android.graphics.Typeface.BOLD);
         title.setLetterSpacing(0.08f);
         title.setPadding((int) (16 * d), (int) (14 * d), (int) (16 * d), 0);
         TextView sub = new TextView(context);
         sub.setText("Tap a sprite to use it as this button's icon");
-        sub.setTextColor(0xFF8D93A1);
+        sub.setTextColor(0xFF939393);
         sub.setTextSize(9.5f);
         sub.setPadding((int) (16 * d), (int) (2 * d), (int) (16 * d), 0);
         rootColumn.addView(title);
@@ -169,7 +169,7 @@ public final class McAtlasPickerDialog {
                     cell.addView(image, new LinearLayout.LayoutParams((int) (52 * d), (int) (34 * d)));
                     label = new TextView(context);
                     label.setTextSize(8f);
-                    label.setTextColor(0xFFC6CAD3);
+                    label.setTextColor(0xFFCACACA);
                     label.setGravity(Gravity.CENTER);
                     label.setMaxLines(1);
                     LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(

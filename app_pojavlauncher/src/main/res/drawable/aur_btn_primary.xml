@@ -7,8 +7,8 @@
             <corners android:radius="14dp" />
             <gradient
                 android:angle="0"
-                android:startColor="#F4F5F7"
-                android:endColor="#C9CDD6" />
+                android:startColor="#f5f5f5"
+                android:endColor="#cdcdcd" />
         </shape>
     </item>
 </ripple>

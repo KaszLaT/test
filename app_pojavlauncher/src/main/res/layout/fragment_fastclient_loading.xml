@@ -5,7 +5,7 @@
     android:id="@+id/layout_fastclient_loading"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#0A0A0A">
+    android:background="#0a0a0a">
 
     <LinearLayout
         android:layout_width="0dp"
@@ -32,7 +32,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Installing FastClient..."
-            android:textColor="#FFFFFF"
+            android:textColor="#ffffff"
             android:textSize="@dimen/_16ssp"
             android:textStyle="bold"
             android:letterSpacing="0.03"
@@ -43,7 +43,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="v1.6.2"
-            android:textColor="#FFFFFF"
+            android:textColor="#ffffff"
             android:textSize="@dimen/_12ssp"
             android:textStyle="bold"
             android:layout_marginBottom="@dimen/_28sdp" />
@@ -77,7 +77,7 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:text="Preparing installation..."
-                android:textColor="#AAAAAA"
+                android:textColor="#aaaaaa"
                 android:textSize="@dimen/_11ssp" />
 
             <TextView
@@ -85,7 +85,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="0%"
-                android:textColor="#FFFFFF"
+                android:textColor="#ffffff"
                 android:textSize="@dimen/_11ssp"
                 android:textStyle="bold" />
 

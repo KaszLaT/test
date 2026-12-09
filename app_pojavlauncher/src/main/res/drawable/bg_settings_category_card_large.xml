@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ripple xmlns:android="http://schemas.android.com/apk/res/android"
-    android:color="#28D0D0D0">
+    android:color="#28d0d0d0">
     <item android:id="@android:id/mask">
         <shape android:shape="rectangle">
-            <solid android:color="#FFFFFF" />
+            <solid android:color="#ffffff" />
             <corners android:radius="22dp" />
         </shape>
     </item>
@@ -13,26 +13,26 @@
                 <shape android:shape="rectangle">
                     <gradient
                         android:angle="135"
-                        android:startColor="#22222B"
-                        android:centerColor="#1B1B22"
-                        android:endColor="#121216" />
+                        android:startColor="#232323"
+                        android:centerColor="#1c1c1c"
+                        android:endColor="#121212" />
                     <corners android:radius="22dp" />
                     <stroke
                         android:width="1dp"
-                        android:color="#66D0D0D0" />
+                        android:color="#66d0d0d0" />
                 </shape>
             </item>
             <item>
                 <shape android:shape="rectangle">
                     <gradient
                         android:angle="135"
-                        android:startColor="#1B1B22"
-                        android:centerColor="#141419"
-                        android:endColor="#101014" />
+                        android:startColor="#1c1c1c"
+                        android:centerColor="#141414"
+                        android:endColor="#101010" />
                     <corners android:radius="22dp" />
                     <stroke
                         android:width="1dp"
-                        android:color="#1EFFFFFF" />
+                        android:color="#1effffff" />
                 </shape>
             </item>
         </selector>

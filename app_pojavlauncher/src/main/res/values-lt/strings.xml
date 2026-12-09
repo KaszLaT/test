@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
     <!-- App name part -->
-    <string name="app_name">CS Launcher Plus</string>
+    <string name="app_name">Evara Launcher</string>
     <!-- Action bar part -->
     <!-- Languages list part -->
     <!-- Login strings -->
@@ -243,6 +243,6 @@
     <string name="controller_button_select">Pasirinkti</string>
     <string name="customctrl_visibility_title">Matomumas</string>
     <string name="preference_experimental_title">Eksperimentiniai dalykai</string>
-    <string name="app_short_name">CS Launcher Plus</string>
+    <string name="app_short_name">Evara Launcher</string>
     <string name="download">Download</string>
 </resources>

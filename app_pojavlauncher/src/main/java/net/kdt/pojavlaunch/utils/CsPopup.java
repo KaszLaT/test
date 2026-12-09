@@ -61,7 +61,7 @@ public final class CsPopup {
             if (iconRes != null) {
                 ImageView icon = new ImageView(context);
                 icon.setImageResource(iconRes);
-                icon.setColorFilter(0xFF8FEBBC);
+                icon.setColorFilter(0xFFD4D4D4);
                 int s = (int) (18 * density);
                 LinearLayout.LayoutParams ilp = new LinearLayout.LayoutParams(s, s);
                 ilp.setMarginEnd((int) (10 * density));
@@ -70,7 +70,7 @@ public final class CsPopup {
 
             TextView text = new TextView(context);
             text.setText(message);
-            text.setTextColor(0xFFF0F0F3);
+            text.setTextColor(0xFFF0F0F0);
             text.setTextSize(12.5f);
             text.setTypeface(Typeface.DEFAULT_BOLD);
             text.setIncludeFontPadding(false);

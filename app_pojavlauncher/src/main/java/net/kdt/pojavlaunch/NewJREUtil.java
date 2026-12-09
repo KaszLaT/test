@@ -178,11 +178,44 @@ public class NewJREUtil {
     private static String getJreSource(int javaVersion, String arch){
         return String.format("https://github.com/AngelAuraMC/angelauramc-openjdk-build/releases/download/download_jre%1$s/jre%1$s-android-%2$s.tar.xz", javaVersion, arch);
     }
+
+    /**
+     * Fallback sources for the same runtime archive. GitHub release downloads
+     * are unreachable on some networks; when the primary source stalls, the
+     * proxies below give the install a second (and third) chance instead of
+     * leaving the launch overlay on "Loading runtime" until it dies.
+     */
+    private static final String[] JRE_SOURCE_PROXIES = {
+            "https://gh-proxy.com/",
+            "https://ghproxy.net/",
+    };
     /**
      * @return whether installation was successful or not
      */
     private static void validateRuntimeDownload(Context context,int javaVersion){if(!isOnline(context)){net.kdt.pojavlaunch.launch.LaunchTracker.fail();throw new RuntimeException(context.getString(R.string.multirt_no_internet));}if(!isJavaVersionAvailableForDownload(javaVersion))throw new RuntimeException("This is not an available JRE version");if(getDeviceArchitecture()==Architecture.ARCH_X86&&javaVersion>=21)throw new RuntimeException("x86 is not supported on Java"+javaVersion);}
-    public static File downloadRuntimeArchive(Context context,int javaVersion,String progressRecord){validateRuntimeDownload(context,javaVersion);net.kdt.pojavlaunch.launch.LaunchTracker.runtime();String arch=archAsString(getDeviceArchitecture());File output=new File(Tools.DIR_CACHE,String.format("jre%s-android-%s.tar.xz",javaVersion,arch));DownloaderProgressWrapper monitor=new DownloaderProgressWrapper(R.string.newdl_downloading_jre_runtime,progressRecord);monitor.extraString=Integer.toString(javaVersion);try{DownloadUtils.downloadFileMonitored(getJreSource(javaVersion,arch),output,null,monitor);return output;}catch(IOException e){throw new RuntimeException("Failed to download Java "+javaVersion+" for "+arch,e);}}
+    public static File downloadRuntimeArchive(Context context,int javaVersion,String progressRecord){
+        validateRuntimeDownload(context,javaVersion);
+        net.kdt.pojavlaunch.launch.LaunchTracker.runtime();
+        String arch=archAsString(getDeviceArchitecture());
+        File output=new File(Tools.DIR_CACHE,String.format("jre%s-android-%s.tar.xz",javaVersion,arch));
+        DownloaderProgressWrapper monitor=new DownloaderProgressWrapper(R.string.newdl_downloading_jre_runtime,progressRecord);
+        monitor.extraString=Integer.toString(javaVersion);
+        String primary=getJreSource(javaVersion,arch);
+        String[] sources=new String[1+JRE_SOURCE_PROXIES.length];
+        sources[0]=primary;
+        for(int i=0;i<JRE_SOURCE_PROXIES.length;i++)sources[i+1]=JRE_SOURCE_PROXIES[i]+primary;
+        IOException lastFailure=null;
+        for(String source:sources){
+            try{
+                DownloadUtils.downloadFileMonitored(source,output,null,monitor);
+                return output;
+            }catch(IOException e){
+                lastFailure=e;
+                android.util.Log.w("NewJREAuto","Runtime source failed, trying next: "+source);
+            }
+        }
+        throw new RuntimeException("Failed to download Java "+javaVersion+" for "+arch,lastFailure);
+    }
     public static void installRuntimeArchive(File archive,int javaVersion){try{String name="External-"+javaVersion;MultiRTUtils.installRuntimeNamed(NATIVE_LIB_DIR,new FileInputStream(archive),name);MultiRTUtils.postPrepare(name);archive.delete();}catch(IOException e){throw new RuntimeException("Failed to install Java "+javaVersion,e);}}
     private static void tryDownloadRuntime(Context activity,int javaVersion){File archive=downloadRuntimeArchive(activity,javaVersion,ProgressLayout.UNPACK_RUNTIME);installRuntimeArchive(archive,javaVersion);}
 

@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#050608">
+    android:background="#060606">
 
     <LinearLayout
         android:id="@+id/profile_log_toolbar"
@@ -16,18 +16,18 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent">
         <FrameLayout android:id="@+id/profile_log_back" android:layout_width="38dp" android:layout_height="38dp" android:background="@drawable/bg_skin_slot_action" android:clickable="true" android:focusable="true">
-            <ImageView android:layout_width="16dp" android:layout_height="16dp" android:layout_gravity="center" android:contentDescription="Back" android:src="@drawable/ic_arrow_back" app:tint="#F0F0F2" />
+            <ImageView android:layout_width="16dp" android:layout_height="16dp" android:layout_gravity="center" android:contentDescription="Back" android:src="@drawable/ic_arrow_back" app:tint="#f0f0f0" />
         </FrameLayout>
         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:layout_weight="1" android:orientation="vertical">
-            <TextView android:id="@+id/profile_log_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="1" android:text="LATEST PROFILE LOG" android:textColor="#FAFAFA" android:textSize="15sp" android:textStyle="bold" />
-            <TextView android:id="@+id/profile_log_meta" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:ellipsize="end" android:maxLines="1" android:textColor="#88898E" android:textSize="8.5sp" />
+            <TextView android:id="@+id/profile_log_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="1" android:text="LATEST PROFILE LOG" android:textColor="#fafafa" android:textSize="15sp" android:textStyle="bold" />
+            <TextView android:id="@+id/profile_log_meta" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:ellipsize="end" android:maxLines="1" android:textColor="#898989" android:textSize="8.5sp" />
         </LinearLayout>
-        <TextView android:id="@+id/profile_log_copy" android:layout_width="72dp" android:layout_height="36dp" android:background="@drawable/bg_skin_slot_action" android:clickable="true" android:focusable="true" android:gravity="center" android:minHeight="0dp" android:stateListAnimator="@null" android:text="COPY" android:textColor="#F0F0F2" android:textSize="8sp" android:textStyle="bold" />
-        <TextView android:id="@+id/profile_log_share" android:layout_width="80dp" android:layout_height="36dp" android:layout_marginStart="6dp" android:background="@drawable/bg_skin_slot_action" android:clickable="true" android:focusable="true" android:gravity="center" android:minHeight="0dp" android:stateListAnimator="@null" android:text="SHARE" android:textColor="#F0F0F2" android:textSize="8sp" android:textStyle="bold" />
-        <TextView android:id="@+id/profile_log_upload" android:layout_width="104dp" android:layout_height="36dp" android:layout_marginStart="6dp" android:background="@drawable/bg_skin_slot_active" android:clickable="true" android:focusable="true" android:gravity="center" android:minHeight="0dp" android:stateListAnimator="@null" android:text="MCLO.GS" android:textColor="#FAFAFA" android:textSize="8sp" android:textStyle="bold" />
+        <TextView android:id="@+id/profile_log_copy" android:layout_width="72dp" android:layout_height="36dp" android:background="@drawable/bg_skin_slot_action" android:clickable="true" android:focusable="true" android:gravity="center" android:minHeight="0dp" android:stateListAnimator="@null" android:text="COPY" android:textColor="#f0f0f0" android:textSize="8sp" android:textStyle="bold" />
+        <TextView android:id="@+id/profile_log_share" android:layout_width="80dp" android:layout_height="36dp" android:layout_marginStart="6dp" android:background="@drawable/bg_skin_slot_action" android:clickable="true" android:focusable="true" android:gravity="center" android:minHeight="0dp" android:stateListAnimator="@null" android:text="SHARE" android:textColor="#f0f0f0" android:textSize="8sp" android:textStyle="bold" />
+        <TextView android:id="@+id/profile_log_upload" android:layout_width="104dp" android:layout_height="36dp" android:layout_marginStart="6dp" android:background="@drawable/bg_skin_slot_active" android:clickable="true" android:focusable="true" android:gravity="center" android:minHeight="0dp" android:stateListAnimator="@null" android:text="MCLO.GS" android:textColor="#fafafa" android:textSize="8sp" android:textStyle="bold" />
     </LinearLayout>
 
-    <View android:id="@+id/profile_log_divider" android:layout_width="0dp" android:layout_height="1dp" android:background="#292A31" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/profile_log_toolbar" />
+    <View android:id="@+id/profile_log_divider" android:layout_width="0dp" android:layout_height="1dp" android:background="#2a2a2a" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/profile_log_toolbar" />
 
     <FrameLayout
         android:id="@+id/profile_log_console"
@@ -53,12 +53,12 @@
                     android:includeFontPadding="false"
                     android:lineSpacingExtra="3dp"
                     android:padding="14dp"
-                    android:textColor="#F2F2F2"
+                    android:textColor="#f2f2f2"
                     android:textIsSelectable="true"
                     android:textSize="11sp" />
             </HorizontalScrollView>
         </androidx.core.widget.NestedScrollView>
-        <ProgressBar android:id="@+id/profile_log_loading" android:layout_width="32dp" android:layout_height="32dp" android:layout_gravity="center" android:indeterminateTint="#22C9CB" />
+        <ProgressBar android:id="@+id/profile_log_loading" android:layout_width="32dp" android:layout_height="32dp" android:layout_gravity="center" android:indeterminateTint="#a6a6a6" />
     </FrameLayout>
 
     <LinearLayout
@@ -71,9 +71,9 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent">
-        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Pinch to zoom • drag to scroll • one latest session" android:textColor="#76777C" android:textSize="8sp" />
-        <TextView android:id="@+id/profile_log_zoom_out" android:layout_width="38dp" android:layout_height="30dp" android:background="@drawable/bg_skin_slot_action" android:clickable="true" android:focusable="true" android:gravity="center" android:minHeight="0dp" android:stateListAnimator="@null" android:text="−" android:textColor="#F0F0F2" android:textSize="14sp" />
-        <TextView android:id="@+id/profile_log_zoom_value" android:layout_width="54dp" android:layout_height="30dp" android:gravity="center" android:text="11sp" android:textColor="#B4B5B9" android:textSize="8sp" android:textStyle="bold" />
-        <TextView android:id="@+id/profile_log_zoom_in" android:layout_width="38dp" android:layout_height="30dp" android:background="@drawable/bg_skin_slot_action" android:clickable="true" android:focusable="true" android:gravity="center" android:minHeight="0dp" android:stateListAnimator="@null" android:text="+" android:textColor="#F0F0F2" android:textSize="13sp" />
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Pinch to zoom • drag to scroll • one latest session" android:textColor="#777777" android:textSize="8sp" />
+        <TextView android:id="@+id/profile_log_zoom_out" android:layout_width="38dp" android:layout_height="30dp" android:background="@drawable/bg_skin_slot_action" android:clickable="true" android:focusable="true" android:gravity="center" android:minHeight="0dp" android:stateListAnimator="@null" android:text="−" android:textColor="#f0f0f0" android:textSize="14sp" />
+        <TextView android:id="@+id/profile_log_zoom_value" android:layout_width="54dp" android:layout_height="30dp" android:gravity="center" android:text="11sp" android:textColor="#b5b5b5" android:textSize="8sp" android:textStyle="bold" />
+        <TextView android:id="@+id/profile_log_zoom_in" android:layout_width="38dp" android:layout_height="30dp" android:background="@drawable/bg_skin_slot_action" android:clickable="true" android:focusable="true" android:gravity="center" android:minHeight="0dp" android:stateListAnimator="@null" android:text="+" android:textColor="#f0f0f0" android:textSize="13sp" />
     </LinearLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>

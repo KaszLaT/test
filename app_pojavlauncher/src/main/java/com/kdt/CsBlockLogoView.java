@@ -206,7 +206,7 @@ public final class CsBlockLogoView extends View {
 
         float top = mOffsetY, bottom = mOffsetY + DESIGN_H * mScale;
         mInkGradient = new LinearGradient(0, top, 0, bottom,
-                new int[]{0xFFFFFFFF, 0xFFE3E7EF, 0xFFA8B2C2},
+                new int[]{0xFFFFFFFF, 0xFFE7E7E7, 0xFFB1B1B1},
                 new float[]{0f, 0.55f, 1f}, Shader.TileMode.CLAMP);
         mInkPaint.setShader(mInkGradient);
 

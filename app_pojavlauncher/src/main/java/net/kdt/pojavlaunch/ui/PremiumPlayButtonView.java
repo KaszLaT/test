@@ -111,7 +111,7 @@ public class PremiumPlayButtonView extends FrameLayout implements TaskCountListe
         mRoundPath.addRoundRect(mRect, h / 2f, h / 2f, Path.Direction.CW);
 
         mBaseGradient = new LinearGradient(0, 0, w, h,
-                new int[]{0xFFFAFAFC, 0xFFFFFFFF, 0xFFBFC1CB},
+                new int[]{0xFFFAFAFA, 0xFFFFFFFF, 0xFFC1C1C1},
                 new float[]{0f, 0.48f, 1f}, Shader.TileMode.CLAMP);
         mSheenGradient = new LinearGradient(0, 0, w * 0.32f, h,
                 new int[]{0x00FFFFFF, 0x7FFFFFFF, 0x00FFFFFF},
@@ -172,7 +172,7 @@ public class PremiumPlayButtonView extends FrameLayout implements TaskCountListe
             android.widget.ImageView icon = (android.widget.ImageView) getChildAt(0);
             icon.setImageResource(stop ? net.kdt.pojavlaunch.R.drawable.ic_stop_square
                     : net.kdt.pojavlaunch.R.drawable.ic_play_arrow);
-            icon.setColorFilter(stop ? 0xFFFFFFFF : 0xFF0E0E11);
+            icon.setColorFilter(stop ? 0xFFFFFFFF : 0xFF0E0E0E);
         }
         invalidate();
     }
@@ -311,7 +311,7 @@ public class PremiumPlayButtonView extends FrameLayout implements TaskCountListe
         canvas.clipPath(mRoundPath);
         if (mStopMode) {
             mBasePaint.setShader(null);
-            mBasePaint.setColor(0xFFE53945);
+            mBasePaint.setColor(0xFF5E5E5E);
         }
         canvas.drawPath(mRoundPath, mBasePaint);
         if (mStopMode) mBasePaint.setShader(mBaseGradient);
@@ -343,7 +343,7 @@ public class PremiumPlayButtonView extends FrameLayout implements TaskCountListe
             mStrokePaint.setStrokeWidth(dp(4.5f + pulse * 1.3f));
             canvas.drawPath(mRoundPath, mStrokePaint);
         }
-        mStrokePaint.setColor(mStopMode ? 0xFFFFA0A7 : mLaunching ? 0x99F3F3F7 : 0x66FFFFFF);
+        mStrokePaint.setColor(mStopMode ? 0xFFB5B5B5 : mLaunching ? 0x99F3F3F3 : 0x66FFFFFF);
         mStrokePaint.setStrokeWidth(dp(1.15f));
         canvas.drawPath(mRoundPath, mStrokePaint);
 

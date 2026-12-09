@@ -192,7 +192,7 @@ public class SkinLibraryOverviewFragment extends Fragment {
         accountText.setText(account.username);
         int active = store.getActiveSlot();
         activeText.setText(active >= 0 ? "SLOT " + (active + 1) + " ACTIVE" : "NO ACTIVE SKIN");
-        activeText.setTextColor(active >= 0 ? 0xFFE6E9ED : 0xFFBAC0C8);
+        activeText.setTextColor(active >= 0 ? 0xFFE9E9E9 : 0xFFBFBFBF);
         activeText.setBackgroundResource(active >= 0
                 ? R.drawable.bg_au_chip_ok : R.drawable.bg_au_chip_neutral);
 
@@ -234,7 +234,7 @@ public class SkinLibraryOverviewFragment extends Fragment {
         heroModel.setVisibility(filled ? View.VISIBLE : View.GONE);
         heroBadge.setText(isActive ? "EQUIPPED" : "PREVIEW");
         heroBadge.setBackgroundResource(isActive ? R.drawable.bg_au_chip_ok : R.drawable.bg_au_chip_neutral);
-        heroBadge.setTextColor(isActive ? 0xFFE6E9ED : 0xFFBAC0C8);
+        heroBadge.setTextColor(isActive ? 0xFFE9E9E9 : 0xFFBFBFBF);
         applyButton.setEnabled(filled && !isActive);
         applyButton.setText(isActive ? "IN GAME" : filled ? "EQUIP THIS SKIN" : "IMPORT FIRST");
         applyButton.animate().cancel();
@@ -333,11 +333,11 @@ public class SkinLibraryOverviewFragment extends Fragment {
             ((TextView) card.findViewById(R.id.overview_slot_number))
                     .setText("SKIN SLOT " + (i + 1));
             status.setText(isActive ? "IN GAME" : filled ? "SAVED" : "EMPTY");
-            status.setTextColor(isActive ? 0xFF101318 : 0xFFBAC0C8);
+            status.setTextColor(isActive ? 0xFF131313 : 0xFFBFBFBF);
             status.setBackgroundResource(isActive
                     ? R.drawable.bg_au_chip_ok : R.drawable.bg_au_chip_neutral);
             name.setText(filled ? data.name : "Empty Slot");
-            name.setTextColor(filled ? 0xFFF2F3F5 : 0xFF868D97);
+            name.setTextColor(filled ? 0xFFF3F3F3 : 0xFF8C8C8C);
             hint.setText(!filled ? "Tap to preview · chevron to fill this slot"
                     : isActive ? "Equipped — the game shows this one"
                     : "Saved " + ago(data.updatedAt) + " · tap to preview");
@@ -347,7 +347,7 @@ public class SkinLibraryOverviewFragment extends Fragment {
             // mutate(): the dot drawable is shared by all three cards.
             android.graphics.drawable.Drawable dot =
                     card.findViewById(R.id.overview_slot_dot).getBackground().mutate();
-            dot.setTint(isActive ? 0xFFE6E9ED : filled ? 0xFF5F666F : 0xFF3C3D45);
+            dot.setTint(isActive ? 0xFFE9E9E9 : filled ? 0xFF656565 : 0xFF3D3D3D);
 
             preview.setMode(narrow ? SkinSlotPreviewView.MODE_FRONT_ONLY
                     : SkinSlotPreviewView.MODE_AUTO);

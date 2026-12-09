@@ -23,7 +23,7 @@ import java.util.List;
 import java.util.Locale;
 import java.util.UUID;
 
-/** Atomic CS Client profile installer. */
+/** Atomic Evara Client profile installer. */
 public final class CsClientInstaller {
     public interface Callback { void onStatus(String text,int percent); void onDone(boolean ok,String message); }
     private CsClientInstaller(){}
@@ -43,21 +43,21 @@ public final class CsClientInstaller {
             status(cb,"Resolving Fabric Loader for "+blaze.minecraft+"…",10);
             FabricVersion[] loaders=FabriclikeUtils.FABRIC_UTILS.downloadLoaderVersions(blaze.minecraft);
             if(loaders==null||loaders.length==0)throw new Exception("No Fabric Loader for "+blaze.minecraft);
-            String loader=null;for(FabricVersion candidate:loaders)if(candidate.stable&&versionAtLeast(candidate.version,blaze.minimumLoader)){loader=candidate.version;break;}if(loader==null)throw new Exception("CS Client requires Fabric Loader "+blaze.minimumLoader+" or newer");
+            String loader=null;for(FabricVersion candidate:loaders)if(candidate.stable&&versionAtLeast(candidate.version,blaze.minimumLoader)){loader=candidate.version;break;}if(loader==null)throw new Exception("Evara Client requires Fabric Loader "+blaze.minimumLoader+" or newer");
             String profileJson=net.kdt.pojavlaunch.utils.DownloadUtils.downloadString(FabriclikeUtils.FABRIC_UTILS.createJsonDownloadUrl(blaze.minecraft,loader));
             String versionId=new JSONObject(profileJson).getString("id");File versionDir=new File(Tools.DIR_HOME_VERSION,versionId);versionDir.mkdirs();Tools.write(new File(versionDir,versionId+".json").getAbsolutePath(),profileJson);
 
             if(pack!=null){status(cb,"Merging modpack: "+pack.title+"…",22);CsClientCatalog.FileEntry f=CsClientCatalog.latestFile(pack.id,blaze.minecraft,true);File mr=new File(Tools.DIR_CACHE,"csclient_pack.mrpack");download(f,mr);new ModrinthApi().installMrpack(mr,tmp,(current,total)->{int pct=22+(int)(18f*current/Math.max(1,total));status(cb,"Merging modpack: "+pack.title+"…",pct);});mr.delete();}
 
-            status(cb,"Installing bundled CS Client…",48);CsClientManagedFiles.installCore(ctx,blaze,tmp);
+            status(cb,"Installing bundled Evara Client…",48);CsClientManagedFiles.installCore(ctx,blaze,tmp);
             status(cb,"Installing Fabric API for "+blaze.minecraft+"…",60);removeMatching(new File(tmp,"mods"),"fabric-api");CsClientCatalog.FileEntry api=CsClientCatalog.latestFile(CsClientCatalog.FABRIC_API_PROJECT,blaze.minecraft,false);download(api,new File(tmp,"mods/"+api.name));
             int index=0;for(CsClientCatalog.ProjectEntry mod:mods){index++;status(cb,"Installing mod "+index+"/"+mods.size()+": "+mod.title,60+(int)(25f*index/Math.max(1,mods.size())));CsClientCatalog.FileEntry f=CsClientCatalog.latestFile(mod.id,blaze.minecraft,false);download(f,new File(tmp,"mods/"+f.name));}
 
-            status(cb,"Finalizing CS Client profile…",92);dest.getParentFile().mkdirs();if(!tmp.renameTo(dest))throw new Exception("Could not finalize instance directory");
-            LauncherProfiles.load();String key=LauncherProfiles.getFreeProfileKey();MinecraftProfile p=MinecraftProfile.createTemplate();p.name="CS Client • "+blaze.minecraft;p.type="custom";p.lastVersionId=versionId;p.gameDir="./custom_instances/"+token;p.icon=encodeLogo(ctx);p.background=net.kdt.pojavlaunch.profiles.ProfileGifSupport.DEFAULT_PROFILE_BG_URL;
+            status(cb,"Finalizing Evara Client profile…",92);dest.getParentFile().mkdirs();if(!tmp.renameTo(dest))throw new Exception("Could not finalize instance directory");
+            LauncherProfiles.load();String key=LauncherProfiles.getFreeProfileKey();MinecraftProfile p=MinecraftProfile.createTemplate();p.name="Evara Client • "+blaze.minecraft;p.type="custom";p.lastVersionId=versionId;p.gameDir="./custom_instances/"+token;p.icon=encodeLogo(ctx);p.background=net.kdt.pojavlaunch.profiles.ProfileGifSupport.DEFAULT_PROFILE_BG_URL;
             String now=new java.text.SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'",Locale.US).format(new java.util.Date());p.created=now;p.lastUsed=now;LauncherProfiles.mainProfileJson.profiles.put(key,p);LauncherProfiles.write();LauncherPreferences.DEFAULT_PREF.edit().putString(LauncherPreferences.PREF_KEY_CURRENT_PROFILE,key).commit();
-            done(cb,true,"CS Client • "+blaze.minecraft+" created");
-        }catch(Throwable e){try{org.apache.commons.io.FileUtils.deleteDirectory(tmp);}catch(Exception ignored){}try{org.apache.commons.io.FileUtils.deleteDirectory(dest);}catch(Exception ignored){}done(cb,false,e.getMessage()==null?"CS Client installation failed":e.getMessage());}
+            done(cb,true,"Evara Client • "+blaze.minecraft+" created");
+        }catch(Throwable e){try{org.apache.commons.io.FileUtils.deleteDirectory(tmp);}catch(Exception ignored){}try{org.apache.commons.io.FileUtils.deleteDirectory(dest);}catch(Exception ignored){}done(cb,false,e.getMessage()==null?"Evara Client installation failed":e.getMessage());}
     }
     private static void download(CsClientCatalog.FileEntry f,File out)throws Exception{out.getParentFile().mkdirs();Tools.downloadFile(f.url,out.getAbsolutePath());if(f.sha1!=null&&!Tools.compareSHA1(out,f.sha1)){out.delete();throw new Exception("File verification failed: "+f.name);}}
     private static void removeMatching(File dir,String needle){File[]a=dir.listFiles();if(a!=null)for(File f:a)if(f.getName().toLowerCase().contains(needle))f.delete();}

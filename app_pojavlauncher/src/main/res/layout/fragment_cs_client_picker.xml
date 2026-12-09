@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- ═══════════════════════════════════════════════════════════════════
-     CS CLIENT • GRAPHITE v2 — CONTENT / MOD PICKER (brand-new pattern)
+     EVARA CLIENT • GRAPHITE v2 — CONTENT / MOD PICKER (brand-new pattern)
      Catalog list + a FLOATING BOTTOM SELECTION DOCK (live count).
      Root MUST stay a vertical LinearLayout: Java casts it to LinearLayout
      and animates getChildAt(0) (command bar) + getChildAt(1) (search bar).
@@ -35,7 +35,7 @@
             android:fontFamily="sans-serif-medium"
             android:gravity="center"
             android:text="‹"
-            android:textColor="#D2D6DE"
+            android:textColor="#d6d6d6"
             android:textSize="26sp" />
 
         <LinearLayout
@@ -50,7 +50,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:fontFamily="sans-serif-medium"
-                android:textColor="#F4F6F9"
+                android:textColor="#f6f6f6"
                 android:textSize="16sp"
                 tools:text="Choose mods" />
 
@@ -61,7 +61,7 @@
                 android:layout_marginTop="1dp"
                 android:fontFamily="sans-serif-medium"
                 android:letterSpacing="0.04"
-                android:textColor="#9AA0AC"
+                android:textColor="#a0a0a0"
                 android:textSize="10sp"
                 tools:text="Minecraft 1.21 • Fabric compatible" />
         </LinearLayout>
@@ -76,7 +76,7 @@
             android:minWidth="34dp"
             android:paddingHorizontal="12dp"
             android:text="0"
-            android:textColor="#C9CED8"
+            android:textColor="#cecece"
             android:textSize="12sp"
             tools:ignore="HardcodedText" />
     </LinearLayout>
@@ -99,7 +99,7 @@
             android:layout_height="17dp"
             android:contentDescription="Search"
             android:src="@drawable/ic_search"
-            app:tint="#C9CED8" />
+            app:tint="#cecece" />
 
         <EditText
             android:id="@+id/csc_picker_search"
@@ -114,8 +114,8 @@
             android:importantForAutofill="no"
             android:inputType="text"
             android:maxLines="1"
-            android:textColor="#F1F5F9"
-            android:textColorHint="#7A808C"
+            android:textColor="#f4f4f4"
+            android:textColorHint="#808080"
             android:textSize="13sp" />
 
         <TextView
@@ -130,7 +130,7 @@
             android:letterSpacing="0.05"
             android:paddingHorizontal="18dp"
             android:text="GO"
-            android:textColor="#D2D6DE"
+            android:textColor="#d6d6d6"
             android:textSize="11sp"
             tools:ignore="HardcodedText" />
     </LinearLayout>
@@ -157,7 +157,7 @@
             android:fontFamily="sans-serif-medium"
             android:letterSpacing="0.05"
             android:text="CS MODULE CATALOG"
-            android:textColor="#F4F6F9"
+            android:textColor="#f6f6f6"
             android:textSize="13sp" />
 
         <TextView
@@ -169,7 +169,7 @@
             android:letterSpacing="0.05"
             android:paddingHorizontal="12dp"
             android:text="VERIFIED"
-            android:textColor="#9AA0AC"
+            android:textColor="#a0a0a0"
             android:textSize="9sp"
             tools:ignore="HardcodedText" />
     </LinearLayout>
@@ -203,7 +203,7 @@
             android:layout_height="38dp"
             android:layout_gravity="center"
             android:indeterminate="true"
-            android:indeterminateTint="#C9CED8" />
+            android:indeterminateTint="#cecece" />
 
         <!-- Floating bottom selection dock -->
         <LinearLayout
@@ -234,7 +234,7 @@
                     android:layout_height="wrap_content"
                     android:fontFamily="sans-serif-medium"
                     android:text="0 selected"
-                    android:textColor="#F4F6F9"
+                    android:textColor="#f6f6f6"
                     android:textSize="14sp"
                     tools:ignore="HardcodedText" />
 
@@ -244,7 +244,7 @@
                     android:layout_marginTop="1dp"
                     android:fontFamily="sans-serif"
                     android:text="Tap rows to add modules"
-                    android:textColor="#8A909C"
+                    android:textColor="#909090"
                     android:textSize="10sp"
                     tools:ignore="HardcodedText" />
             </LinearLayout>
@@ -262,7 +262,7 @@
                 android:minWidth="112dp"
                 android:paddingHorizontal="20dp"
                 android:text="DONE"
-                android:textColor="#141519"
+                android:textColor="#151515"
                 android:textSize="12sp"
                 android:textStyle="bold"
                 tools:ignore="HardcodedText" />

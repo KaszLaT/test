@@ -3,12 +3,12 @@
     <!-- ── Infrawire Partner branding ── -->
     <string name="infrawire_name">Infrawire</string>
     <string name="infrawire_tagline">High-Performance VPS &amp; Cloud Hosting</string>
-    <string name="infrawire_sub_text">Official Cloud Hosting Partner of CS Launcher Plus</string>
+    <string name="infrawire_sub_text">Official Cloud Hosting Partner of Evara Launcher</string>
     <string name="infrawire_badge_partner">OFFICIAL HOSTING PARTNER</string>
     <string name="infrawire_badge_live">PARTNER</string>
     <string name="infrawire_deploy_vps">Deploy VPS</string>
     <string name="infrawire_learn_more">Learn More</string>
-    <string name="infrawire_description">Infrawire is the Official Hosting Partner of CS Launcher Plus — high-performance VPS and cloud infrastructure on latest-generation hardware with NVMe SSD storage, DDR4 memory and an independent 10 Gbps global network. Enterprise-grade security with multi-layer Anti-DDoS protection, hourly billing and worldwide datacenters.</string>
+    <string name="infrawire_description">Infrawire is the Official Hosting Partner of Evara Launcher — high-performance VPS and cloud infrastructure on latest-generation hardware with NVMe SSD storage, DDR4 memory and an independent 10 Gbps global network. Enterprise-grade security with multi-layer Anti-DDoS protection, hourly billing and worldwide datacenters.</string>
 
     <!-- Chips -->
     <string name="infrawire_chip_uptime">✓ 99.99% Uptime</string>
@@ -30,7 +30,7 @@
     <string name="infrawire_link_cloud">Cloud</string>
     <string name="infrawire_link_docs">Docs</string>
     <string name="infrawire_link_support">Support</string>
-    <string name="infrawire_footer_note">Infrawire is the Official Cloud Hosting Partner of CS Launcher Plus.\nLinks open in your browser — never inside the game.</string>
+    <string name="infrawire_footer_note">Infrawire is the Official Cloud Hosting Partner of Evara Launcher.\nLinks open in your browser — never inside the game.</string>
 
     <!-- Downloads badge -->
     <string name="infrawire_powered_badge">⚡ Powered by Infrawire Cloud Infrastructure</string>
@@ -39,7 +39,7 @@
     <string name="infrawire_settings_title">Sponsors</string>
 
     <!-- First-launch welcome -->
-    <string name="infrawire_welcome_title">Welcome to CS Launcher Plus</string>
+    <string name="infrawire_welcome_title">Welcome to Evara Launcher</string>
     <string name="infrawire_welcome_body">We\'re proudly partnered with</string>
     <string name="infrawire_welcome_partner_sub">High Performance Cloud Hosting</string>
     <string name="infrawire_welcome_explore">Explore</string>
@@ -50,7 +50,7 @@
         <item name="android:layout_width">wrap_content</item>
         <item name="android:layout_height">26dp</item>
         <item name="android:gravity">center</item>
-        <item name="android:textColor">#D0D0D0</item>
+        <item name="android:textColor">#d0d0d0</item>
         <item name="android:textSize">10.5sp</item>
         <item name="android:paddingHorizontal">11dp</item>
         <item name="android:background">@drawable/bg_infrawire_chip</item>
@@ -60,7 +60,7 @@
     <style name="InfrawireSectionTitle">
         <item name="android:layout_width">wrap_content</item>
         <item name="android:layout_height">wrap_content</item>
-        <item name="android:textColor">#F0F0F3</item>
+        <item name="android:textColor">#f0f0f0</item>
         <item name="android:textSize">14sp</item>
         <item name="android:textStyle">bold</item>
         <item name="android:letterSpacing">0.08</item>
@@ -73,7 +73,7 @@
         <item name="android:layout_height">38dp</item>
         <item name="android:layout_weight">1</item>
         <item name="android:gravity">center</item>
-        <item name="android:textColor">#DADDE5</item>
+        <item name="android:textColor">#dddddd</item>
         <item name="android:textSize">11.5sp</item>
         <item name="android:textStyle">bold</item>
         <item name="android:background">@drawable/bg_infrawire_button_ghost</item>

@@ -433,7 +433,7 @@ public class ModVersionPickerFragment extends Fragment {
             TextView c = mFilterChips.get(i);
             boolean on = i == mChannelFilter;
             c.setBackgroundResource(on ? R.drawable.vp_chip_on : R.drawable.vp_chip_off);
-            c.setTextColor(on ? 0xFF141519 : 0xFFC9CED8);
+            c.setTextColor(on ? 0xFF151515 : 0xFFCECECE);
         }
     }
 
@@ -635,19 +635,19 @@ public class ModVersionPickerFragment extends Fragment {
                 if (mTargetMcVersion == null || !hasMcEvidence) {
                     holder.compatBadge.setVisibility(View.VISIBLE);
                     holder.compatBadge.setText("? Unknown");
-                    holder.compatBadge.setTextColor(0xFF9C9CA8);
+                    holder.compatBadge.setTextColor(0xFF9D9D9D);
                     holder.compatBadge.setBackgroundResource(R.drawable.vp_tag_neutral);
                     holder.itemView.setAlpha(1f);
                 } else if (entry.compatible) {
                     holder.compatBadge.setVisibility(View.VISIBLE);
                     holder.compatBadge.setText("✓ Compatible");
-                    holder.compatBadge.setTextColor(0xFF9FD6AC); // muted success
+                    holder.compatBadge.setTextColor(0xFFC7C7C7); // muted success
                     holder.compatBadge.setBackgroundResource(R.drawable.vp_tag_ok);
                     holder.itemView.setAlpha(1f);
                 } else {
                     holder.compatBadge.setVisibility(View.VISIBLE);
                     holder.compatBadge.setText("✕ Incompatible");
-                    holder.compatBadge.setTextColor(0xFFE5A0A6); // muted rose
+                    holder.compatBadge.setTextColor(0xFFAFAFAF); // muted rose
                     holder.compatBadge.setBackgroundResource(R.drawable.vp_tag_bad);
                     holder.itemView.setAlpha(0.62f); // visually de-emphasize
                 }
@@ -673,31 +673,31 @@ public class ModVersionPickerFragment extends Fragment {
                     case CHANNEL_LATEST:
                         holder.recBadge.setVisibility(View.VISIBLE);
                         holder.recBadge.setText(R.string.mp_channel_latest);
-                        holder.recBadge.setTextColor(0xFFE6E9EF);
+                        holder.recBadge.setTextColor(0xFFE9E9E9);
                         holder.recBadge.setBackgroundResource(R.drawable.vp_tag_recommended);
                         break;
                     case CHANNEL_STABLE:
                         holder.recBadge.setVisibility(View.VISIBLE);
                         holder.recBadge.setText(R.string.mp_channel_stable);
-                        holder.recBadge.setTextColor(0xFFD2D6DE);
+                        holder.recBadge.setTextColor(0xFFD6D6D6);
                         holder.recBadge.setBackgroundResource(R.drawable.vp_tag_channel);
                         break;
                     case CHANNEL_BETA:
                         holder.recBadge.setVisibility(View.VISIBLE);
                         holder.recBadge.setText(R.string.mp_channel_beta);
-                        holder.recBadge.setTextColor(0xFFF6C177);
+                        holder.recBadge.setTextColor(0xFFC7C7C7);
                         holder.recBadge.setBackgroundResource(R.drawable.vp_tag_channel);
                         break;
                     case CHANNEL_ALPHA:
                         holder.recBadge.setVisibility(View.VISIBLE);
                         holder.recBadge.setText(R.string.mp_channel_alpha);
-                        holder.recBadge.setTextColor(0xFFF9A8AE);
+                        holder.recBadge.setTextColor(0xFFBABABA);
                         holder.recBadge.setBackgroundResource(R.drawable.vp_tag_channel);
                         break;
                     case CHANNEL_OLD:
                         holder.recBadge.setVisibility(View.VISIBLE);
                         holder.recBadge.setText(R.string.mp_channel_old);
-                        holder.recBadge.setTextColor(0xFF9C9CA8);
+                        holder.recBadge.setTextColor(0xFF9D9D9D);
                         holder.recBadge.setBackgroundResource(R.drawable.vp_tag_channel);
                         break;
                     default:
@@ -717,7 +717,7 @@ public class ModVersionPickerFragment extends Fragment {
             if (holder.node != null) holder.node.setBackgroundResource(hot ? R.drawable.vp_node_hot : R.drawable.vp_node);
             if (holder.card != null) holder.card.setBackgroundResource(hot ? R.drawable.vp_row_card_hot : R.drawable.vp_row_card);
             if (holder.recBadge.getVisibility() == View.VISIBLE && hot) {
-                holder.recBadge.setTextColor(0xFF141519); // dark label on the light "hot" tag
+                holder.recBadge.setTextColor(0xFF151515); // dark label on the light "hot" tag
             }
             View click = holder.card != null ? holder.card : holder.itemView;
             click.setOnClickListener(v -> openInstallScreen(entry));

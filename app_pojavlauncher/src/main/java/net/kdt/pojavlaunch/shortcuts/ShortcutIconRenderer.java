@@ -153,7 +153,7 @@ public final class ShortcutIconRenderer {
             // Fallback tile: a subtle vertical gradient rather than flat grey.
             paint.setShader(new LinearGradient(
                     bounds.left, bounds.top, bounds.left, bounds.bottom,
-                    Color.parseColor("#1F2937"), Color.parseColor("#0B1220"),
+                    Color.parseColor("#282828"), Color.parseColor("#121212"),
                     Shader.TileMode.CLAMP));
             canvas.drawRect(bounds, paint);
             paint.setShader(null);
@@ -256,7 +256,7 @@ public final class ShortcutIconRenderer {
         Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG);
 
         // Dark outer ring separates the badge from the artwork underneath.
-        paint.setColor(Color.parseColor("#0B1220"));
+        paint.setColor(Color.parseColor("#121212"));
         canvas.drawCircle(cx, cy, radius, paint);
 
         paint.setColor(badgeColor);
@@ -267,7 +267,7 @@ public final class ShortcutIconRenderer {
 
         glyph = glyph.mutate();
         // Dark glyph on the bright accent badge keeps contrast high.
-        glyph.setColorFilter(Color.parseColor("#0B1220"), PorterDuff.Mode.SRC_IN);
+        glyph.setColorFilter(Color.parseColor("#121212"), PorterDuff.Mode.SRC_IN);
 
         float glyphHalf = radius * 0.46f;
         glyph.setBounds(Math.round(cx - glyphHalf), Math.round(cy - glyphHalf),

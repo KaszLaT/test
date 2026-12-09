@@ -5,7 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="#0B0B0E">
+    android:background="#0b0b0b">
 
     <!-- ═══ Top bar ═══ -->
     <LinearLayout
@@ -15,7 +15,7 @@
         android:orientation="horizontal"
         android:gravity="center_vertical"
         android:paddingHorizontal="14dp"
-        android:background="#111116">
+        android:background="#111111">
 
         <ImageView
             android:id="@+id/infrawire_back_button"
@@ -34,7 +34,7 @@
             android:layout_weight="1"
             android:layout_marginStart="8dp"
             android:text="@string/infrawire_partners_title"
-            android:textColor="#F0F0F3"
+            android:textColor="#f0f0f0"
             android:textSize="17sp"
             android:textStyle="bold"
             android:letterSpacing="0.08" />
@@ -43,7 +43,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="@string/infrawire_badge_live"
-            android:textColor="#DADDE5"
+            android:textColor="#dddddd"
             android:textSize="9sp"
             android:textStyle="bold"
             android:letterSpacing="0.12"
@@ -95,7 +95,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="@string/infrawire_badge_partner"
-                        android:textColor="#DADDE5"
+                        android:textColor="#dddddd"
                         android:textSize="9sp"
                         android:textStyle="bold"
                         android:letterSpacing="0.1"
@@ -108,7 +108,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/infrawire_tagline"
-                    android:textColor="#DADDE5"
+                    android:textColor="#dddddd"
                     android:textSize="13sp"
                     android:textStyle="bold"
                     android:layout_marginTop="10dp" />
@@ -117,7 +117,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/infrawire_sub_text"
-                    android:textColor="#9C9CA8"
+                    android:textColor="#9d9d9d"
                     android:textSize="11.5sp"
                     android:layout_marginTop="2dp" />
 
@@ -125,7 +125,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="@string/infrawire_description"
-                    android:textColor="#9C9CA8"
+                    android:textColor="#9d9d9d"
                     android:textSize="12.5sp"
                     android:lineSpacingMultiplier="1.25"
                     android:layout_marginTop="14dp" />
@@ -157,7 +157,7 @@
                         android:layout_weight="1.25"
                         android:gravity="center"
                         android:text="@string/infrawire_deploy_vps"
-                        android:textColor="#0E0E11"
+                        android:textColor="#0e0e0e"
                         android:textSize="13.5sp"
                         android:textStyle="bold"
                         android:letterSpacing="0.05"
@@ -173,7 +173,7 @@
                         android:layout_weight="1"
                         android:gravity="center"
                         android:text="@string/infrawire_learn_more"
-                        android:textColor="#DADDE5"
+                        android:textColor="#dddddd"
                         android:textSize="13.5sp"
                         android:textStyle="bold"
                         android:background="@drawable/bg_infrawire_button_ghost"
@@ -208,7 +208,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:text="@string/infrawire_plans_title"
-                    android:textColor="#F0F0F3"
+                    android:textColor="#f0f0f0"
                     android:textSize="14sp"
                     android:textStyle="bold"
                     android:letterSpacing="0.08" />
@@ -219,7 +219,7 @@
                     android:layout_height="34dp"
                     android:gravity="center"
                     android:text="@string/infrawire_view_plans"
-                    android:textColor="#DADDE5"
+                    android:textColor="#dddddd"
                     android:textSize="11.5sp"
                     android:textStyle="bold"
                     android:paddingHorizontal="16dp"
@@ -251,7 +251,7 @@
                     android:layout_width="26dp"
                     android:layout_height="26dp"
                     android:src="@drawable/ic_infrawire_deploy"
-                    android:tint="#D0D0D0"
+                    android:tint="#d0d0d0"
                     android:layout_marginEnd="14dp"
                     android:contentDescription="@null" />
 
@@ -265,7 +265,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="@string/infrawire_promo_title"
-                        android:textColor="#F0F0F3"
+                        android:textColor="#f0f0f0"
                         android:textSize="13sp"
                         android:textStyle="bold" />
 
@@ -273,7 +273,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="@string/infrawire_promo_subtitle"
-                        android:textColor="#9C9CA8"
+                        android:textColor="#9d9d9d"
                         android:textSize="11sp"
                         android:layout_marginTop="2dp" />
                 </LinearLayout>
@@ -284,7 +284,7 @@
                     android:layout_height="36dp"
                     android:gravity="center"
                     android:text="@string/infrawire_promo_button"
-                    android:textColor="#DADDE5"
+                    android:textColor="#dddddd"
                     android:textSize="11.5sp"
                     android:textStyle="bold"
                     android:paddingHorizontal="14dp"
@@ -345,7 +345,7 @@
                 android:layout_height="wrap_content"
                 android:gravity="center"
                 android:text="@string/infrawire_footer_note"
-                android:textColor="#7C7C88"
+                android:textColor="#7d7d7d"
                 android:textSize="10sp"
                 android:layout_marginTop="14dp"
                 android:layout_marginBottom="6dp" />

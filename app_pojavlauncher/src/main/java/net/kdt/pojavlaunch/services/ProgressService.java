@@ -57,7 +57,7 @@ public class ProgressService extends Service implements TaskCountListener {
     private static final int COMPLETE_ID_BASE = 9000;
     private static final int FAILED_ID_BASE = 7000;
     /** Platinum accent used for icons, chronometers and the expand affordance. */
-    private static final int ACCENT_COLOR = 0xFFC9CDD8;
+    private static final int ACCENT_COLOR = 0xFFCDCDCD;
     private static final long MIN_NOTIFY_INTERVAL_MS = 600;
     private static final long COMPLETE_TIMEOUT_MS = 5000;
     /** Heartbeat: how often the notification re-reads the truth on its own. */

@@ -10,7 +10,7 @@ import androidx.annotation.Nullable;
 import net.kdt.pojavlaunch.R;
 
 /**
- * CS Launcher Plus — Futuristic Cyber Reactor Client Installation & Download Visualizer.
+ * Evara Launcher — Futuristic Cyber Reactor Client Installation & Download Visualizer.
  * Features rotating holographic gyroscope rings, orbital particle trackers, live telemetry HUD,
  * and multi-stage atomic progress rail.
  */
@@ -114,7 +114,7 @@ public final class CsClientInstallView extends View {
 
     private String stageFor(int pct) {
         if (pct < 20) return "RESOLVING FABRIC & LWJGL3";
-        if (pct < 45) return "DEPLOYING CS CLIENT CORE";
+        if (pct < 45) return "DEPLOYING EVARA CLIENT CORE";
         if (pct < 70) return "INJECTING GRAPHICS SHADERS";
         if (pct < 90) return "CONFIGURING OPTIMIZATION PATCHES";
         return "FINALIZING ATOMIC PROFILE";
@@ -143,7 +143,7 @@ public final class CsClientInstallView extends View {
         float cy = h * 0.38f;
 
         // 1. Deep Obsidian Slate Background
-        canvas.drawColor(0xFF0A0B10);
+        canvas.drawColor(0xFF0B0B0B);
 
         // 2. Cyber grid mesh & radial ambient glow
         drawCyberBackground(canvas, w, h, cx, cy);
@@ -162,7 +162,7 @@ public final class CsClientInstallView extends View {
         // Radial cyber ambient top glow
         Paint bgGlow = new Paint(Paint.ANTI_ALIAS_FLAG);
         bgGlow.setShader(new RadialGradient(cx, cy * 0.8f, w * 0.7f,
-                new int[]{0x1A5BD097, 0x0C38BDF8, 0x00000000},
+                new int[]{0x1AB3B3B3, 0x0CA5A5A5, 0x00000000},
                 new float[]{0f, 0.55f, 1f}, Shader.TileMode.CLAMP));
         canvas.drawRect(0, 0, w, h, bgGlow);
 
@@ -202,7 +202,7 @@ public final class CsClientInstallView extends View {
         mRingRect.set(cx - midRadius, cy - midRadius, cx + midRadius, cy + midRadius);
         mRingPaint.setStrokeWidth(dp(2.5f));
         mRingPaint.setShader(new SweepGradient(cx, cy,
-                new int[]{0x005BD097, 0xFF38BDF8, 0xFF818CF8, 0x005BD097},
+                new int[]{0x00B3B3B3, 0xFFA5A5A5, 0xFF919191, 0x00B3B3B3},
                 new float[]{0f, 0.45f, 0.85f, 1f}));
 
         canvas.save();
@@ -217,14 +217,14 @@ public final class CsClientInstallView extends View {
         // Base Track
         mPaint.setStyle(Paint.Style.STROKE);
         mPaint.setStrokeWidth(dp(5.5f));
-        mPaint.setColor(0xFF141722);
+        mPaint.setColor(0xFF171717);
         mPaint.setStrokeCap(Paint.Cap.ROUND);
         canvas.drawArc(mRingRect, -90, 360, false, mPaint);
 
         // Active Progress Sweep
         float sweep = 360f * (mShownProgress / 100f);
-        int primaryColor = mIsDone ? 0xFF5BD097 : (mIsFailed ? 0xFFFF5A5A : 0xFFE2E8F0);
-        int secondaryColor = mIsDone ? 0xFF38BDF8 : (mIsFailed ? 0xFFB91C1C : 0xFF94A3B8);
+        int primaryColor = mIsDone ? 0xFFB3B3B3 : (mIsFailed ? 0xFF7D7D7D : 0xFFE7E7E7);
+        int secondaryColor = mIsDone ? 0xFFA5A5A5 : (mIsFailed ? 0xFF3D3D3D : 0xFFA1A1A1);
 
         mRingPaint.setStrokeWidth(dp(5.5f));
         mRingPaint.setColor(primaryColor);
@@ -246,7 +246,7 @@ public final class CsClientInstallView extends View {
             float py = cy + (float) Math.sin(pAngle) * pRad;
 
             mGlowPaint.setStyle(Paint.Style.FILL);
-            mGlowPaint.setColor(i % 2 == 0 ? 0xFF38BDF8 : 0xFF5BD097);
+            mGlowPaint.setColor(i % 2 == 0 ? 0xFFA5A5A5 : 0xFFB3B3B3);
             mGlowPaint.setAlpha((int) (120 + 100 * Math.sin(pAngle + mPhase)));
             canvas.drawCircle(px, py, dp(2f), mGlowPaint);
         }
@@ -256,12 +256,12 @@ public final class CsClientInstallView extends View {
         buildHexagonPath(mHexPath, cx, cy, hexSize);
 
         mCardPaint.setStyle(Paint.Style.FILL);
-        mCardPaint.setColor(0xFF10131E);
+        mCardPaint.setColor(0xFF131313);
         canvas.drawPath(mHexPath, mCardPaint);
 
         mPaint.setStyle(Paint.Style.STROKE);
         mPaint.setStrokeWidth(dp(1.2f));
-        mPaint.setColor(0x335BD097);
+        mPaint.setColor(0x33B3B3B3);
         canvas.drawPath(mHexPath, mPaint);
 
         // Center Launcher Crest
@@ -279,12 +279,12 @@ public final class CsClientInstallView extends View {
         float textTop = cy + baseRadius + dp(38);
 
         // Main Title Header
-        drawCenteredText(canvas, "CS CLIENT CORE", cx, textTop, dp(20), 0xFFFFFFFF, true);
+        drawCenteredText(canvas, "EVARA CLIENT CORE", cx, textTop, dp(20), 0xFFFFFFFF, true);
 
         // Status Badge Pill
         float badgeY = textTop + dp(22);
         String badgeText = mIsDone ? "READY • VERIFIED" : (mIsFailed ? "ERROR • STOPPED" : mStatus);
-        int badgeColor = mIsDone ? 0xFF5BD097 : (mIsFailed ? 0xFFFF5A5A : 0xFF38BDF8);
+        int badgeColor = mIsDone ? 0xFFB3B3B3 : (mIsFailed ? 0xFF7D7D7D : 0xFFA5A5A5);
 
         mPaint.setStyle(Paint.Style.FILL);
         mPaint.setColor(0x18FFFFFF);
@@ -300,7 +300,7 @@ public final class CsClientInstallView extends View {
         drawCenteredText(canvas, badgeText, cx, badgeY + dp(1), dp(9.5f), badgeColor, true);
 
         // File Detail readout
-        drawCenteredText(canvas, trim(mDetail, 62), cx, badgeY + dp(22), dp(10.5f), 0xFF8E95A5, false);
+        drawCenteredText(canvas, trim(mDetail, 62), cx, badgeY + dp(22), dp(10.5f), 0xFF959595, false);
     }
 
     private void drawProgressRail(Canvas canvas, float w, float h) {
@@ -312,20 +312,20 @@ public final class CsClientInstallView extends View {
         // Percentage Readout (Top Right of Rail)
         String pctStr = Math.round(mShownProgress) + "%";
         drawText(canvas, pctStr, right, railY - dp(8), dp(13), 0xFFFFFFFF, true, Paint.Align.RIGHT);
-        drawText(canvas, "STAGE SYNCHRONIZATION", left, railY - dp(8), dp(9), 0xFF6B7280, true, Paint.Align.LEFT);
+        drawText(canvas, "STAGE SYNCHRONIZATION", left, railY - dp(8), dp(9), 0xFF727272, true, Paint.Align.LEFT);
 
         // Track Background
         mCardPaint.setStyle(Paint.Style.FILL);
-        mCardPaint.setColor(0xFF141724);
+        mCardPaint.setColor(0xFF171717);
         mCardRect.set(left, railY, right, railY + railH);
         canvas.drawRoundRect(mCardRect, dp(3.5f), dp(3.5f), mCardPaint);
 
         // Active Filled Beam
         float fillRight = left + (right - left) * (mShownProgress / 100f);
         if (fillRight > left) {
-            mCardPaint.setColor(mIsDone ? 0xFF5BD097 : (mIsFailed ? 0xFFFF5A5A : 0xFF38BDF8));
+            mCardPaint.setColor(mIsDone ? 0xFFB3B3B3 : (mIsFailed ? 0xFF7D7D7D : 0xFFA5A5A5));
             mCardPaint.setShader(new LinearGradient(left, 0, Math.max(left + 1, fillRight), 0,
-                    new int[]{0xFF38BDF8, 0xFF5BD097, 0xFFE2E8F0},
+                    new int[]{0xFFA5A5A5, 0xFFB3B3B3, 0xFFE7E7E7},
                     new float[]{0f, 0.75f, 1f}, Shader.TileMode.CLAMP));
             mCardRect.set(left, railY, fillRight, railY + railH);
             canvas.drawRoundRect(mCardRect, dp(3.5f), dp(3.5f), mCardPaint);
@@ -354,24 +354,24 @@ public final class CsClientInstallView extends View {
 
             // Dot
             mPaint.setStyle(Paint.Style.FILL);
-            mPaint.setColor(isCurrent ? 0xFFFFFFFF : (isReached ? 0xFF5BD097 : 0xFF2A2E3D));
+            mPaint.setColor(isCurrent ? 0xFFFFFFFF : (isReached ? 0xFFB3B3B3 : 0xFF2E2E2E));
             canvas.drawCircle(nodeX, railY + railH / 2f, dp(isCurrent ? 4f : 2.5f), mPaint);
 
             if (isCurrent) {
                 mGlowPaint.setStyle(Paint.Style.STROKE);
                 mGlowPaint.setStrokeWidth(dp(1.2f));
-                mGlowPaint.setColor(0x665BD097);
+                mGlowPaint.setColor(0x66B3B3B3);
                 canvas.drawCircle(nodeX, railY + railH / 2f, dp(7.5f), mGlowPaint);
             }
 
             // Stage Label
             drawText(canvas, STAGES[i], nodeX, railY + dp(22), dp(8f),
-                    isCurrent ? 0xFFFFFFFF : (isReached ? 0xFFB4BAD0 : 0xFF535868), true, Paint.Align.CENTER);
+                    isCurrent ? 0xFFFFFFFF : (isReached ? 0xFFBABABA : 0xFF585858), true, Paint.Align.CENTER);
         }
 
         // Bottom Footer Guarantee
         drawCenteredText(canvas, "ATOMIC LOCAL CACHE • ZERO BLOAT • FULL OFFLINE COMPATIBILITY",
-                w * 0.5f, h - dp(18), dp(8f), 0xFF4B5563, true);
+                w * 0.5f, h - dp(18), dp(8f), 0xFF545454, true);
     }
 
     private void buildHexagonPath(Path path, float cx, float cy, float radius) {

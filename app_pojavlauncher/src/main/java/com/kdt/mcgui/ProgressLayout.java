@@ -53,10 +53,10 @@ public class ProgressLayout extends ConstraintLayout implements View.OnClickList
     public static final String EXTRACT_COMPONENTS = "extract_components";
     public static final String EXTRACT_SINGLE_FILES = "extract_single_files";
 
-    private static final int COLOR_TEXT_PRIMARY = 0xFFF0F0F3;
+    private static final int COLOR_TEXT_PRIMARY = 0xFFF0F0F0;
     private static final int COLOR_TEXT_SECONDARY = 0xFFFFFFFF;
-    private static final int COLOR_SUCCESS = 0xFF9FD6AC;
-    private static final int COLOR_AMBER = 0xFFD8C79A;
+    private static final int COLOR_SUCCESS = 0xFFC7C7C7;
+    private static final int COLOR_AMBER = 0xFFC7C7C7;
 
     public ProgressLayout(@NonNull Context context) {
         super(context);

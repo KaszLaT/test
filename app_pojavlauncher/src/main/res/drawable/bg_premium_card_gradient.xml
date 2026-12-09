@@ -2,8 +2,8 @@
 <shape xmlns:android="http://schemas.android.com/apk/res/android">
     <gradient
         android:angle="135"
-        android:endColor="#0A152A"
-        android:startColor="#060A14"
+        android:endColor="#141414"
+        android:startColor="#0a0a0a"
         android:type="linear" />
     <corners android:radius="16dp" />
 </shape>

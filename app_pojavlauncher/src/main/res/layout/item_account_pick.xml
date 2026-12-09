@@ -52,7 +52,7 @@
                 android:fontFamily="sans-serif-medium"
                 android:includeFontPadding="false"
                 android:maxLines="1"
-                android:textColor="#F4F6F9"
+                android:textColor="#f6f6f6"
                 android:textSize="13sp" />
 
             <TextView
@@ -65,7 +65,7 @@
                 android:includeFontPadding="false"
                 android:letterSpacing="0.10"
                 android:paddingHorizontal="7dp"
-                android:textColor="#C9CED8"
+                android:textColor="#cecece"
                 android:textSize="7sp"
                 tools:ignore="SmallSp" />
         </LinearLayout>
@@ -80,7 +80,7 @@
             android:includeFontPadding="false"
             android:letterSpacing="0.04"
             android:maxLines="1"
-            android:textColor="#8A909C"
+            android:textColor="#909090"
             android:textSize="8.5sp" />
     </LinearLayout>
 
@@ -94,7 +94,7 @@
         android:gravity="center"
         android:includeFontPadding="false"
         android:text="✓"
-        android:textColor="#141519"
+        android:textColor="#151515"
         android:textSize="12sp"
         android:visibility="gone"
         tools:ignore="HardcodedText" />
@@ -108,5 +108,5 @@
         android:contentDescription="@null"
         android:padding="10dp"
         android:src="@drawable/ic_menu_delete_forever"
-        android:tint="#6B717D" />
+        android:tint="#717171" />
 </LinearLayout>

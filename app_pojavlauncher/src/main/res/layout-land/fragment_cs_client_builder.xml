@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- ═══════════════════════════════════════════════════════════════════
-     CS CLIENT • GRAPHITE v2 — PROFILE BUILDER / LANDSCAPE (brand-new layout)
+     EVARA CLIENT • GRAPHITE v2 — PROFILE BUILDER / LANDSCAPE (brand-new layout)
      Step rail → two columns (summary | manifest) → floating action dock.
      IDs + View types strictly preserved.
      ═══════════════════════════════════════════════════════════════════ -->
@@ -43,7 +43,7 @@
                 android:fontFamily="sans-serif-medium"
                 android:gravity="center"
                 android:text="‹"
-                android:textColor="#D2D6DE"
+                android:textColor="#d6d6d6"
                 android:textSize="24sp" />
 
             <LinearLayout
@@ -58,7 +58,7 @@
                     android:layout_height="wrap_content"
                     android:fontFamily="sans-serif-medium"
                     android:text="Profile Architect"
-                    android:textColor="#F4F6F9"
+                    android:textColor="#f6f6f6"
                     android:textSize="16sp" />
 
                 <TextView
@@ -68,7 +68,7 @@
                     android:fontFamily="sans-serif-medium"
                     android:letterSpacing="0.08"
                     android:text="STEP 2 OF 3  •  BUILD PROFILE"
-                    android:textColor="#9AA0AC"
+                    android:textColor="#a0a0a0"
                     android:textSize="8sp" />
             </LinearLayout>
 
@@ -80,9 +80,9 @@
                     android:layout_width="21dp"
                     android:layout_height="21dp"
                     android:layout_gravity="center"
-                    android:contentDescription="CS Client"
+                    android:contentDescription="Evara Client"
                     android:src="@drawable/cs_logo"
-                    app:tint="#D2D6DE" />
+                    app:tint="#d6d6d6" />
             </FrameLayout>
         </LinearLayout>
 
@@ -103,7 +103,7 @@
                 android:fontFamily="sans-serif-medium"
                 android:gravity="center"
                 android:text="✓"
-                android:textColor="#141519"
+                android:textColor="#151515"
                 android:textSize="13sp" />
 
             <View
@@ -120,7 +120,7 @@
                 android:fontFamily="sans-serif-medium"
                 android:gravity="center"
                 android:text="2"
-                android:textColor="#E6E9EF"
+                android:textColor="#e9e9e9"
                 android:textSize="12sp" />
 
             <View
@@ -137,7 +137,7 @@
                 android:fontFamily="sans-serif-medium"
                 android:gravity="center"
                 android:text="3"
-                android:textColor="#8A8F99"
+                android:textColor="#8f8f8f"
                 android:textSize="12sp" />
         </LinearLayout>
 
@@ -178,9 +178,9 @@
                                 android:layout_width="32dp"
                                 android:layout_height="32dp"
                                 android:layout_gravity="center"
-                                android:contentDescription="CS Client"
+                                android:contentDescription="Evara Client"
                                 android:src="@drawable/cs_logo"
-                                app:tint="#E6E9EF" />
+                                app:tint="#e9e9e9" />
                         </FrameLayout>
 
                         <TextView
@@ -189,8 +189,8 @@
                             android:layout_marginTop="12dp"
                             android:fontFamily="sans-serif-medium"
                             android:letterSpacing="0.03"
-                            android:text="CS CLIENT PROFILE"
-                            android:textColor="#F4F6F9"
+                            android:text="EVARA CLIENT PROFILE"
+                            android:textColor="#f6f6f6"
                             android:textSize="15sp" />
 
                         <TextView
@@ -199,7 +199,7 @@
                             android:layout_height="wrap_content"
                             android:layout_marginTop="4dp"
                             android:fontFamily="sans-serif"
-                            android:textColor="#9AA0AC"
+                            android:textColor="#a0a0a0"
                             android:textSize="11sp"
                             tools:text="MINECRAFT 1.21" />
 
@@ -212,9 +212,9 @@
                             android:fontFamily="sans-serif-medium"
                             android:gravity="center"
                             android:paddingVertical="9dp"
-                            android:textColor="#C4C9D2"
+                            android:textColor="#c9c9c9"
                             android:textSize="10sp"
-                            tools:text="CS CLIENT 1.0 • FABRIC" />
+                            tools:text="EVARA CLIENT 1.0 • FABRIC" />
 
                         <LinearLayout
                             android:layout_width="match_parent"
@@ -238,7 +238,7 @@
                                     android:layout_weight="1"
                                     android:fontFamily="sans-serif-medium"
                                     android:includeFontPadding="false"
-                                    android:textColor="#F4F6F9"
+                                    android:textColor="#f6f6f6"
                                     android:textSize="18sp"
                                     android:textStyle="bold"
                                     tools:text="3" />
@@ -249,7 +249,7 @@
                                     android:fontFamily="sans-serif-medium"
                                     android:letterSpacing="0.08"
                                     android:text="MODULES"
-                                    android:textColor="#9AA0AC"
+                                    android:textColor="#a0a0a0"
                                     android:textSize="9sp" />
                             </LinearLayout>
 
@@ -270,7 +270,7 @@
                                     android:layout_weight="1"
                                     android:fontFamily="sans-serif-medium"
                                     android:includeFontPadding="false"
-                                    android:textColor="#D2D6DE"
+                                    android:textColor="#d6d6d6"
                                     android:textSize="13sp"
                                     android:textStyle="bold"
                                     tools:text="FABRIC" />
@@ -281,7 +281,7 @@
                                     android:fontFamily="sans-serif-medium"
                                     android:letterSpacing="0.08"
                                     android:text="LOADER"
-                                    android:textColor="#9AA0AC"
+                                    android:textColor="#a0a0a0"
                                     android:textSize="9sp" />
                             </LinearLayout>
 
@@ -302,7 +302,7 @@
                                     android:layout_weight="1"
                                     android:fontFamily="sans-serif-medium"
                                     android:includeFontPadding="false"
-                                    android:textColor="#C9CED8"
+                                    android:textColor="#cecece"
                                     android:textSize="13sp"
                                     android:textStyle="bold"
                                     tools:text="NONE" />
@@ -313,7 +313,7 @@
                                     android:fontFamily="sans-serif-medium"
                                     android:letterSpacing="0.08"
                                     android:text="MODPACK"
-                                    android:textColor="#9AA0AC"
+                                    android:textColor="#a0a0a0"
                                     android:textSize="9sp" />
                             </LinearLayout>
                         </LinearLayout>
@@ -360,7 +360,7 @@
                                     android:fontFamily="sans-serif-medium"
                                     android:letterSpacing="0.06"
                                     android:text="WHAT WILL BE INSTALLED"
-                                    android:textColor="#F4F6F9"
+                                    android:textColor="#f6f6f6"
                                     android:textSize="12sp" />
 
                                 <TextView
@@ -368,7 +368,7 @@
                                     android:layout_height="wrap_content"
                                     android:fontFamily="sans-serif"
                                     android:text="tap × to remove"
-                                    android:textColor="#7A808C"
+                                    android:textColor="#808080"
                                     android:textSize="8sp" />
                             </LinearLayout>
 
@@ -398,7 +398,7 @@
                                 android:gravity="center"
                                 android:letterSpacing="0.04"
                                 android:text="＋ BROWSE MODS"
-                                android:textColor="#D2D6DE"
+                                android:textColor="#d6d6d6"
                                 android:textSize="11sp"
                                 tools:ignore="HardcodedText" />
 
@@ -415,7 +415,7 @@
                                 android:gravity="center"
                                 android:letterSpacing="0.04"
                                 android:text="SELECT MODPACK"
-                                android:textColor="#D2D6DE"
+                                android:textColor="#d6d6d6"
                                 android:textSize="11sp"
                                 tools:ignore="HardcodedText" />
                         </LinearLayout>
@@ -448,7 +448,7 @@
                         android:layout_height="wrap_content"
                         android:fontFamily="sans-serif-medium"
                         android:text="Ready to build"
-                        android:textColor="#F4F6F9"
+                        android:textColor="#f6f6f6"
                         android:textSize="12sp"
                         tools:ignore="HardcodedText" />
 
@@ -458,7 +458,7 @@
                         android:layout_marginTop="1dp"
                         android:fontFamily="sans-serif"
                         android:text="Atomic install • verified files"
-                        android:textColor="#8A909C"
+                        android:textColor="#909090"
                         android:textSize="9sp"
                         tools:ignore="HardcodedText" />
                 </LinearLayout>
@@ -476,7 +476,7 @@
                     android:minWidth="150dp"
                     android:paddingHorizontal="22dp"
                     android:text="CREATE"
-                    android:textColor="#141519"
+                    android:textColor="#151515"
                     android:textSize="12sp"
                     android:textStyle="bold"
                     tools:ignore="HardcodedText" />

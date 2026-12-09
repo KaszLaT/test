@@ -42,17 +42,17 @@ public class RuntimeRingView extends View {
 
         mTrackPaint.setStyle(Paint.Style.STROKE);
         mTrackPaint.setStrokeWidth(4.5f * mDensity);
-        mTrackPaint.setColor(0xFF1E2128);
+        mTrackPaint.setColor(0xFF212121);
 
         mArcPaint.setStyle(Paint.Style.STROKE);
         mArcPaint.setStrokeWidth(5.5f * mDensity);
         mArcPaint.setStrokeCap(Paint.Cap.ROUND);
-        mArcPaint.setColor(0xFFEDEFF4);
+        mArcPaint.setColor(0xFFEFEFEF);
 
         mGlowPaint.setStyle(Paint.Style.STROKE);
         mGlowPaint.setStrokeWidth(13f * mDensity);
         mGlowPaint.setStrokeCap(Paint.Cap.ROUND);
-        mGlowPaint.setColor(0x24E8EAF2);
+        mGlowPaint.setColor(0x24EAEAEA);
 
         mTickPaint.setStyle(Paint.Style.STROKE);
         mTickPaint.setStrokeWidth(1f * mDensity);
@@ -104,7 +104,7 @@ public class RuntimeRingView extends View {
         float radius = Math.min(w, h) / 2f - 9f * mDensity;
         mArcRect.set(cx - radius, cy - radius, cx + radius, cy + radius);
         mArcPaint.setShader(new SweepGradient(cx, cy,
-                new int[]{0xFF9AA0AE, 0xFFFFFFFF, 0xFFD5D9E2, 0xFF9AA0AE},
+                new int[]{0xFFA0A0A0, 0xFFFFFFFF, 0xFFD9D9D9, 0xFFA0A0A0},
                 new float[]{0f, 0.35f, 0.7f, 1f}));
     }
 

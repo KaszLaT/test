@@ -23,7 +23,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Mini"
-            android:textColor="#F0F0F3"
+            android:textColor="#f0f0f0"
             android:textSize="14sp"
             android:textStyle="bold" />
 
@@ -32,7 +32,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="$4.83/month"
-            android:textColor="#D0D0D0"
+            android:textColor="#d0d0d0"
             android:textSize="11.5sp"
             android:textStyle="bold"
             android:layout_marginTop="2dp" />

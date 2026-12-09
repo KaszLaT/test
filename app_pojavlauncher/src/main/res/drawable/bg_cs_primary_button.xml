@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- PRIMARY BUTTON (SAVE/APPLY) — platinum silver gradient (the CS Launcher
      PLAY-button identity) with dark bold text + built-in ripple.
-     WCAG: #0D0D0D on #D9DAE0+ ≈ 12:1 contrast. -->
+     WCAG: #0d0d0d on #dadada+ ≈ 12:1 contrast. -->
 <ripple xmlns:android="http://schemas.android.com/apk/res/android"
     android:color="#33000000">
     <item android:id="@android:id/background">
@@ -9,7 +9,7 @@
             <item android:state_enabled="false">
                 <shape android:shape="rectangle">
                     <corners android:radius="16dp" />
-                    <solid android:color="#2A2A2A" />
+                    <solid android:color="#2a2a2a" />
                 </shape>
             </item>
             <item android:state_pressed="true">
@@ -17,8 +17,8 @@
                     <corners android:radius="16dp" />
                     <gradient
                         android:angle="135"
-                        android:startColor="#FFFFFF"
-                        android:endColor="#D0D0D0" />
+                        android:startColor="#ffffff"
+                        android:endColor="#d0d0d0" />
                 </shape>
             </item>
             <item>
@@ -26,8 +26,8 @@
                     <corners android:radius="16dp" />
                     <gradient
                         android:angle="135"
-                        android:startColor="#F4F4F8"
-                        android:endColor="#D9DAE0" />
+                        android:startColor="#f4f4f4"
+                        android:endColor="#dadada" />
                 </shape>
             </item>
         </selector>

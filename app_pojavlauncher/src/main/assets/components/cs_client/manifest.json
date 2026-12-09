@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "client": "CS Client V1",
+  "client": "Evara Client V1",
   "distribution": "launcher-bundled",
   "versions": [
     {"minecraft":"1.21.11","clientVersion":"1.0.0+1.21.11","fabricLoaderMin":"0.18.2","file":"cs-client-V1+1.21.11.jar","size":7282112,"sha256":"feabbf0d172834cba3eba8ba30ce724d820730946ed9d1f282ef9940491a4f17","required":["fabric-api"],"optional":["sodium","lithium","immediatelyfast","entityculling","ferritecore","modmenu"]},

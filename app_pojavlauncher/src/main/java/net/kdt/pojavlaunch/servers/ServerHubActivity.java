@@ -52,7 +52,7 @@ public class ServerHubActivity extends AppCompatActivity implements ServerAdapte
     private static final Pattern HOST_OK = Pattern.compile("[a-z0-9._\\-]{2,255}");
     private static final Pattern HOST_V6 = Pattern.compile("\\[[0-9a-f:.]{3,63}]");
     /** au_danger, kept here because it is set on a TextView that also shows the neutral hint. */
-    private static final int COLOR_ERROR = 0xFFE09A96;
+    private static final int COLOR_ERROR = 0xFFA9A9A9;
 
     private final List<ServerEntry> mServers = new ArrayList<>();
     private ServerAdapter mAdapter;

@@ -264,7 +264,7 @@ public class ModsSearchFragment extends Fragment {
         chip.setGravity(android.view.Gravity.CENTER);
         chip.setIncludeFontPadding(false);
         chip.setTypeface(null, Typeface.BOLD);
-        chip.setTextColor(Color.parseColor("#C3C6CE"));
+        chip.setTextColor(Color.parseColor("#c6c6c6"));
         chip.setBackgroundResource(R.drawable.bg_mr_sort_chip);
         int padH = (int) (12 * d);
         int padV = (int) (5 * d);

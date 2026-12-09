@@ -41,7 +41,7 @@
             android:padding="11dp"
             android:scaleType="centerInside"
             android:src="@drawable/ic_download"
-            android:tint="#FFFFFF"
+            android:tint="#ffffff"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent"
             tools:ignore="UseAppTint" />
@@ -57,7 +57,7 @@
             android:fontFamily="sans-serif-medium"
             android:letterSpacing="0.01"
             android:maxLines="1"
-            android:textColor="#F0F0F3"
+            android:textColor="#f0f0f0"
             android:textSize="13.5sp"
             app:layout_constraintStart_toEndOf="@id/progress_icon"
             app:layout_constraintEnd_toStartOf="@id/progress_percentage_text"
@@ -72,7 +72,7 @@
             android:layout_marginTop="3dp"
             android:background="@drawable/bg_runtime_chip_recommended"
             android:text="@string/download_console_paused"
-            android:textColor="#D8C79A"
+            android:textColor="#c7c7c7"
             android:textSize="8.5sp"
             android:textStyle="bold"
             android:visibility="gone"
@@ -87,7 +87,7 @@
             android:layout_height="wrap_content"
             android:fontFamily="sans-serif-light"
             android:letterSpacing="-0.02"
-            android:textColor="#F2F2F5"
+            android:textColor="#f2f2f2"
             android:textSize="30sp"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toTopOf="parent"
@@ -102,7 +102,7 @@
             android:layout_marginEnd="10dp"
             android:ellipsize="end"
             android:maxLines="1"
-            android:textColor="#9C9CA8"
+            android:textColor="#9d9d9d"
             android:textSize="10.5sp"
             app:layout_constraintStart_toStartOf="@id/progress_status_text"
             app:layout_constraintEnd_toStartOf="@id/progress_percentage_text"
@@ -126,7 +126,7 @@
                 android:layout_height="wrap_content"
                 android:fontFamily="sans-serif-medium"
                 android:letterSpacing="0.02"
-                android:textColor="#DADDE5"
+                android:textColor="#dddddd"
                 android:textSize="10sp"
                 android:visibility="gone"
                 tools:text="2.5 MB/s"
@@ -138,7 +138,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginStart="8dp"
                 android:letterSpacing="0.02"
-                android:textColor="#7C7C88"
+                android:textColor="#7d7d7d"
                 android:textSize="10sp"
                 android:visibility="gone"
                 tools:text="• 1m 20s remaining"
@@ -184,7 +184,7 @@
                     android:layout_width="14dp"
                     android:layout_height="14dp"
                     android:src="@drawable/ic_pause"
-                    android:tint="#DADDE5" />
+                    android:tint="#dddddd" />
 
                 <TextView
                     android:id="@+id/progress_btn_pause_text"
@@ -192,7 +192,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginStart="6dp"
                     android:text="@string/download_console_pause"
-                    android:textColor="#DADDE5"
+                    android:textColor="#dddddd"
                     android:textSize="10.5sp"
                     android:textStyle="bold" />
             </LinearLayout>
@@ -211,14 +211,14 @@
                     android:layout_width="13dp"
                     android:layout_height="13dp"
                     android:src="@drawable/ic_stop"
-                    android:tint="#DADDE5" />
+                    android:tint="#dddddd" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="6dp"
                     android:text="@string/download_console_stop"
-                    android:textColor="#DADDE5"
+                    android:textColor="#dddddd"
                     android:textSize="10.5sp"
                     android:textStyle="bold" />
             </LinearLayout>
@@ -237,14 +237,14 @@
                     android:layout_width="15dp"
                     android:layout_height="15dp"
                     android:src="@drawable/ic_chevron_down"
-                    android:tint="#DADDE5" />
+                    android:tint="#dddddd" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="5dp"
                     android:text="@string/download_console_hide"
-                    android:textColor="#DADDE5"
+                    android:textColor="#dddddd"
                     android:textSize="10.5sp"
                     android:textStyle="bold" />
             </LinearLayout>
@@ -273,7 +273,7 @@
             android:layout_width="15dp"
             android:layout_height="15dp"
             android:src="@drawable/ic_download_trend"
-            android:tint="#FFFFFF" />
+            android:tint="#ffffff" />
 
         <TextView
             android:id="@+id/console_pill_percent"
@@ -281,7 +281,7 @@
             android:layout_height="wrap_content"
             android:layout_marginStart="7dp"
             android:fontFamily="sans-serif-medium"
-            android:textColor="#F0F0F3"
+            android:textColor="#f0f0f0"
             android:textSize="12sp"
             android:textStyle="bold"
             tools:text="42%" />
@@ -291,7 +291,7 @@
             android:layout_height="13dp"
             android:layout_marginStart="7dp"
             android:src="@drawable/ic_chevron_up"
-            android:tint="#7C7C88" />
+            android:tint="#7d7d7d" />
     </LinearLayout>
 
     <!-- ═══════════════════════════════════════ -->

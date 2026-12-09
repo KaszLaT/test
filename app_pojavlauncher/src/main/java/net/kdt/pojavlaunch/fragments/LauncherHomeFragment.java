@@ -1435,22 +1435,22 @@ public class LauncherHomeFragment extends Fragment implements DragTutorialHost {
 
         TextView title = new TextView(requireContext());
         title.setText("Delete Instance?");
-        title.setTextColor(0xFFF2F3F5);
+        title.setTextColor(0xFFF3F3F3);
         title.setTextSize(17);
         title.setTypeface(title.getTypeface(), android.graphics.Typeface.BOLD);
 
         TextView message = new TextView(requireContext());
         String name = profile != null && profile.name != null ? profile.name : key;
         message.setText("Are you sure you want to delete \"" + name + "\"?\nThis action cannot be undone.");
-        message.setTextColor(0xFF9CA3AF);
+        message.setTextColor(0xFFA2A2A2);
         message.setTextSize(13);
         message.setLineSpacing((int)(2*dp), 1f);
 
         LinearLayout buttons = new LinearLayout(requireContext());
         buttons.setOrientation(LinearLayout.HORIZONTAL);
         buttons.setGravity(android.view.Gravity.END);
-        TextView cancel = pillButton("CANCEL", 0xFFC4B5FD, dp);
-        TextView delete = pillButton("DELETE", 0xFFFF6B81, dp);
+        TextView cancel = pillButton("CANCEL", 0xFFBDBDBD, dp);
+        TextView delete = pillButton("DELETE", 0xFF8C8C8C, dp);
         buttons.addView(cancel);
         buttons.addView(delete);
 
@@ -1568,7 +1568,7 @@ public class LauncherHomeFragment extends Fragment implements DragTutorialHost {
 
         ImageView icon = new ImageView(ctx);
         icon.setImageResource(iconRes);
-        icon.setColorFilter(0xFFC9B8FF);
+        icon.setColorFilter(0xFFC1C1C1);
         int size = (int) (18 * dp);
         LinearLayout.LayoutParams ilp = new LinearLayout.LayoutParams(size, size);
         ilp.rightMargin = (int) (12 * dp);
@@ -1577,7 +1577,7 @@ public class LauncherHomeFragment extends Fragment implements DragTutorialHost {
 
         TextView text = new TextView(ctx);
         text.setText(label);
-        text.setTextColor(0xFFEDEAF6);
+        text.setTextColor(0xFFECECEC);
         text.setTextSize(13.5f);
         l.addView(text);
 

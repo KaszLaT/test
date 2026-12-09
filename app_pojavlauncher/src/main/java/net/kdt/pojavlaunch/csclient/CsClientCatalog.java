@@ -12,7 +12,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
 
-/** Bundled CS Client catalog; Modrinth remains the source for optional content. */
+/** Bundled Evara Client catalog; Modrinth remains the source for optional content. */
 public final class CsClientCatalog {
     public static final String FABRIC_API_PROJECT = "P7dR8mSH";
     private static final String API = "https://api.modrinth.com/v2/";
@@ -42,7 +42,7 @@ public final class CsClientCatalog {
         out.add(bundled("26.2","1.0.0+26.2","0.19.3","cs-client-V1+26.2.jar","8c1f9a45205dbba8d2df41553a1adeb4be7a2c7f244df7248eb3b91ac35a6365"));
         return out;
     }
-    private static VersionEntry bundled(String mc,String build,String loader,String file,String sha){VersionEntry e=new VersionEntry();e.minecraft=mc;e.versionId="cs-client-"+build;e.build=build;e.name="CS Client V1";e.fileName=file;e.assetPath="components/cs_client/"+file;e.sha256=sha;e.minimumLoader=loader;return e;}
+    private static VersionEntry bundled(String mc,String build,String loader,String file,String sha){VersionEntry e=new VersionEntry();e.minecraft=mc;e.versionId="cs-client-"+build;e.build=build;e.name="Evara Client V1";e.fileName=file;e.assetPath="components/cs_client/"+file;e.sha256=sha;e.minimumLoader=loader;return e;}
 
     public static List<ProjectEntry> search(String query,String mc,boolean packs) throws Exception {
         String facets="[[\"project_type:"+(packs?"modpack":"mod")+"\"],[\"versions:"+mc+"\"],[\"categories:fabric\"]]";

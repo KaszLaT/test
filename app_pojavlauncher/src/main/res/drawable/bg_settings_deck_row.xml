@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Aurora settings deck row — deep glass card, teal-wash top light, 22dp radius. -->
-<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="#2E62D99B">
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="#2ebbbbbb">
     <item android:id="@android:id/mask">
         <shape android:shape="rectangle">
             <corners android:radius="22dp" />
-            <solid android:color="#FFFFFF" />
+            <solid android:color="#ffffff" />
         </shape>
     </item>
     <item>
@@ -12,8 +12,8 @@
             <item android:state_pressed="true">
                 <shape android:shape="rectangle">
                     <corners android:radius="22dp" />
-                    <gradient android:angle="270" android:startColor="#202A33" android:endColor="#151B22" />
-                    <stroke android:width="1.2dp" android:color="#62D99B" />
+                    <gradient android:angle="270" android:startColor="#292929" android:endColor="#1a1a1a" />
+                    <stroke android:width="1.2dp" android:color="#bbbbbb" />
                 </shape>
             </item>
             <item>
@@ -21,14 +21,14 @@
                     <item>
                         <shape android:shape="rectangle">
                             <corners android:radius="22dp" />
-                            <gradient android:angle="270" android:startColor="#1A202B" android:endColor="#10141C" />
-                            <stroke android:width="1dp" android:color="#26303B" />
+                            <gradient android:angle="270" android:startColor="#202020" android:endColor="#141414" />
+                            <stroke android:width="1dp" android:color="#2f2f2f" />
                         </shape>
                     </item>
                     <item android:top="1dp" android:left="1dp" android:right="1dp" android:bottom="26dp">
                         <shape android:shape="rectangle">
                             <corners android:topLeftRadius="21dp" android:topRightRadius="21dp" />
-                            <gradient android:angle="270" android:startColor="#0D62D99B" android:endColor="#0062D99B" />
+                            <gradient android:angle="270" android:startColor="#0dbbbbbb" android:endColor="#00bbbbbb" />
                         </shape>
                     </item>
                 </layer-list>

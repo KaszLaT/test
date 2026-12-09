@@ -289,6 +289,12 @@ public class MainActivity extends BaseActivity implements ControlButtonMenuListe
             String version = getIntent().getStringExtra(INTENT_MINECRAFT_VERSION);
             version = version == null ? minecraftProfile.lastVersionId : version;
 
+            // Discord Rich Presence: reflect the running game session.
+            try {
+                net.kdt.pojavlaunch.discord.DiscordRichPresence.refresh();
+                net.kdt.pojavlaunch.discord.DiscordRichPresence.onGameStart(version);
+            } catch (Throwable ignored) {}
+
             JMinecraftVersionList.Version mVersionInfo = Tools.getVersionInfo(version);
             isInputStackCall = mVersionInfo.arguments != null;
             CallbackBridge.nativeSetUseInputStackQueue(isInputStackCall);
@@ -517,7 +523,7 @@ public class MainActivity extends BaseActivity implements ControlButtonMenuListe
         try {
             SharedPreferences p = LauncherPreferences.DEFAULT_PREF != null
                     ? LauncherPreferences.DEFAULT_PREF
-                    : getSharedPreferences("cslauncher_settings", MODE_PRIVATE);
+                    : getSharedPreferences("evara_settings", MODE_PRIVATE);
             return p.getBoolean(key, false);
         } catch (Throwable ignored) { return false; }
     }
@@ -573,7 +579,7 @@ public class MainActivity extends BaseActivity implements ControlButtonMenuListe
                 0, numLen, android.text.Spannable.SPAN_EXCLUSIVE_EXCLUSIVE);
         text.setSpan(new android.text.style.ForegroundColorSpan(color),
                 0, numLen, android.text.Spannable.SPAN_EXCLUSIVE_EXCLUSIVE);
-        text.setSpan(new android.text.style.ForegroundColorSpan(0xFF9AA0AE),
+        text.setSpan(new android.text.style.ForegroundColorSpan(0xFFA0A0A0),
                 numLen, text.length(), android.text.Spannable.SPAN_EXCLUSIVE_EXCLUSIVE);
         text.setSpan(new android.text.style.StyleSpan(android.graphics.Typeface.BOLD),
                 0, numLen, android.text.Spannable.SPAN_EXCLUSIVE_EXCLUSIVE);
@@ -585,8 +591,8 @@ public class MainActivity extends BaseActivity implements ControlButtonMenuListe
         if (mFpsDot == null) mFpsDot = makeHudDot(chip);
 
         // Colour grade: platinum ≥60, soft amber 30–59, soft red <30.
-        final int color = fps >= 60 ? 0xFFF0F1F5 : (fps >= 30 ? 0xFFE8C989 : 0xFFFF6B6B);
-        final int dotColor = fps >= 60 ? 0xFF62D99B : (fps >= 30 ? 0xFFE8C989 : 0xFFFF6B6B);
+        final int color = fps >= 60 ? 0xFFF1F1F1 : (fps >= 30 ? 0xFFCBCBCB : 0xFF8A8A8A);
+        final int dotColor = fps >= 60 ? 0xFFBBBBBB : (fps >= 30 ? 0xFFCBCBCB : 0xFF8A8A8A);
         mFpsDot.setColor(dotColor);
 
         // ── Rolling odometer: the number glides from the old value to the
@@ -631,8 +637,8 @@ public class MainActivity extends BaseActivity implements ControlButtonMenuListe
             } catch (Throwable ignored) { mDeviceTotalMemMb = 0; }
         }
         float frac = mDeviceTotalMemMb > 0 ? (float) mb / mDeviceTotalMemMb : 0f;
-        int numColor = frac < 0.45f ? 0xFFF0F1F5 : (frac < 0.7f ? 0xFFE8C989 : 0xFFFF6B6B);
-        mMemDot.setColor(frac < 0.45f ? 0xFF62D99B : (frac < 0.7f ? 0xFFE8C989 : 0xFFFF6B6B));
+        int numColor = frac < 0.45f ? 0xFFF1F1F1 : (frac < 0.7f ? 0xFFCBCBCB : 0xFF8A8A8A);
+        mMemDot.setColor(frac < 0.45f ? 0xFFBBBBBB : (frac < 0.7f ? 0xFFCBCBCB : 0xFF8A8A8A));
 
         String num = String.valueOf(mb);
         android.text.SpannableString text = new android.text.SpannableString(num + " MB");
@@ -640,7 +646,7 @@ public class MainActivity extends BaseActivity implements ControlButtonMenuListe
                 0, num.length(), android.text.Spannable.SPAN_EXCLUSIVE_EXCLUSIVE);
         text.setSpan(new android.text.style.ForegroundColorSpan(numColor),
                 0, num.length(), android.text.Spannable.SPAN_EXCLUSIVE_EXCLUSIVE);
-        text.setSpan(new android.text.style.ForegroundColorSpan(0xFF9AA0AE),
+        text.setSpan(new android.text.style.ForegroundColorSpan(0xFFA0A0A0),
                 num.length(), text.length(), android.text.Spannable.SPAN_EXCLUSIVE_EXCLUSIVE);
         text.setSpan(new android.text.style.StyleSpan(android.graphics.Typeface.BOLD),
                 0, num.length(), android.text.Spannable.SPAN_EXCLUSIVE_EXCLUSIVE);
@@ -678,7 +684,7 @@ public class MainActivity extends BaseActivity implements ControlButtonMenuListe
     }
 
     // Item-2: the live FPS overlay is user-draggable anywhere on screen.
-    // Position persists per device (cslauncher_settings → fpsChipTx/Ty) and is
+    // Position persists per device (evara_settings → fpsChipTx/Ty) and is
     // restored the next time the chip appears. Clamp keeps the chip fully
     // inside the content frame; a light press-scale gives premium feedback.
     private boolean mFpsDragArmed;
@@ -719,7 +725,7 @@ public class MainActivity extends BaseActivity implements ControlButtonMenuListe
                         try {
                             SharedPreferences p = LauncherPreferences.DEFAULT_PREF != null
                                     ? LauncherPreferences.DEFAULT_PREF
-                                    : getSharedPreferences("cslauncher_settings", MODE_PRIVATE);
+                                    : getSharedPreferences("evara_settings", MODE_PRIVATE);
                             p.edit()
                                     .putInt(keyX, (int) v.getTranslationX())
                                     .putInt(keyY, (int) v.getTranslationY())
@@ -744,7 +750,7 @@ public class MainActivity extends BaseActivity implements ControlButtonMenuListe
             try {
                 SharedPreferences p = LauncherPreferences.DEFAULT_PREF != null
                         ? LauncherPreferences.DEFAULT_PREF
-                        : getSharedPreferences("cslauncher_settings", MODE_PRIVATE);
+                        : getSharedPreferences("evara_settings", MODE_PRIVATE);
                 float tx = p.getInt(keyX, 0);
                 float ty = p.getInt(keyY, 0);
                 View parent = (View) chip.getParent();
@@ -769,7 +775,7 @@ public class MainActivity extends BaseActivity implements ControlButtonMenuListe
         try {
             SharedPreferences p = LauncherPreferences.DEFAULT_PREF != null
                     ? LauncherPreferences.DEFAULT_PREF
-                    : getSharedPreferences("cslauncher_settings", MODE_PRIVATE);
+                    : getSharedPreferences("evara_settings", MODE_PRIVATE);
             showFps = p.getBoolean("showFpsCounter", false);
             showMem = p.getBoolean("showMemoryChip", false);
         } catch (Throwable ignored) {}
@@ -923,7 +929,7 @@ public class MainActivity extends BaseActivity implements ControlButtonMenuListe
         } catch (NumberFormatException e) { folder.mkdir(); }
 
         if (hasMods("sodium"))
-            Logger.appendToLog("WARNING: Sodium is being used. CS LAUNCHER PLUS supports it, but if you encounter visual glitches or crashes, report them in our community!");
+            Logger.appendToLog("WARNING: Sodium is being used. EVARA LAUNCHER supports it, but if you encounter visual glitches or crashes, report them in our community!");
         Tools.printLauncherInfo(versionId, Tools.isValidString(minecraftProfile.javaArgs) ? minecraftProfile.javaArgs : LauncherPreferences.PREF_CUSTOM_JAVA_ARGS, Tools.getTotalDeviceMemory(this));
         if(Tools.LOCAL_RENDERER.equals("opengles_mobileglues")) {
             try {
@@ -944,7 +950,7 @@ public class MainActivity extends BaseActivity implements ControlButtonMenuListe
         // boundary. Re-reading async SharedPreferences here could select a stale
         // local account and wrongly enable the offline skin injector.
         MinecraftAccount minecraftAccount = PojavProfile.getCurrentProfileContent(this, mLaunchAccountName);
-        try { if(net.kdt.pojavlaunch.csclient.CsClientManagedFiles.ensureForProfile(this,minecraftProfile)) Log.i("CSClient","Bundled managed core verified before launch"); } catch(Exception updateError){ throw new RuntimeException("Unable to verify bundled CS Client",updateError); }
+        try { if(net.kdt.pojavlaunch.csclient.CsClientManagedFiles.ensureForProfile(this,minecraftProfile)) Log.i("CSClient","Bundled managed core verified before launch"); } catch(Exception updateError){ throw new RuntimeException("Unable to verify bundled Evara Client",updateError); }
         JREUtils.redirectAndPrintJRELog();
         LauncherProfiles.load();
         int requiredJavaVersion = 8;

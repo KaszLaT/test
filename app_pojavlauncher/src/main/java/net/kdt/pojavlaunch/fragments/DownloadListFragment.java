@@ -540,11 +540,11 @@ public class DownloadListFragment extends Fragment implements ModItemAdapter.Sea
         mStatusText.animate().alpha(1f).setDuration(220).start();
         switch (error) {
             case ERROR_INTERNAL:
-                mStatusText.setTextColor(android.graphics.Color.parseColor("#E5A0A6"));
+                mStatusText.setTextColor(android.graphics.Color.parseColor("#afafaf"));
                 mStatusText.setText(R.string.search_mod_error);
                 break;
             case ERROR_NO_RESULTS:
-                mStatusText.setTextColor(android.graphics.Color.parseColor("#9C9CA8"));
+                mStatusText.setTextColor(android.graphics.Color.parseColor("#9d9d9d"));
                 mStatusText.setText(R.string.search_mod_no_result);
                 break;
         }

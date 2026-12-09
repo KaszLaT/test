@@ -154,7 +154,7 @@ public class WorldDetailFragment extends Fragment {
         File f = world.iconFile();
         Bitmap b = f != null ? BitmapFactory.decodeFile(f.getAbsolutePath()) : null;
         if (b != null) { icon.clearColorFilter(); icon.setImageBitmap(b); }
-        else { icon.setImageResource(R.drawable.ic_nav_worlds); icon.setColorFilter(0xFF777984); }
+        else { icon.setImageResource(R.drawable.ic_nav_worlds); icon.setColorFilter(0xFF797979); }
     }
 
     private void rename() {

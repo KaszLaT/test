@@ -18,7 +18,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_margin="2dp"
-        app:cardBackgroundColor="#111520"
+        app:cardBackgroundColor="#151515"
         app:cardCornerRadius="16dp"
         app:cardElevation="5dp">
 
@@ -76,7 +76,7 @@
                             android:background="@drawable/bg_featured_chip"
                             android:gravity="center"
                             android:paddingHorizontal="9dp"
-                            android:textColor="#C9F7D6"
+                            android:textColor="#ebebeb"
                             android:textSize="8.5sp"
                             android:textStyle="bold"
                             android:visibility="gone"
@@ -91,7 +91,7 @@
                             android:background="@drawable/bg_featured_chip"
                             android:gravity="center"
                             android:paddingHorizontal="9dp"
-                            android:textColor="#EDEEF2"
+                            android:textColor="#eeeeee"
                             android:textSize="8.5sp"
                             tools:text="83 ms" />
                     </LinearLayout>
@@ -129,7 +129,7 @@
                                 android:ellipsize="end"
                                 android:maxLines="1"
                                 android:text="PlantMC"
-                                android:textColor="#FFFFFF"
+                                android:textColor="#ffffff"
                                 android:textSize="16.5sp"
                                 android:textStyle="bold" />
 
@@ -140,7 +140,7 @@
                                 android:ellipsize="end"
                                 android:maxLines="1"
                                 android:text="play.plantmc.fun:25627"
-                                android:textColor="#93A0AF"
+                                android:textColor="#9e9e9e"
                                 android:textSize="9.5sp" />
                         </LinearLayout>
 
@@ -152,7 +152,7 @@
                             android:background="@drawable/bg_featured_chip"
                             android:gravity="center"
                             android:paddingHorizontal="9dp"
-                            android:textColor="#EDEEF2"
+                            android:textColor="#eeeeee"
                             android:textSize="8.5sp"
                             android:visibility="gone"
                             tools:text="Paper 1.21.1"
@@ -172,7 +172,7 @@
                         android:minHeight="40dp"
                         android:paddingHorizontal="11dp"
                         android:paddingVertical="8dp"
-                        android:textColor="#E7EAF0"
+                        android:textColor="#eaeaea"
                         android:textSize="11.5sp"
                         tools:text="⚡ PLAY.PLANTMC.FUN ⚡" />
 
@@ -192,7 +192,7 @@
                             android:gravity="center"
                             android:letterSpacing="0.05"
                             android:text="PLAY"
-                            android:textColor="#07130B"
+                            android:textColor="#101010"
                             android:textSize="12.5sp"
                             android:textStyle="bold" />
 
@@ -206,7 +206,7 @@
                             android:gravity="center"
                             android:paddingHorizontal="18dp"
                             android:text="DISCORD"
-                            android:textColor="#FFFFFF"
+                            android:textColor="#ffffff"
                             android:textSize="11sp"
                             android:textStyle="bold" />
                     </LinearLayout>
@@ -221,7 +221,7 @@
                 android:layout_gravity="top|start"
                 android:layout_marginStart="12dp"
                 android:layout_marginTop="86dp"
-                app:cardBackgroundColor="#0C0F16"
+                app:cardBackgroundColor="#0f0f0f"
                 app:cardCornerRadius="14dp"
                 app:cardElevation="8dp">
 

@@ -170,7 +170,7 @@ public class InstalledModAdapter extends RecyclerView.Adapter<InstalledModAdapte
             itemView.animate().alpha(entry.enabled ? 1f : 0.8f).setDuration(180).start();
             if (status != null) {
                 status.setText(entry.enabled ? "Enabled" : "Disabled");
-                status.setTextColor(entry.enabled ? 0xFFD2D6DE : 0xFFFF6B6B);
+                status.setTextColor(entry.enabled ? 0xFFD6D6D6 : 0xFF8A8A8A);
                 status.setCompoundDrawablesRelativeWithIntrinsicBounds(
                         entry.enabled ? R.drawable.pe4_dot_on : R.drawable.pe4_dot_off, 0, 0, 0);
             }

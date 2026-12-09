@@ -6,7 +6,7 @@
         android:right="20dp"
         android:bottom="60dp">
         <shape android:shape="oval">
-            <solid android:color="#0800D4FF" />
+            <solid android:color="#08aaaaaa" />
             <size android:width="320dp" android:height="180dp" />
         </shape>
     </item>
@@ -16,7 +16,7 @@
         android:right="60dp"
         android:bottom="100dp">
         <shape android:shape="oval">
-            <solid android:color="#0500E5FF" />
+            <solid android:color="#05b6b6b6" />
             <size android:width="200dp" android:height="120dp" />
         </shape>
     </item>

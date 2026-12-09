@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- ═══════════════════════════════════════════════════════════════════
-     CONTROL EDITOR SLIDER — thumb (CS Launcher Plus platinum)
+     CONTROL EDITOR SLIDER — thumb (Evara Launcher platinum)
      28dp grab target. Idle: soft halo + platinum ring + white core.
      Pressed: halo brightens and thickens so the grab state is obvious.
      ═══════════════════════════════════════════════════════════════════ -->
@@ -13,7 +13,7 @@
             <item>
                 <shape android:shape="oval">
                     <size android:width="28dp" android:height="28dp" />
-                    <solid android:color="#40FFFFFF" />
+                    <solid android:color="#40ffffff" />
                 </shape>
             </item>
             <!-- platinum ring -->
@@ -21,14 +21,14 @@
                 <shape android:shape="oval">
                     <gradient
                         android:angle="270"
-                        android:startColor="#F6F7FA"
-                        android:endColor="#C9CDD8" />
+                        android:startColor="#f7f7f7"
+                        android:endColor="#cdcdcd" />
                 </shape>
             </item>
             <!-- dark pupil -->
             <item android:left="11dp" android:top="11dp" android:right="11dp" android:bottom="11dp">
                 <shape android:shape="oval">
-                    <solid android:color="#14151A" />
+                    <solid android:color="#151515" />
                 </shape>
             </item>
         </layer-list>
@@ -41,7 +41,7 @@
             <item>
                 <shape android:shape="oval">
                     <size android:width="28dp" android:height="28dp" />
-                    <solid android:color="#1FFFFFFF" />
+                    <solid android:color="#1fffffff" />
                 </shape>
             </item>
             <!-- platinum ring -->
@@ -49,14 +49,14 @@
                 <shape android:shape="oval">
                     <gradient
                         android:angle="270"
-                        android:startColor="#F6F7FA"
-                        android:endColor="#C9CDD8" />
+                        android:startColor="#f7f7f7"
+                        android:endColor="#cdcdcd" />
                 </shape>
             </item>
             <!-- dark pupil -->
             <item android:left="11dp" android:top="11dp" android:right="11dp" android:bottom="11dp">
                 <shape android:shape="oval">
-                    <solid android:color="#14151A" />
+                    <solid android:color="#151515" />
                 </shape>
             </item>
         </layer-list>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
   ═══════════════════════════════════════════════════════════════════
-  CS LAUNCHER PLUS — MULTI-RT RUNTIME ROW (V4 REDESIGN)
+  EVARA LAUNCHER — MULTI-RT RUNTIME ROW (V4 REDESIGN)
   ═══════════════════════════════════════════════════════════════════
 -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -27,7 +27,7 @@
             android:layout_gravity="center"
             android:contentDescription="@null"
             android:src="@drawable/ic_setting_java_runtime"
-            android:tint="#E2E8F0" />
+            android:tint="#e7e7e7" />
     </FrameLayout>
 
     <LinearLayout
@@ -45,7 +45,7 @@
             android:fontFamily="sans-serif-medium"
             android:maxLines="1"
             android:text="Java 17"
-            android:textColor="#F8FAFC"
+            android:textColor="#fafafa"
             android:textSize="15.5sp" />
 
         <TextView
@@ -56,7 +56,7 @@
             android:ellipsize="end"
             android:maxLines="1"
             android:text="17.0.9 (Internal)"
-            android:textColor="#94A3B8"
+            android:textColor="#a1a1a1"
             android:textSize="12sp" />
     </LinearLayout>
 
@@ -73,7 +73,7 @@
         android:stateListAnimator="@null"
         android:text="@string/multirt_config_setdefault"
         android:textAllCaps="false"
-        android:textColor="#E2E8F0"
+        android:textColor="#e7e7e7"
         android:textSize="12.5sp" />
 
     <androidx.appcompat.widget.AppCompatImageButton
@@ -85,6 +85,6 @@
         android:contentDescription="@null"
         android:scaleType="centerInside"
         android:src="@drawable/ic_menu_delete_forever"
-        android:tint="#FB7185"
+        android:tint="#909090"
         android:visibility="gone" />
 </LinearLayout>

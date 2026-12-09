@@ -143,7 +143,7 @@ public class LoggerView extends ConstraintLayout {
                                 startCliIntro();
                             } else {
                                 mAdapter.appendLine(new LogLineAdapter.LogLine(
-                                        tinted("› Waiting for game output…", 0xFF6B7280),
+                                        tinted("› Waiting for game output…", 0xFF727272),
                                         "› Waiting for game output…"));
                             }
                         }
@@ -309,10 +309,10 @@ public class LoggerView extends ConstraintLayout {
         mPaused = !mPaused;
         if (!mPaused) scheduleFlush(); // drain everything buffered while paused
         if (mLiveDot != null) {
-            mLiveDot.getBackground().setTint(mPaused ? 0xFFE8C989 : 0xFFD2D6DE);
+            mLiveDot.getBackground().setTint(mPaused ? 0xFFCBCBCB : 0xFFD6D6D6);
         }
         ImageButton pause = findViewById(R.id.log_btn_pause);
-        if (pause != null) pause.setColorFilter(mPaused ? 0xFFFFB020 : 0xFFFFFFFF);
+        if (pause != null) pause.setColorFilter(mPaused ? 0xFFB6B6B6 : 0xFFFFFFFF);
         updateStatus();
     }
 
@@ -338,7 +338,7 @@ public class LoggerView extends ConstraintLayout {
         }
         Intent send = new Intent(Intent.ACTION_SEND);
         send.setType("text/plain");
-        send.putExtra(Intent.EXTRA_SUBJECT, "CS LAUNCHER PLUS — Game Log");
+        send.putExtra(Intent.EXTRA_SUBJECT, "EVARA LAUNCHER — Game Log");
         send.putExtra(Intent.EXTRA_TEXT, text);
         try {
             getContext().startActivity(Intent.createChooser(send,
@@ -597,7 +597,7 @@ public class LoggerView extends ConstraintLayout {
         if (mCliIntroFinished) return;
         mCliIntroFinished = true;
         if (mCliAnimationRunnable != null) removeCallbacks(mCliAnimationRunnable);
-        appendSmartImportant("[SYSTEM] CS LAUNCHER PLUS bootstrap complete");
+        appendSmartImportant("[SYSTEM] EVARA LAUNCHER bootstrap complete");
         while (!mSmartImportantBuffer.isEmpty()) {
             appendSmartImportant(mSmartImportantBuffer.poll());
         }
@@ -636,25 +636,25 @@ public class LoggerView extends ConstraintLayout {
                 elapsed / 60000L, (elapsed / 1000L) % 60L, (elapsed / 100L) % 10L);
         String full = stamp + important;
         android.text.SpannableString styled = new android.text.SpannableString(full);
-        styled.setSpan(new android.text.style.ForegroundColorSpan(0xFF5F626D),
+        styled.setSpan(new android.text.style.ForegroundColorSpan(0xFF626262),
                 0, stamp.length(), android.text.Spannable.SPAN_EXCLUSIVE_EXCLUSIVE);
         int tagStart = stamp.length();
         int tagEnd = important.indexOf(']') + 1;
         if (tagEnd > 0) {
             tagEnd += stamp.length();
             String tag = important.substring(0, important.indexOf(']') + 1).toUpperCase(java.util.Locale.US);
-            int color = tag.contains("ERROR") ? 0xFFFF6B74
-                    : tag.contains("WARN") ? 0xFFFFB020
-                    : tag.contains("READY") ? 0xFFD2D6DE
-                    : tag.contains("MOD") ? 0xFFB8A7E8
-                    : tag.contains("GRAPHICS") ? 0xFF91B7D9
-                    : 0xFFB9BBC4;
+            int color = tag.contains("ERROR") ? 0xFF8B8B8B
+                    : tag.contains("WARN") ? 0xFFB6B6B6
+                    : tag.contains("READY") ? 0xFFD6D6D6
+                    : tag.contains("MOD") ? 0xFFAFAFAF
+                    : tag.contains("GRAPHICS") ? 0xFFB1B1B1
+                    : 0xFFBBBBBB;
             styled.setSpan(new android.text.style.ForegroundColorSpan(color),
                     tagStart, tagEnd, android.text.Spannable.SPAN_EXCLUSIVE_EXCLUSIVE);
             styled.setSpan(new android.text.style.StyleSpan(android.graphics.Typeface.BOLD),
                     tagStart, tagEnd, android.text.Spannable.SPAN_EXCLUSIVE_EXCLUSIVE);
             if (tagEnd < full.length()) {
-                styled.setSpan(new android.text.style.ForegroundColorSpan(0xFFD1D2D8),
+                styled.setSpan(new android.text.style.ForegroundColorSpan(0xFFD2D2D2),
                         tagEnd, full.length(), android.text.Spannable.SPAN_EXCLUSIVE_EXCLUSIVE);
             }
         }
@@ -857,18 +857,18 @@ public class LoggerView extends ConstraintLayout {
         String up = line.toUpperCase(java.util.Locale.US);
         if (up.contains("ERROR") || up.contains("FATAL") || up.contains("EXCEPTION")
                 || up.contains("CAUSED BY") || up.contains("FAILED")) {
-            color = 0xFFFF6B74; // error red
+            color = 0xFF8B8B8B; // error red
         } else if (up.contains("WARN")) {
-            color = 0xFFFFB020; // warning amber
+            color = 0xFFB6B6B6; // warning amber
         } else if (up.startsWith("[READY]") || up.contains("SUCCESS")
                 || up.contains("DONE!") || up.contains("DONE ")
                 || up.contains("FINISHED") || up.contains("STARTED SERVER")
                 || up.contains("SUCCESSFULLY")) {
-            color = 0xFFD2D6DE; // success — silver (no green in the graphite theme)
+            color = 0xFFD6D6D6; // success — silver (no green in the graphite theme)
         } else if (up.startsWith("[INFO]") || up.contains(" INFO ")) {
             color = 0xFFFFFFFF; // silver
         } else if (up.contains("DEBUG")) {
-            color = 0xFF6B7280; // dim
+            color = 0xFF727272; // dim
         }
         return tinted(line, color);
     }

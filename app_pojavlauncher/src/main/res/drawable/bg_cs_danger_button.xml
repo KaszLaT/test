@@ -3,14 +3,14 @@
      danger border + white bold text + ripple. Solid fill variant used for the
      armed/confirm state. -->
 <ripple xmlns:android="http://schemas.android.com/apk/res/android"
-    android:color="#40FF4D67">
+    android:color="#40757575">
     <item android:id="@android:id/background">
         <selector>
             <item android:state_enabled="false">
                 <shape android:shape="rectangle">
                     <corners android:radius="16dp" />
-                    <solid android:color="#1E1420" />
-                    <stroke android:width="1.5dp" android:color="#33FF4D67" />
+                    <solid android:color="#171717" />
+                    <stroke android:width="1.5dp" android:color="#33757575" />
                 </shape>
             </item>
             <item android:state_pressed="true">
@@ -18,15 +18,15 @@
                     <corners android:radius="16dp" />
                     <gradient
                         android:angle="135"
-                        android:startColor="#D63A52"
-                        android:endColor="#FF4D67" />
+                        android:startColor="#5d5d5d"
+                        android:endColor="#757575" />
                 </shape>
             </item>
             <item>
                 <shape android:shape="rectangle">
                     <corners android:radius="16dp" />
-                    <solid android:color="#2A1219" />
-                    <stroke android:width="1.5dp" android:color="#FF4D67" />
+                    <solid android:color="#181818" />
+                    <stroke android:width="1.5dp" android:color="#757575" />
                 </shape>
             </item>
         </selector>

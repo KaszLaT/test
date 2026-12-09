@@ -347,11 +347,11 @@ public class ModInstallFragment extends Fragment {
                     View t = view.findViewById(tid);
                     if (t instanceof TextView) {
                         t.setBackgroundResource(R.drawable.md_tab_off);
-                        ((TextView) t).setTextColor(0xFF8A909C);
+                        ((TextView) t).setTextColor(0xFF909090);
                     }
                 }
                 v.setBackgroundResource(R.drawable.md_tab_on);
-                ((TextView) v).setTextColor(0xFFF4F6F9);
+                ((TextView) v).setTextColor(0xFFF6F6F6);
                 net.kdt.pojavlaunch.Anime.pulse(v);
 
                 View target = view.findViewById(sections[idx]);
@@ -374,7 +374,7 @@ public class ModInstallFragment extends Fragment {
         View first = view.findViewById(tabs[0]);
         if (first instanceof TextView) {
             first.setBackgroundResource(R.drawable.md_tab_on);
-            ((TextView) first).setTextColor(0xFFF4F6F9);
+            ((TextView) first).setTextColor(0xFFF6F6F6);
         }
     }
 
@@ -588,7 +588,7 @@ public class ModInstallFragment extends Fragment {
     private TextView makeChip(String text) {
         TextView chip = new TextView(requireContext());
         chip.setText(text);
-        chip.setTextColor(0xFFD2D6DE);
+        chip.setTextColor(0xFFD6D6D6);
         chip.setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 11f);
         chip.setTypeface(chip.getTypeface(), android.graphics.Typeface.BOLD);
         chip.setIncludeFontPadding(false);

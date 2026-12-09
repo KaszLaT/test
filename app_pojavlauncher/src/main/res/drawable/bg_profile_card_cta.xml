@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Featured profile card — white CTA gradient with a dark ripple -->
 <ripple xmlns:android="http://schemas.android.com/apk/res/android"
-    android:color="#330E0E11">
+    android:color="#330e0e0e">
     <item>
         <shape android:shape="rectangle">
             <gradient
                 android:angle="270"
-                android:startColor="#F2F2F5"
-                android:centerColor="#DBDCE1"
-                android:endColor="#C6C7CD" />
+                android:startColor="#f2f2f2"
+                android:centerColor="#dcdcdc"
+                android:endColor="#c7c7c7" />
             <corners android:radius="16dp" />
         </shape>
     </item>

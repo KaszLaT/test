@@ -68,9 +68,9 @@ public class InGameMenuAdapter extends ArrayAdapter<String> {
         boolean danger = position == mDangerIndex;
         view.setBackgroundResource(danger ? R.drawable.igm_card_danger : R.drawable.igm_card);
         well.setBackgroundResource(danger ? R.drawable.igm_icon_well_danger : R.drawable.igm_icon_well);
-        icon.setColorFilter(danger ? 0xFFF08A92 : 0xFFE6E9EF);
-        title.setTextColor(danger ? 0xFFFFD9DC : 0xFFF4F6F9);
-        subtitle.setTextColor(danger ? 0xFFB9868B : 0xFF8A909C);
+        icon.setColorFilter(danger ? 0xFFA0A0A0 : 0xFFE9E9E9);
+        title.setTextColor(danger ? 0xFFE1E1E1 : 0xFFF6F6F6);
+        subtitle.setTextColor(danger ? 0xFF919191 : 0xFF909090);
 
         // Staggered slide-in from the right (drawer edge) for ~700ms after arming.
         if (mEntranceArmed && System.currentTimeMillis() - mArmedAt < 700) {

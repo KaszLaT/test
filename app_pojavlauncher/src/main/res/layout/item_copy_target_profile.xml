@@ -23,7 +23,7 @@
             android:layout_height="22dp"
             android:layout_gravity="center"
             android:src="@drawable/ic_copy"
-            android:tint="#B9C0CC" />
+            android:tint="#bfbfbf" />
     </FrameLayout>
 
     <LinearLayout
@@ -37,7 +37,7 @@
             android:id="@+id/copy_row_name"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:textColor="#FFFFFF"
+            android:textColor="#ffffff"
             android:textSize="14sp"
             android:textStyle="bold"
             android:maxLines="1"
@@ -49,7 +49,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="2dp"
-            android:textColor="#8D93A1"
+            android:textColor="#939393"
             android:textSize="11.5sp"
             android:maxLines="2"
             android:ellipsize="end"
@@ -60,6 +60,6 @@
         android:layout_width="16dp"
         android:layout_height="16dp"
         android:src="@drawable/ic_chevron_right"
-        android:tint="#565661" />
+        android:tint="#575757" />
 
 </LinearLayout>

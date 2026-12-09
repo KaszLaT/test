@@ -13,7 +13,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/infrawire_welcome_title"
-        android:textColor="#F0F0F3"
+        android:textColor="#f0f0f0"
         android:textSize="17sp"
         android:textStyle="bold"
         android:letterSpacing="0.02" />
@@ -22,7 +22,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/infrawire_welcome_body"
-        android:textColor="#9C9CA8"
+        android:textColor="#9d9d9d"
         android:textSize="12.5sp"
         android:layout_marginTop="10dp" />
 
@@ -40,7 +40,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/infrawire_welcome_partner_sub"
-        android:textColor="#DADDE5"
+        android:textColor="#dddddd"
         android:textSize="12.5sp"
         android:textStyle="bold"
         android:layout_marginTop="8dp" />
@@ -49,7 +49,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/infrawire_chip_uptime"
-        android:textColor="#D0D0D0"
+        android:textColor="#d0d0d0"
         android:textSize="10.5sp"
         android:gravity="center"
         android:paddingHorizontal="12dp"
@@ -70,7 +70,7 @@
             android:layout_weight="1"
             android:gravity="center"
             android:text="@string/infrawire_welcome_skip"
-            android:textColor="#DADDE5"
+            android:textColor="#dddddd"
             android:textSize="13sp"
             android:textStyle="bold"
             android:background="@drawable/bg_infrawire_button_ghost"
@@ -85,7 +85,7 @@
             android:layout_weight="1.3"
             android:gravity="center"
             android:text="@string/infrawire_welcome_explore"
-            android:textColor="#0E0E11"
+            android:textColor="#0e0e0e"
             android:textSize="13sp"
             android:textStyle="bold"
             android:letterSpacing="0.05"

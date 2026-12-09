@@ -68,22 +68,22 @@ public class ControlLayout extends FrameLayout {
 		if (mGuideCorePaint != null) return;
 		float d = getResources().getDisplayMetrics().density;
 		mGuideCorePaint = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);
-		mGuideCorePaint.setColor(0xF2E9EBF2);            // platinum core — razor thin
+		mGuideCorePaint.setColor(0xF2EBEBEB);            // platinum core — razor thin
 		mGuideCorePaint.setStrokeWidth(Math.max(1f, 0.8f * d));
 
 		mGuideGlowPaint = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);
-		mGuideGlowPaint.setColor(0x22B9BEC9);            // whisper glow
+		mGuideGlowPaint.setColor(0x22BEBEBE);            // whisper glow
 		mGuideGlowPaint.setStrokeWidth(3f * d);
 
 		mGuideCapPaint = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);
-		mGuideCapPaint.setColor(0xCCE9EBF2);
+		mGuideCapPaint.setColor(0xCCEBEBEB);
 		mGuideCapPaint.setStrokeWidth(Math.max(1f, 1f * d));
 		mGuideCapPaint.setStrokeCap(android.graphics.Paint.Cap.ROUND);
 
 		mGuideLabelBgPaint = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);
-		mGuideLabelBgPaint.setColor(0xE8141519);
+		mGuideLabelBgPaint.setColor(0xE8151515);
 		mGuideLabelTextPaint = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);
-		mGuideLabelTextPaint.setColor(0xFFD8DCE4);
+		mGuideLabelTextPaint.setColor(0xFFDCDCDC);
 		mGuideLabelTextPaint.setTextSize(9f * d);
 		mGuideLabelTextPaint.setTextAlign(android.graphics.Paint.Align.CENTER);
 		mGuideLabelTextPaint.setFakeBoldText(true);

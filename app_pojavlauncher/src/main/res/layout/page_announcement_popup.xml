@@ -2,7 +2,7 @@
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#A0000000"
+    android:background="#a0000000"
     android:gravity="center"
     android:clickable="true"
     android:focusable="true">
@@ -32,7 +32,7 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:text="Announcement"
-                android:textColor="#FFFFFF"
+                android:textColor="#ffffff"
                 android:textSize="16sp"
                 android:textStyle="bold"
                 android:maxLines="2"
@@ -43,7 +43,7 @@
         <View
             android:layout_width="match_parent"
             android:layout_height="1dp"
-            android:background="#26FFFFFF"
+            android:background="#26ffffff"
             android:layout_marginBottom="14dp" />
 
         <!-- Markdown Scrollable Content -->
@@ -57,7 +57,7 @@
                 android:id="@+id/tv_ann_page_body"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:textColor="#FFFFFF"
+                android:textColor="#ffffff"
                 android:textSize="13.5sp"
                 android:lineSpacingExtra="3dp" />
 
@@ -69,7 +69,7 @@
             android:layout_width="match_parent"
             android:layout_height="44dp"
             android:text="Got it"
-            android:textColor="#FFFFFF"
+            android:textColor="#ffffff"
             android:textSize="14sp"
             android:textStyle="bold"
             android:gravity="center"

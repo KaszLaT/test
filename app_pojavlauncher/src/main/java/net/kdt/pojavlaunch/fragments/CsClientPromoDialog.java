@@ -19,9 +19,9 @@ import androidx.fragment.app.FragmentActivity;
 import net.kdt.pojavlaunch.R;
 
 /**
- * CS Launcher Plus — CS Client Promo Dialog.
+ * Evara Launcher — Evara Client Promo Dialog.
  *
- * Displays the official English promo for CS Client ("80% completed — complete 1,000 subscribers
+ * Displays the official English promo for Evara Client ("80% completed — complete 1,000 subscribers
  * on our YouTube channel to launch immediately!").
  */
 public final class CsClientPromoDialog extends DialogFragment {

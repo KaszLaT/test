@@ -27,7 +27,7 @@ import java.util.Map;
 
 /**
  * ═══════════════════════════════════════════════════════════════════════════
- * CS LAUNCHER PLUS — advanced in-app notification system.
+ * EVARA LAUNCHER — advanced in-app notification system.
  *
  * Floating stacked cards (top-end, cutout/status-inset aware) for downloads,
  * game-launch phases, runtime installs, profile operations, account switches,
@@ -303,7 +303,7 @@ public final class CsNotifier {
             mDp = getResources().getDisplayMetrics().density;
 
             setOrientation(VERTICAL);
-            setBackground(cardBg(0xF017141B, 0xFF2B2734));
+            setBackground(cardBg(0xF0151515, 0xFF292929));
             setElevation(14 * mDp);
             setPadding((int) (12 * mDp), (int) (10 * mDp), (int) (12 * mDp), (int) (10 * mDp));
             LinearLayout.LayoutParams cardLp = new LinearLayout.LayoutParams(
@@ -322,7 +322,7 @@ public final class CsNotifier {
 
             mTitle = new TextView(ctx);
             mTitle.setText(title);
-            mTitle.setTextColor(0xFFF2F2F5);
+            mTitle.setTextColor(0xFFF2F2F2);
             mTitle.setTextSize(12f);
             mTitle.setTypeface(Typeface.DEFAULT_BOLD);
             mTitle.setIncludeFontPadding(false);
@@ -333,7 +333,7 @@ public final class CsNotifier {
             head.addView(mTitle, tlp);
 
             mPercent = new TextView(ctx);
-            mPercent.setTextColor(0xFFC9C4D8);
+            mPercent.setTextColor(0xFFC7C7C7);
             mPercent.setTextSize(11.5f);
             mPercent.setTypeface(Typeface.DEFAULT_BOLD);
             mPercent.setIncludeFontPadding(false);
@@ -344,7 +344,7 @@ public final class CsNotifier {
 
             mText = new TextView(ctx);
             mText.setText(text == null ? "" : text);
-            mText.setTextColor(0xFFA6A1B5);
+            mText.setTextColor(0xFFA4A4A4);
             mText.setTextSize(10.5f);
             mText.setIncludeFontPadding(false);
             mText.setSingleLine(true);
@@ -357,7 +357,7 @@ public final class CsNotifier {
             mBarTrack = new LinearLayout(ctx);
             GradientDrawable track = new GradientDrawable();
             track.setCornerRadius(2 * mDp);
-            track.setColor(0xFF262230);
+            track.setColor(0xFF242424);
             mBarTrack.setBackground(track);
             LinearLayout.LayoutParams trackLp = new LinearLayout.LayoutParams(
                     ViewGroup.LayoutParams.MATCH_PARENT, (int) (4 * mDp));
@@ -365,7 +365,7 @@ public final class CsNotifier {
             mBarTrack.setLayoutParams(trackLp);
             mFill = new View(ctx);
             GradientDrawable fill = new GradientDrawable(GradientDrawable.Orientation.TL_BR,
-                    new int[]{0xFF9C7BD8, 0xFF7A5BC0});
+                    new int[]{0xFF898989, 0xFF696969});
             fill.setCornerRadius(2 * mDp);
             mFill.setBackground(fill);
             mBarTrack.addView(mFill, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT));
@@ -375,12 +375,12 @@ public final class CsNotifier {
             if (actionLabel != null && action != null && mType == TYPE_ERROR) {
                 mAction = new TextView(ctx);
                 mAction.setText(actionLabel);
-                mAction.setTextColor(0xFFC4B5FD);
+                mAction.setTextColor(0xFFBDBDBD);
                 mAction.setTextSize(11f);
                 mAction.setTypeface(Typeface.DEFAULT_BOLD);
                 mAction.setIncludeFontPadding(false);
                 mAction.setPadding((int) (10 * mDp), (int) (5 * mDp), (int) (10 * mDp), (int) (5 * mDp));
-                mAction.setBackground(cardBg(0x00000000, 0x33C4B5FD));
+                mAction.setBackground(cardBg(0x00000000, 0x33BDBDBD));
                 LinearLayout.LayoutParams alp = new LinearLayout.LayoutParams(
                         ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
                 alp.topMargin = (int) (8 * mDp);
@@ -412,13 +412,13 @@ public final class CsNotifier {
         void becomeSuccess(String title, String text) {
             mType = TYPE_SUCCESS;
             mIcon.setImageResource(R.drawable.ic_check);
-            mIcon.setColorFilter(0xFF8FEBBC);
+            mIcon.setColorFilter(0xFFD4D4D4);
             mTitle.setText(title);
-            mTitle.setTextColor(0xFFDDF3E6);
+            mTitle.setTextColor(0xFFEDEDED);
             mText.setText(text == null ? "" : text);
             mPercent.setVisibility(GONE);
             mBarTrack.setVisibility(GONE);
-            setBackground(cardBg(0xF0131A17, 0xFF2B4735));
+            setBackground(cardBg(0xF0181818, 0xFF404040));
             mIcon.setScaleX(0.3f);
             mIcon.setScaleY(0.3f);
             mIcon.animate().scaleX(1f).scaleY(1f)
@@ -466,10 +466,10 @@ public final class CsNotifier {
 
         static int accentFor(int type) {
             switch (type) {
-                case TYPE_SUCCESS: return 0xFF8FEBBC;
-                case TYPE_ERROR: return 0xFFFF8A9B;
-                case TYPE_PROGRESS: return 0xFFB39DF0;
-                default: return 0xFFC9C4D8;
+                case TYPE_SUCCESS: return 0xFFD4D4D4;
+                case TYPE_ERROR: return 0xFFA4A4A4;
+                case TYPE_PROGRESS: return 0xFFA8A8A8;
+                default: return 0xFFC7C7C7;
             }
         }
     }

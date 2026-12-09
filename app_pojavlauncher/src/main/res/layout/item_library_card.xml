@@ -37,7 +37,7 @@
         android:layout_marginTop="6dp"
         android:layout_marginEnd="30dp"
         android:src="@drawable/ic_csp_star_filled"
-        app:tint="#D8C79A"
+        app:tint="#c7c7c7"
         android:contentDescription="@null" />
 
     <LinearLayout
@@ -65,7 +65,7 @@
             android:layout_marginEnd="4dp"
             android:singleLine="true"
             android:ellipsize="end"
-            android:textColor="#F0F0F3"
+            android:textColor="#f0f0f0"
             android:textSize="12sp"
             android:textStyle="bold"
             android:includeFontPadding="false" />
@@ -77,7 +77,7 @@
             android:layout_height="0dp"
             android:visibility="gone"
             android:textSize="9sp"
-            android:textColor="#A6A1B5"
+            android:textColor="#a4a4a4"
             android:includeFontPadding="false" />
 
         <!-- Quick play — small ghost circle -->
@@ -93,7 +93,7 @@
                 android:layout_height="13dp"
                 android:layout_gravity="center"
                 android:src="@drawable/ic_play_arrow"
-                app:tint="#C9C4D8"
+                app:tint="#c7c7c7"
                 xmlns:app="http://schemas.android.com/apk/res-auto"
                 android:contentDescription="@null" />
         </FrameLayout>
@@ -110,7 +110,7 @@
                 android:layout_height="16dp"
                 android:layout_gravity="center"
                 android:src="@drawable/ic_more_vert"
-                app:tint="#C9C4D8"
+                app:tint="#c7c7c7"
                 xmlns:app="http://schemas.android.com/apk/res-auto"
                 android:contentDescription="Instance menu" />
         </FrameLayout>

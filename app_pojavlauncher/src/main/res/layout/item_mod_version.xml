@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- ═══════════════════════════════════════════════════════════════════
-     MOBILE-FIRST CS CLIENT: CLIENT / MOD VERSION ITEM
+     MOBILE-FIRST EVARA CLIENT: CLIENT / MOD VERSION ITEM
      All IDs and View types strictly preserved.
      ═══════════════════════════════════════════════════════════════════ -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -48,7 +48,7 @@
                 android:id="@+id/tv_version_name"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:textColor="#FFFFFF"
+                android:textColor="#ffffff"
                 android:textSize="14sp"
                 android:fontFamily="sans-serif-medium"
                 android:letterSpacing="0.01" />
@@ -65,7 +65,7 @@
                     android:id="@+id/tv_badge_version"
                     android:layout_width="wrap_content"
                     android:layout_height="20dp"
-                    android:textColor="#00C8E0"
+                    android:textColor="#9f9f9f"
                     android:textSize="9sp"
                     android:fontFamily="sans-serif-medium"
                     android:gravity="center"
@@ -77,7 +77,7 @@
                     android:id="@+id/tv_badge_mc"
                     android:layout_width="wrap_content"
                     android:layout_height="20dp"
-                    android:textColor="#8E9EB5"
+                    android:textColor="#9c9c9c"
                     android:textSize="9sp"
                     android:fontFamily="sans-serif-medium"
                     android:gravity="center"
@@ -89,7 +89,7 @@
                     android:id="@+id/tv_badge_loader"
                     android:layout_width="wrap_content"
                     android:layout_height="20dp"
-                    android:textColor="#8E9EB5"
+                    android:textColor="#9c9c9c"
                     android:textSize="9sp"
                     android:fontFamily="sans-serif-medium"
                     android:gravity="center"
@@ -101,7 +101,7 @@
                     android:id="@+id/tv_badge_stable"
                     android:layout_width="wrap_content"
                     android:layout_height="20dp"
-                    android:textColor="#10B981"
+                    android:textColor="#919191"
                     android:textSize="9sp"
                     android:fontFamily="sans-serif-medium"
                     android:gravity="center"
@@ -113,7 +113,7 @@
                     android:id="@+id/tv_badge_date"
                     android:layout_width="wrap_content"
                     android:layout_height="20dp"
-                    android:textColor="#627289"
+                    android:textColor="#707070"
                     android:textSize="9sp"
                     android:fontFamily="sans-serif-medium"
                     android:gravity="center"
@@ -131,7 +131,7 @@
             android:layout_height="36dp"
             android:minWidth="80dp"
             android:background="@drawable/bg_neo_btn_primary"
-            android:textColor="#090B10"
+            android:textColor="#0b0b0b"
             android:text="INSTALL"
             android:textSize="10sp"
             android:textStyle="bold"

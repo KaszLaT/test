@@ -3,7 +3,7 @@
     <item android:state_enabled="false">
         <shape android:shape="rectangle">
             <corners android:radius="16dp" />
-            <solid android:color="#374151" />
+            <solid android:color="#404040" />
         </shape>
     </item>
     <item android:state_pressed="true">
@@ -11,8 +11,8 @@
             <corners android:radius="16dp" />
             <gradient
                 android:angle="135"
-                android:startColor="#E2E8F0"
-                android:endColor="#94A3B8" />
+                android:startColor="#e7e7e7"
+                android:endColor="#a1a1a1" />
         </shape>
     </item>
     <item>
@@ -20,8 +20,8 @@
             <corners android:radius="16dp" />
             <gradient
                 android:angle="135"
-                android:startColor="#FFFFFF"
-                android:endColor="#CBD5E1" />
+                android:startColor="#ffffff"
+                android:endColor="#d4d4d4" />
         </shape>
     </item>
 </selector>

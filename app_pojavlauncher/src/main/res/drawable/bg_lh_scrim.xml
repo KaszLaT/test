@@ -8,25 +8,25 @@
     <item>
         <shape android:shape="rectangle">
             <gradient android:angle="270"
-                android:startColor="#660B0713"
-                android:centerColor="#5C0B0713"
-                android:endColor="#F20B0713" />
+                android:startColor="#66090909"
+                android:centerColor="#5c090909"
+                android:endColor="#f2090909" />
         </shape>
     </item>
     <item>
         <shape android:shape="rectangle">
             <gradient android:angle="0"
-                android:startColor="#B00B0713"
-                android:centerColor="#4D0B0713"
-                android:endColor="#140B0713" />
+                android:startColor="#b0090909"
+                android:centerColor="#4d090909"
+                android:endColor="#14090909" />
         </shape>
     </item>
     <item>
         <shape android:shape="rectangle">
             <gradient android:angle="180"
-                android:startColor="#660B0713"
-                android:centerColor="#260B0713"
-                android:endColor="#000B0713" />
+                android:startColor="#66090909"
+                android:centerColor="#26090909"
+                android:endColor="#00090909" />
         </shape>
     </item>
 </layer-list>

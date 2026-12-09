@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- ═══════════════════════════════════════════════════════════════════
-     CS CLIENT • GRAPHITE v2 — INSTALLATION ENGINE (complete redesign)
+     EVARA CLIENT • GRAPHITE v2 — INSTALLATION ENGINE (complete redesign)
      IDs + types preserved: csc_full_install_visual (CsClientInstallView),
                             csc_install_exit (View)
      ═══════════════════════════════════════════════════════════════════ -->
@@ -36,7 +36,7 @@
         android:gravity="center"
         android:letterSpacing="0.06"
         android:text="RETURN TO BUILDER"
-        android:textColor="#D2D6DE"
+        android:textColor="#d6d6d6"
         android:textSize="12sp"
         android:visibility="gone" />
 </FrameLayout>

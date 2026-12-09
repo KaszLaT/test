@@ -21,7 +21,7 @@ import net.kdt.pojavlaunch.csclient.CsClientSelection;
 import java.util.ArrayList;
 
 /**
- * CS CLIENT BUILDER — the page that answers, before anything is downloaded:
+ * EVARA CLIENT BUILDER — the page that answers, before anything is downloaded:
  * which client is being built, which Minecraft version it targets, exactly
  * what will be installed, what can still be added, and what the current
  * progress is.
@@ -60,7 +60,7 @@ public class CsClientBuilderFragment extends Fragment {
         ((TextView) r.findViewById(R.id.csc_builder_version))
                 .setText("MINECRAFT " + version.minecraft);
         ((TextView) r.findViewById(R.id.csc_builder_build))
-                .setText("CS CLIENT " + version.build + "  •  FABRIC");
+                .setText("EVARA CLIENT " + version.build + "  •  FABRIC");
 
         r.findViewById(R.id.csc_builder_back)
                 .setOnClickListener(v -> requireActivity().getSupportFragmentManager().popBackStack());
@@ -104,7 +104,7 @@ public class CsClientBuilderFragment extends Fragment {
         manifest.removeAllViews();
 
         addRow("FABRIC LOADER", "Compatible stable channel", null, true, 0);
-        addRow("CS CLIENT", version.build, null, true, 45);
+        addRow("EVARA CLIENT", version.build, null, true, 45);
         addRow("FABRIC API", "Always included", null, true, 90);
 
         int delay = 135;
@@ -171,7 +171,7 @@ public class CsClientBuilderFragment extends Fragment {
         TextView mark = new TextView(requireContext());
         mark.setText(checked ? "✓" : "•");
         mark.setTextSize(10);
-        mark.setTextColor(checked ? 0xFF141519 : 0xFF8A8F99);
+        mark.setTextColor(checked ? 0xFF151515 : 0xFF8F8F8F);
         mark.setTypeface(null, android.graphics.Typeface.BOLD);
         mark.setGravity(Gravity.CENTER);
         mark.setIncludeFontPadding(false);
@@ -186,14 +186,14 @@ public class CsClientBuilderFragment extends Fragment {
         LinearLayout box = new LinearLayout(requireContext());
         box.setOrientation(LinearLayout.VERTICAL);
         box.setGravity(Gravity.CENTER_VERTICAL);
-        TextView titleView = t(title, 11, 0xFFF4F6F9, true);
-        TextView subView = t(sub, 7.5f, 0xFF9AA0AC, false);
+        TextView titleView = t(title, 11, 0xFFF6F6F6, true);
+        TextView subView = t(sub, 7.5f, 0xFFA0A0A0, false);
         box.addView(titleView, new LinearLayout.LayoutParams(-1, dp(21)));
         box.addView(subView, new LinearLayout.LayoutParams(-1, dp(15)));
         row.addView(box, new LinearLayout.LayoutParams(0, -1, 1));
 
         if (remove != null) {
-            TextView x = t("×", 18, 0xFFA9AEBA, false);
+            TextView x = t("×", 18, 0xFFAEAEAE, false);
             x.setGravity(Gravity.CENTER);
             x.setBackgroundResource(R.drawable.aur_mark_idle);
             int xs = dp(26);

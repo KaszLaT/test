@@ -3,12 +3,12 @@
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
     <item>
         <shape android:shape="rectangle">
-            <solid android:color="#F20D0D10" />
+            <solid android:color="#f20d0d0d" />
         </shape>
     </item>
     <item android:gravity="bottom" android:height="1dp">
         <shape android:shape="rectangle">
-            <solid android:color="#1FFFFFFF" />
+            <solid android:color="#1fffffff" />
         </shape>
     </item>
 </layer-list>

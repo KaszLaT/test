@@ -180,7 +180,7 @@ public class VersionSelectorDialog {
             TextView t = mTabs.get(i);
             boolean on = i == mTab;
             t.setBackgroundResource(on ? R.drawable.md_tab_on : R.drawable.md_tab_off);
-            t.setTextColor(on ? 0xFFF4F6F9 : 0xFF8A909C);
+            t.setTextColor(on ? 0xFFF6F6F6 : 0xFF909090);
         }
     }
 
@@ -217,7 +217,7 @@ public class VersionSelectorDialog {
             if (flag) {
                 h.flag.setText(r.latest ? "LATEST" : "INSTALLED");
                 h.flag.setBackgroundResource(r.latest ? R.drawable.vp_tag_recommended : R.drawable.vp_tag_channel);
-                h.flag.setTextColor(r.latest ? 0xFF141519 : 0xFFC9CED8);
+                h.flag.setTextColor(r.latest ? 0xFF151515 : 0xFFCECECE);
             }
             h.itemView.setBackgroundResource(r.latest ? R.drawable.vs_row_hot : R.drawable.vs_row);
             h.itemView.setOnClickListener(v -> pick(r));

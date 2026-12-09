@@ -122,8 +122,8 @@ public class CsClientPickerFragment extends Fragment {
 
         LinearLayout textBox=new LinearLayout(requireContext());textBox.setOrientation(LinearLayout.VERTICAL);textBox.setGravity(Gravity.CENTER_VERTICAL);
         LinearLayout.LayoutParams textLp=new LinearLayout.LayoutParams(0,-1,1);textLp.leftMargin=dp(13);textLp.rightMargin=dp(8);root.addView(textBox,textLp);
-        TextView title=new TextView(requireContext());title.setTextColor(0xFFF4F6F9);title.setTextSize(13);title.setTypeface(null,1);title.setSingleLine(true);title.setEllipsize(android.text.TextUtils.TruncateAt.END);title.setIncludeFontPadding(false);
-        TextView desc=new TextView(requireContext());desc.setText(entry.description);desc.setTextColor(0xFF9AA0AC);desc.setTextSize(10);desc.setMaxLines(2);desc.setEllipsize(android.text.TextUtils.TruncateAt.END);desc.setIncludeFontPadding(false);desc.setLineSpacing(0,1.05f);
+        TextView title=new TextView(requireContext());title.setTextColor(0xFFF6F6F6);title.setTextSize(13);title.setTypeface(null,1);title.setSingleLine(true);title.setEllipsize(android.text.TextUtils.TruncateAt.END);title.setIncludeFontPadding(false);
+        TextView desc=new TextView(requireContext());desc.setText(entry.description);desc.setTextColor(0xFFA0A0A0);desc.setTextSize(10);desc.setMaxLines(2);desc.setEllipsize(android.text.TextUtils.TruncateAt.END);desc.setIncludeFontPadding(false);desc.setLineSpacing(0,1.05f);
         textBox.addView(title);textBox.addView(desc);
 
         TextView check=new TextView(requireContext());check.setGravity(Gravity.CENTER);check.setTextSize(14);check.setTypeface(null,1);LinearLayout.LayoutParams clp=new LinearLayout.LayoutParams(dp(30),dp(30));root.addView(check,clp);
@@ -141,7 +141,7 @@ public class CsClientPickerFragment extends Fragment {
         if(url==null||url.isEmpty())return;view.setTag(url);Bitmap cached=ICONS.get(url);if(cached!=null){view.setPadding(0,0,0,0);view.setImageBitmap(cached);return;}
         PojavApplication.sExecutorService.execute(()->{
             HttpURLConnection connection=null;
-            try{connection=(HttpURLConnection)new URL(url).openConnection();connection.setConnectTimeout(7000);connection.setReadTimeout(9000);connection.setRequestProperty("User-Agent","CS-Launcher-Plus/1.0");
+            try{connection=(HttpURLConnection)new URL(url).openConnection();connection.setConnectTimeout(7000);connection.setReadTimeout(9000);connection.setRequestProperty("User-Agent","Evara-Launcher/1.0");
                 try(InputStream input=connection.getInputStream()){Bitmap bitmap=BitmapFactory.decodeStream(input);if(bitmap!=null){ICONS.put(url,bitmap);Tools.runOnUiThread(()->{if(isAdded()&&url.equals(view.getTag())){view.setPadding(0,0,0,0);view.setImageBitmap(bitmap);view.setAlpha(0f);view.animate().alpha(1f).setDuration(180).start();}});}}
             }catch(Exception ignored){}finally{if(connection!=null)connection.disconnect();}
         });
@@ -151,7 +151,7 @@ public class CsClientPickerFragment extends Fragment {
         final LinearLayout root;final TextView title,check;final CsClientCatalog.ProjectEntry entry;
         RowBinding(LinearLayout root,TextView title,TextView check,CsClientCatalog.ProjectEntry entry){this.root=root;this.title=title;this.check=check;this.entry=entry;}
         void render(boolean animate){boolean yes=selected(entry);root.setBackgroundResource(yes?R.drawable.aur_row_selected:R.drawable.aur_row);
-            title.setText(entry.title);check.setText(yes?"✓":"+");check.setTextColor(yes?0xff141519:0xff8A8F99);
+            title.setText(entry.title);check.setText(yes?"✓":"+");check.setTextColor(yes?0xff151515:0xff8F8F8F);
             check.setBackgroundResource(yes?R.drawable.aur_mark:R.drawable.aur_mark_idle);
             if(animate){check.setScaleX(.75f);check.setScaleY(.75f);check.setAlpha(.4f);check.animate().scaleX(1f).scaleY(1f).alpha(1f).setDuration(150).start();}}
     }

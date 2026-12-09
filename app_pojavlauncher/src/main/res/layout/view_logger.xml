@@ -61,7 +61,7 @@
                 android:background="@drawable/lg_tool"
                 android:contentDescription="@string/cs_log_pause"
                 android:src="@drawable/ic_log_pause"
-                app:tint="#FFFFFF" />
+                app:tint="#ffffff" />
 
             <ImageButton
                 android:id="@+id/log_btn_copy"
@@ -71,7 +71,7 @@
                 android:background="@drawable/lg_tool"
                 android:contentDescription="@string/cs_log_copy"
                 android:src="@drawable/ic_log_copy"
-                app:tint="#FFFFFF" />
+                app:tint="#ffffff" />
 
             <ImageButton
                 android:id="@+id/log_btn_export"
@@ -83,7 +83,7 @@
                 android:padding="7dp"
                 android:scaleType="fitCenter"
                 android:src="@drawable/ic_menu_share"
-                app:tint="#FFFFFF" />
+                app:tint="#ffffff" />
 
             <View
                 android:layout_width="0dp"
@@ -97,7 +97,7 @@
                 android:background="@drawable/lg_tool"
                 android:contentDescription="@string/cs_log_clear"
                 android:src="@drawable/ic_menu_delete_forever"
-                app:tint="#FF6B74" />
+                app:tint="#8b8b8b" />
         </LinearLayout>
 
         <!-- ══ BODY ══ -->
@@ -130,7 +130,7 @@
                     android:includeFontPadding="false"
                     android:letterSpacing="0.08"
                     android:text="@string/log_view_label_log_output"
-                    android:textColor="#F4F6F9"
+                    android:textColor="#f6f6f6"
                     android:textSize="12sp" />
 
                 <TextView
@@ -143,7 +143,7 @@
                     android:fontFamily="monospace"
                     android:includeFontPadding="false"
                     android:singleLine="true"
-                    android:textColor="#8A909C"
+                    android:textColor="#909090"
                     android:textSize="9.5sp" />
 
                 <ImageButton
@@ -154,7 +154,7 @@
                     android:contentDescription="@string/log_view_button_output_off"
                     android:scaleType="centerInside"
                     android:src="@drawable/ic_log_close"
-                    app:tint="#D0D0D0" />
+                    app:tint="#d0d0d0" />
             </LinearLayout>
 
             <!-- ROW 2: search + severity chips + legacy toggles -->
@@ -181,7 +181,7 @@
                         android:layout_height="13dp"
                         android:contentDescription="@null"
                         android:src="@drawable/ic_cs_search"
-                        app:tint="#6B7280" />
+                        app:tint="#727272" />
 
                     <EditText
                         android:id="@+id/log_search_input"
@@ -196,8 +196,8 @@
                         android:imeOptions="actionDone|flagNoExtractUi"
                         android:inputType="text"
                         android:maxLines="1"
-                        android:textColor="#FFFFFF"
-                        android:textColorHint="#5C6068"
+                        android:textColor="#ffffff"
+                        android:textColorHint="#606060"
                         android:textSize="11sp" />
 
                     <ImageView
@@ -212,7 +212,7 @@
                         android:padding="3dp"
                         android:src="@drawable/ic_log_close"
                         android:visibility="gone"
-                        app:tint="#A0A0AA" />
+                        app:tint="#a1a1a1" />
                 </LinearLayout>
 
                 <!-- severity chips (tap = filter the search box) -->
@@ -229,7 +229,7 @@
                     android:includeFontPadding="false"
                     android:paddingHorizontal="8dp"
                     android:text="0 err"
-                    android:textColor="#FF6B74"
+                    android:textColor="#8b8b8b"
                     android:textSize="8.5sp"
                     tools:ignore="HardcodedText" />
 
@@ -246,7 +246,7 @@
                     android:includeFontPadding="false"
                     android:paddingHorizontal="8dp"
                     android:text="0 warn"
-                    android:textColor="#E8C989"
+                    android:textColor="#cbcbcb"
                     android:textSize="8.5sp"
                     tools:ignore="HardcodedText" />
 
@@ -287,7 +287,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
                 android:layout_marginTop="4dp"
-                android:background="#1AFFFFFF" />
+                android:background="#1affffff" />
 
             <!-- Terminal body + centred boot overlay. -->
             <FrameLayout
@@ -309,7 +309,7 @@
                     android:id="@+id/log_cli_overlay"
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
-                    android:background="#F40A0C10"
+                    android:background="#f40c0c0c"
                     android:visibility="gone">
 
                     <LinearLayout
@@ -353,7 +353,7 @@
                                 android:fontFamily="monospace"
                                 android:gravity="center"
                                 android:text="cs@launcher: ~/minecraft"
-                                android:textColor="#6C707C"
+                                android:textColor="#707070"
                                 android:textSize="8.5sp"
                                 tools:ignore="HardcodedText" />
 
@@ -366,7 +366,7 @@
                             android:layout_width="match_parent"
                             android:layout_height="1dp"
                             android:layout_marginTop="7dp"
-                            android:background="#1C2029" />
+                            android:background="#202020" />
 
                         <TextView
                             android:id="@+id/log_cli_command"
@@ -374,7 +374,7 @@
                             android:layout_height="30dp"
                             android:fontFamily="monospace"
                             android:gravity="center_vertical"
-                            android:textColor="#D7D8DE"
+                            android:textColor="#d8d8d8"
                             android:textSize="10sp" />
 
                         <com.kdt.CsBlockLogoView
@@ -393,7 +393,7 @@
                             android:letterSpacing="0.22"
                             android:maxLines="1"
                             android:text="CS LAUNCHER"
-                            android:textColor="#FFFFFF"
+                            android:textColor="#ffffff"
                             android:textSize="19sp"
                             android:textStyle="bold"
                             tools:ignore="HardcodedText" />
@@ -405,8 +405,8 @@
                             android:layout_marginTop="3dp"
                             android:gravity="center"
                             android:letterSpacing="0.14"
-                            android:text="PLUS  •  CRAFT STUDIO"
-                            android:textColor="#777984"
+                            android:text="PLUS  •  EVARA"
+                            android:textColor="#797979"
                             android:textSize="8sp"
                             android:textStyle="bold"
                             tools:ignore="HardcodedText" />
@@ -420,7 +420,7 @@
                             android:fontFamily="monospace"
                             android:gravity="center_vertical"
                             android:lineSpacingExtra="5dp"
-                            android:textColor="#C7C9D0"
+                            android:textColor="#c9c9c9"
                             android:textSize="9.5sp" />
 
                         <ProgressBar
@@ -441,7 +441,7 @@
                             android:fontFamily="monospace"
                             android:gravity="center"
                             android:text="[&gt;                     ]   0%"
-                            android:textColor="#8C8E98"
+                            android:textColor="#8e8e8e"
                             android:textSize="8.5sp"
                             tools:ignore="HardcodedText" />
                     </LinearLayout>

@@ -6,7 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="#0E0E11"
+    android:background="#0e0e0e"
     android:fitsSystemWindows="true">
 
     <!-- Header -->
@@ -27,7 +27,7 @@
             android:layout_height="44dp"
             android:background="?android:attr/selectableItemBackgroundBorderless"
             android:src="@drawable/ic_arrow_back"
-            android:tint="#E8E8EE"
+            android:tint="#e8e8e8"
             android:contentDescription="@string/back" />
 
         <LinearLayout
@@ -41,7 +41,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="@string/mod_copy_title"
-                android:textColor="#FFFFFF"
+                android:textColor="#ffffff"
                 android:textSize="17sp"
                 android:textStyle="bold"
                 android:maxLines="1"
@@ -52,7 +52,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="2dp"
-                android:textColor="#8D93A1"
+                android:textColor="#939393"
                 android:textSize="11.5sp"
                 android:maxLines="1"
                 android:ellipsize="middle"
@@ -63,7 +63,7 @@
     <View
         android:layout_width="match_parent"
         android:layout_height="1dp"
-        android:background="#1E1E24" />
+        android:background="#1e1e1e" />
 
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/copy_target_recycler"
@@ -83,7 +83,7 @@
         android:layout_weight="1"
         android:gravity="center"
         android:text="@string/mod_copy_no_targets"
-        android:textColor="#6C6C78"
+        android:textColor="#6d6d6d"
         android:textSize="13sp"
         android:visibility="gone" />
 

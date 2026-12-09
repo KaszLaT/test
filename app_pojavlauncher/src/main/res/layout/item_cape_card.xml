@@ -28,7 +28,7 @@
             android:gravity="center"
             android:paddingHorizontal="6dp"
             android:text="OFFICIAL"
-            android:textColor="#C5C8D4"
+            android:textColor="#c8c8c8"
             android:textSize="8sp"
             android:textStyle="bold" />
 
@@ -46,7 +46,7 @@
             android:gravity="center"
             android:paddingHorizontal="6dp"
             android:text="EQUIPPED"
-            android:textColor="#0E1017"
+            android:textColor="#101010"
             android:textSize="8sp"
             android:textStyle="bold"
             android:visibility="gone" />
@@ -69,7 +69,7 @@
         android:fontFamily="sans-serif-medium"
         android:maxLines="1"
         android:text="Minecon 2011"
-        android:textColor="#F4F6F9"
+        android:textColor="#f6f6f6"
         android:textSize="12sp" />
 
     <TextView
@@ -80,7 +80,7 @@
         android:ellipsize="end"
         android:maxLines="1"
         android:text="Official • Mojang"
-        android:textColor="#7F8593"
+        android:textColor="#858585"
         android:textSize="9.5sp" />
 
     <!-- Quick Action Row -->
@@ -100,7 +100,7 @@
             android:gravity="center"
             android:letterSpacing="0.06"
             android:text="EQUIP"
-            android:textColor="#0B0B0E"
+            android:textColor="#0b0b0b"
             android:textSize="9sp"
             android:textStyle="bold" />
 
@@ -118,7 +118,7 @@
                 android:layout_height="13dp"
                 android:layout_gravity="center"
                 android:src="@drawable/ic_download"
-                app:tint="#C5C8D4" />
+                app:tint="#c8c8c8" />
         </FrameLayout>
     </LinearLayout>
 

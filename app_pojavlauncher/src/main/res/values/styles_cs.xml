@@ -15,7 +15,7 @@
         <item name="android:layout_width">wrap_content</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:textAllCaps">true</item>
-        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textColor">#ffffff</item>
         <item name="android:textSize">12sp</item>
         <item name="android:textStyle">bold</item>
         <item name="android:letterSpacing">0.18</item>
@@ -26,7 +26,7 @@
         <item name="android:layout_width">wrap_content</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:textAllCaps">true</item>
-        <item name="android:textColor">#A8ACBF</item>
+        <item name="android:textColor">#adadad</item>
         <item name="android:textSize">10.5sp</item>
         <item name="android:textStyle">bold</item>
         <item name="android:letterSpacing">0.1</item>
@@ -35,7 +35,7 @@
     <style name="CsFieldHint">
         <item name="android:layout_width">wrap_content</item>
         <item name="android:layout_height">wrap_content</item>
-        <item name="android:textColor">#666B7E</item>
+        <item name="android:textColor">#6b6b6b</item>
         <item name="android:textSize">11sp</item>
     </style>
 
@@ -78,7 +78,7 @@
         <item name="android:minHeight">0dp</item>
         <item name="android:paddingHorizontal">16dp</item>
         <item name="android:textAllCaps">true</item>
-        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textColor">#ffffff</item>
         <item name="android:textSize">11.5sp</item>
         <item name="android:textStyle">bold</item>
         <item name="android:letterSpacing">0.08</item>
@@ -93,7 +93,7 @@
         <item name="android:paddingHorizontal">16dp</item>
         <item name="android:textSize">11sp</item>
         <item name="android:textStyle">bold</item>
-        <item name="android:textColor">#8B8FA3</item>
+        <item name="android:textColor">#909090</item>
         <item name="android:background">@drawable/bg_cs_tab_pill_idle</item>
     </style>
 
@@ -104,7 +104,7 @@
         <item name="android:gravity">center_vertical</item>
         <item name="android:paddingHorizontal">14dp</item>
         <item name="android:textSize">12.5sp</item>
-        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textColor">#ffffff</item>
         <item name="android:background">@drawable/bg_cs_glass_card_sm</item>
     </style>
 
@@ -124,7 +124,7 @@
         <item name="android:layout_height">wrap_content</item>
         <item name="android:layout_marginTop">16dp</item>
         <item name="android:letterSpacing">0.16</item>
-        <item name="android:textColor">#8A8F98</item>
+        <item name="android:textColor">#8f8f8f</item>
         <item name="android:textSize">10sp</item>
         <item name="android:textStyle">bold</item>
     </style>
@@ -141,7 +141,7 @@
         <item name="android:layout_height">wrap_content</item>
         <item name="android:layout_weight">1</item>
         <item name="android:letterSpacing">0.1</item>
-        <item name="android:textColor">#C9CDD6</item>
+        <item name="android:textColor">#cdcdcd</item>
         <item name="android:textSize">10sp</item>
         <item name="android:textStyle">bold</item>
     </style>
@@ -154,7 +154,7 @@
         <item name="android:background">@drawable/bg_cursorx_chip</item>
         <item name="android:paddingHorizontal">10dp</item>
         <item name="android:paddingVertical">5dp</item>
-        <item name="android:textColor">#C6CAD3</item>
+        <item name="android:textColor">#cacaca</item>
         <item name="android:textSize">10.5sp</item>
         <item name="android:textStyle">bold</item>
     </style>
@@ -176,7 +176,7 @@
         <item name="android:layout_height">46dp</item>
         <item name="android:layout_marginTop">14dp</item>
         <item name="android:textAllCaps">true</item>
-        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textColor">#ffffff</item>
         <item name="android:textSize">12sp</item>
         <item name="android:textStyle">bold</item>
         <item name="android:letterSpacing">0.1</item>
@@ -245,7 +245,7 @@
         <item name="android:paddingHorizontal">14dp</item>
         <item name="android:textSize">13sp</item>
         <item name="android:textStyle">bold</item>
-        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textColor">#ffffff</item>
         <item name="android:background">@drawable/bg_cs_settings_row</item>
         <item name="android:clickable">true</item>
         <item name="android:focusable">true</item>
@@ -255,7 +255,7 @@
         <item name="android:layout_width">wrap_content</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:textAllCaps">true</item>
-        <item name="android:textColor">#6B7280</item>
+        <item name="android:textColor">#727272</item>
         <item name="android:textSize">10sp</item>
         <item name="android:textStyle">bold</item>
         <item name="android:letterSpacing">0.08</item>
@@ -264,7 +264,7 @@
     <style name="CsWorldMetaValue">
         <item name="android:layout_width">wrap_content</item>
         <item name="android:layout_height">wrap_content</item>
-        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textColor">#ffffff</item>
         <item name="android:textSize">13.5sp</item>
         <item name="android:layout_marginTop">2dp</item>
     </style>
@@ -342,7 +342,7 @@
         <item name="android:layout_width">wrap_content</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:textAllCaps">true</item>
-        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textColor">#ffffff</item>
         <item name="android:textSize">13sp</item>
         <item name="android:textStyle">bold</item>
         <item name="android:letterSpacing">0.14</item>
@@ -353,7 +353,7 @@
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:layout_marginBottom">14dp</item>
-        <item name="android:textColor">#8B8FA3</item>
+        <item name="android:textColor">#909090</item>
         <item name="android:textSize">11.5sp</item>
         <item name="android:lineSpacingExtra">2dp</item>
     </style>
@@ -362,7 +362,7 @@
         <item name="android:layout_width">wrap_content</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:textAllCaps">true</item>
-        <item name="android:textColor">#A8ACBF</item>
+        <item name="android:textColor">#adadad</item>
         <item name="android:textSize">10.5sp</item>
         <item name="android:textStyle">bold</item>
         <item name="android:letterSpacing">0.08</item>
@@ -371,7 +371,7 @@
     <style name="PeFieldHint">
         <item name="android:layout_width">wrap_content</item>
         <item name="android:layout_height">wrap_content</item>
-        <item name="android:textColor">#6B7280</item>
+        <item name="android:textColor">#727272</item>
         <item name="android:textSize">11sp</item>
     </style>
 
@@ -381,8 +381,8 @@
         <item name="android:layout_marginTop">6dp</item>
         <item name="android:background">@drawable/bg_pe_input</item>
         <item name="android:paddingHorizontal">14dp</item>
-        <item name="android:textColor">#FFFFFF</item>
-        <item name="android:textColorHint">#5C6070</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:textColorHint">#606060</item>
         <item name="android:textSize">14sp</item>
         <item name="android:gravity">center_vertical</item>
     </style>
@@ -394,7 +394,7 @@
         <item name="android:minHeight">0dp</item>
         <item name="android:paddingHorizontal">16dp</item>
         <item name="android:textAllCaps">true</item>
-        <item name="android:textColor">#EDEAF7</item>
+        <item name="android:textColor">#ececec</item>
         <item name="android:textSize">11sp</item>
         <item name="android:textStyle">bold</item>
         <item name="android:letterSpacing">0.06</item>
@@ -406,7 +406,7 @@
         <item name="android:layout_height">48dp</item>
         <item name="android:layout_marginTop">14dp</item>
         <item name="android:textAllCaps">true</item>
-        <item name="android:textColor">#EDEAF7</item>
+        <item name="android:textColor">#ececec</item>
         <item name="android:textSize">12sp</item>
         <item name="android:textStyle">bold</item>
         <item name="android:letterSpacing">0.08</item>

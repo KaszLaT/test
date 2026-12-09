@@ -175,7 +175,7 @@ public final class ModCopyDrag {
         if (!(view.getBackground() instanceof GradientDrawable)) return;
         GradientDrawable bg = (GradientDrawable) view.getBackground().mutate();
         bg.setStroke(on ? (int) (2 * view.getResources().getDisplayMetrics().density) : 0,
-                Color.parseColor("#4ADE80"));
+                Color.parseColor("#b8b8b8"));
         view.setBackground(bg);
     }
 

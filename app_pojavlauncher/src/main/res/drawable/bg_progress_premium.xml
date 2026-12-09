@@ -9,8 +9,8 @@
     <item android:id="@android:id/background">
         <shape android:shape="rectangle">
             <corners android:radius="3dp" />
-            <solid android:color="#232329" />
-            <stroke android:width="0.5dp" android:color="#1F2C2C33" />
+            <solid android:color="#232323" />
+            <stroke android:width="0.5dp" android:color="#1f2d2d2d" />
         </shape>
     </item>
 
@@ -19,7 +19,7 @@
         <clip>
             <shape android:shape="rectangle">
                 <corners android:radius="3dp" />
-                <solid android:color="#35353D" />
+                <solid android:color="#363636" />
             </shape>
         </clip>
     </item>
@@ -35,9 +35,9 @@
                         <corners android:radius="3dp" />
                         <gradient
                             android:angle="0"
-                            android:startColor="#33D0D0D0"
-                            android:centerColor="#59FFFFFF"
-                            android:endColor="#80F2F2F5" />
+                            android:startColor="#33d0d0d0"
+                            android:centerColor="#59ffffff"
+                            android:endColor="#80f2f2f2" />
                     </shape>
                 </item>
                 <!-- crisp fill core -->
@@ -47,9 +47,9 @@
                         <corners android:radius="2.5dp" />
                         <gradient
                             android:angle="0"
-                            android:startColor="#A9ABB4"
-                            android:centerColor="#DBDCE1"
-                            android:endColor="#F5F5F7" />
+                            android:startColor="#ababab"
+                            android:centerColor="#dcdcdc"
+                            android:endColor="#f5f5f5" />
                     </shape>
                 </item>
             </layer-list>

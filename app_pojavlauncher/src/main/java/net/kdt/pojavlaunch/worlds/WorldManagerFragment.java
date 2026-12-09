@@ -419,7 +419,7 @@ public class WorldManagerFragment extends Fragment implements WorldListAdapter.L
             if (chip == null) continue;
             boolean sel = i == active;
             chip.setBackgroundResource(sel ? R.drawable.bg_cs_pill_active : R.drawable.bg_cs_pill_idle);
-            chip.setTextColor(sel ? 0xFF0D0D0D : 0xFF9CA3AF);
+            chip.setTextColor(sel ? 0xFF0D0D0D : 0xFFA2A2A2);
         }
     }
 
@@ -471,7 +471,7 @@ public class WorldManagerFragment extends Fragment implements WorldListAdapter.L
             if (bmp != null) icon.setImageBitmap(bmp);
         } else {
             icon.setImageResource(R.drawable.ic_nav_worlds);
-            icon.setColorFilter(0xFF6B7280);
+            icon.setColorFilter(0xFF727272);
         }
 
         AlertDialog dialog = new AlertDialog.Builder(requireContext())
@@ -577,7 +577,7 @@ public class WorldManagerFragment extends Fragment implements WorldListAdapter.L
         input.setText(w.displayName);
         input.setSelection(input.getText().length());
         input.setTextColor(0xFFFFFFFF);
-        input.setHintTextColor(0xFF6B7280);
+        input.setHintTextColor(0xFF727272);
         input.setBackgroundResource(R.drawable.bg_cs_input_field);
         int pad = (int) (14 * getResources().getDisplayMetrics().density);
         input.setPadding(pad, pad, pad, pad);

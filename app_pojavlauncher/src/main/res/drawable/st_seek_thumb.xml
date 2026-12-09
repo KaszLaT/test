@@ -4,8 +4,8 @@
         <shape android:shape="rectangle">
             <size android:width="10dp" android:height="18dp" />
             <corners android:radius="4dp" />
-            <solid android:color="#E6E9EF" />
-            <stroke android:width="2dp" android:color="#111216" />
+            <solid android:color="#e9e9e9" />
+            <stroke android:width="2dp" android:color="#121212" />
         </shape>
     </item>
 </layer-list>

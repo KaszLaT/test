@@ -2,5 +2,5 @@
 <!-- Live-status dot for the log toolbar (muted success) -->
 <shape xmlns:android="http://schemas.android.com/apk/res/android"
     android:shape="oval">
-    <solid android:color="#7FA98C" />
+    <solid android:color="#9e9e9e" />
 </shape>

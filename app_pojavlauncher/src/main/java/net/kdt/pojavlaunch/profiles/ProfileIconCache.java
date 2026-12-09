@@ -29,7 +29,7 @@ public class ProfileIconCache {
      */
     public static final String DEFAULT_SOLID_BACKGROUND = "cs_default_solid";
     /** The dark-grey shade the Default Background option paints. */
-    public static final int DEFAULT_SOLID_BACKGROUND_COLOR = 0xFF1B1B20;
+    public static final int DEFAULT_SOLID_BACKGROUND_COLOR = 0xFF1B1B1B;
 
     // Bounded LRU cache for decoded data icons — prevents unbounded heap growth.
     // 32 entries is generous: most users have <10 profiles.
@@ -98,7 +98,7 @@ public class ProfileIconCache {
 
         String cacheKey = (key != null ? key : "bg") + "_bg";
 
-        // One-time compatibility alias for CS Client profiles created by the
+        // One-time compatibility alias for Evara Client profiles created by the
         // previous build. Render them with the original animated background
         // without changing the profile-card layout or dimensions.
         if ("cs_client_artwork".equals(background)

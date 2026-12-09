@@ -20,7 +20,7 @@
         android:layout_height="22dp"
         android:layout_marginEnd="14dp"
         android:contentDescription="@null"
-        app:tint="#C5C8D4" />
+        app:tint="#c8c8c8" />
 
     <LinearLayout
         android:layout_width="0dp"
@@ -33,7 +33,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:fontFamily="sans-serif-medium"
-            android:textColor="#FFFFFF"
+            android:textColor="#ffffff"
             android:textSize="13sp"
             android:textStyle="bold" />
 
@@ -42,7 +42,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="2dp"
-            android:textColor="#8890A0"
+            android:textColor="#8f8f8f"
             android:textSize="11sp" />
     </LinearLayout>
 
@@ -55,7 +55,7 @@
         android:contentDescription="@null"
         android:src="@drawable/ic_check"
         android:visibility="invisible"
-        app:tint="#5BD097" />
+        app:tint="#b3b3b3" />
 
     <!-- Marks actions that already have a shortcut on the home screen. -->
     <TextView
@@ -68,7 +68,7 @@
         android:paddingHorizontal="7dp"
         android:paddingVertical="2dp"
         android:text="@string/shortcut_action_exists"
-        android:textColor="#5BD097"
+        android:textColor="#b3b3b3"
         android:textSize="8.5sp"
         android:textStyle="bold"
         android:visibility="gone" />

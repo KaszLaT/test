@@ -33,7 +33,7 @@
             android:letterSpacing="0.06"
             android:paddingHorizontal="12dp"
             android:text="←  BACK"
-            android:textColor="#E6E9EF"
+            android:textColor="#e9e9e9"
             android:textSize="10.5sp" />
 
         <TextView
@@ -44,7 +44,7 @@
             android:fontFamily="sans-serif-medium"
             android:letterSpacing="0.14"
             android:text="BUILD MANIFEST  ·  ABOUT"
-            android:textColor="#8A909C"
+            android:textColor="#909090"
             android:textSize="10sp" />
 
         <TextView
@@ -56,7 +56,7 @@
             android:gravity="center"
             android:paddingHorizontal="10dp"
             android:text="v1.0.0"
-            android:textColor="#C9CED8"
+            android:textColor="#cecece"
             android:textSize="10sp" />
     </LinearLayout>
 
@@ -97,7 +97,7 @@
                 android:layout_marginTop="14dp"
                 android:fontFamily="sans-serif-medium"
                 android:text="@string/cs_about_name"
-                android:textColor="#F4F6F9"
+                android:textColor="#f6f6f6"
                 android:textSize="17sp" />
 
             <TextView
@@ -107,14 +107,14 @@
                 android:fontFamily="monospace"
                 android:letterSpacing="0.1"
                 android:text="@string/cs_about_tagline"
-                android:textColor="#8A909C"
+                android:textColor="#909090"
                 android:textSize="9sp" />
 
             <View
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
                 android:layout_marginTop="14dp"
-                android:background="#2B2F38" />
+                android:background="#2f2f2f" />
 
             <TextView
                 android:id="@+id/about_links_heading"
@@ -124,7 +124,7 @@
                 android:fontFamily="sans-serif-medium"
                 android:letterSpacing="0.16"
                 android:text="CHANNELS"
-                android:textColor="#6B7180"
+                android:textColor="#717171"
                 android:textSize="9sp" />
 
             <LinearLayout
@@ -173,7 +173,7 @@
                 android:layout_height="wrap_content"
                 android:fontFamily="monospace"
                 android:text="@string/cs_about_footer"
-                android:textColor="#4F5460"
+                android:textColor="#545454"
                 android:textSize="8.5sp" />
         </LinearLayout>
 
@@ -197,7 +197,7 @@
                     <TextView style="@style/AbIndex" android:text="01" />
                     <TextView android:id="@+id/about_credits_heading" style="@style/AbSectionTitle" android:text="Team" />
                     <View style="@style/AbRule" />
-                    <TextView style="@style/AbSectionMeta" android:text="CRAFT STUDIO" />
+                    <TextView style="@style/AbSectionMeta" android:text="EVARA" />
                 </LinearLayout>
 
                 <LinearLayout
@@ -317,7 +317,7 @@
                         android:layout_height="wrap_content"
                         android:fontFamily="monospace"
                         android:lineSpacingMultiplier="1.3"
-                        android:textColor="#8A909C"
+                        android:textColor="#909090"
                         android:textSize="10sp" />
                 </LinearLayout>
             </LinearLayout>

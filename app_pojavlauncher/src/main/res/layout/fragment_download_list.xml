@@ -102,7 +102,7 @@
             android:includeFontPadding="false"
             android:letterSpacing="0.06"
             android:text="SEARCHING"
-            android:textColor="#E6E9EF"
+            android:textColor="#e9e9e9"
             android:textSize="9sp"
             tools:ignore="HardcodedText,SmallSp" />
     </LinearLayout>
@@ -118,7 +118,7 @@
         android:paddingEnd="18dp"
         android:paddingBottom="13dp"
         android:text="@string/browse_no_results"
-        android:textColor="#9C9CA8"
+        android:textColor="#9d9d9d"
         android:textSize="12.5sp"
         android:textStyle="bold"
         android:visibility="gone" />
@@ -147,7 +147,7 @@
             android:layout_height="20dp"
             android:contentDescription="@null"
             android:src="@drawable/notif_icon"
-            app:tint="#82F3F4" />
+            app:tint="#dbdbdb" />
 
         <LinearLayout
             android:layout_width="0dp"
@@ -162,7 +162,7 @@
                 android:maxLines="1"
                 android:ellipsize="end"
                 android:text="@string/cs_notif_banner_title"
-                android:textColor="#F2F3F7"
+                android:textColor="#f3f3f3"
                 android:textSize="11.5sp"
                 android:textStyle="bold" />
 
@@ -173,7 +173,7 @@
                 android:maxLines="2"
                 android:ellipsize="end"
                 android:text="@string/cs_notif_banner_text"
-                android:textColor="#9DA0AA"
+                android:textColor="#a0a0a0"
                 android:textSize="9sp" />
         </LinearLayout>
 
@@ -190,7 +190,7 @@
             android:paddingStart="14dp"
             android:paddingEnd="14dp"
             android:text="@string/cs_notif_banner_action"
-            android:textColor="#0B1512"
+            android:textColor="#131313"
             android:textSize="9.5sp"
             android:textStyle="bold" />
     </LinearLayout>

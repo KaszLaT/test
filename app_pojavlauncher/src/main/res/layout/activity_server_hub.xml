@@ -87,7 +87,7 @@
             android:paddingStart="13dp"
             android:paddingEnd="16dp"
             android:text="@string/hub_add"
-            android:textColor="#141519"
+            android:textColor="#151515"
             android:textSize="12sp"
             android:textStyle="bold"
             app:drawableStartCompat="@drawable/ic_add_dark" />

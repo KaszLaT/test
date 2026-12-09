@@ -92,7 +92,7 @@ public class ServerAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder>
             h.ping.setTextColor(pingColor(e.pingMs));
         } else {
             h.ping.setText("connecting\u2026");
-            h.ping.setTextColor(0xFFFFD166);
+            h.ping.setTextColor(0xFFD3D3D3);
         }
 
         if (e.versionName != null && !e.versionName.isEmpty()) {
@@ -150,9 +150,9 @@ public class ServerAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder>
     }
 
     private static int pingColor(long ping) {
-        if (ping < 120) return 0xFFB6F5C6;
-        if (ping < 260) return 0xFFFFE28A;
-        return 0xFFFFB3B3;
+        if (ping < 120) return 0xFFE4E4E4;
+        if (ping < 260) return 0xFFE2E2E2;
+        return 0xFFC3C3C3;
     }
 
     /** Light sweep travelling across the artwork, restarted every few seconds. */
@@ -219,13 +219,13 @@ public class ServerAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder>
         if (e.online && e.pingMs >= 0) {
             // Views are recycled: every property set in the offline branch must be undone here.
             h.ping.setText(e.pingMs + " ms");
-            h.ping.setTextColor(0xFF9AA3B2);
+            h.ping.setTextColor(0xFFA2A2A2);
             h.offlineText.setVisibility(View.GONE);
             int bars = getBars(e.pingMs);
-            int filledColor = 0xFF62D99B;
-            int emptyColor = 0xFF3A404C;
-            if (bars <= 2) filledColor = 0xFFFF6B6B;
-            else if (bars <= 3) filledColor = 0xFFFFD166;
+            int filledColor = 0xFFBBBBBB;
+            int emptyColor = 0xFF404040;
+            if (bars <= 2) filledColor = 0xFF8A8A8A;
+            else if (bars <= 3) filledColor = 0xFFD3D3D3;
             for (int i=0;i<5;i++) {
                 View bar = h.itemView.findViewById(barIds[i]);
                 if (bar != null) bar.setBackgroundColor(i < bars ? filledColor : emptyColor);
@@ -234,10 +234,10 @@ public class ServerAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder>
             h.btnJoin.setText("PLAY");
         } else {
             h.ping.setText("Offline");
-            h.ping.setTextColor(0xFFFF6B6B);
+            h.ping.setTextColor(0xFF8A8A8A);
             for (int id : barIds) {
                 View bar = h.itemView.findViewById(id);
-                if (bar != null) bar.setBackgroundColor(0xFF3A404C);
+                if (bar != null) bar.setBackgroundColor(0xFF404040);
             }
             h.offlineText.setVisibility(View.VISIBLE);
             h.offlineText.setText("Offline");

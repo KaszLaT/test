@@ -38,7 +38,7 @@ public class LoadingDots extends View {
     public LoadingDots(Context context, @Nullable AttributeSet attrs) {
         super(context, attrs);
         mDensity = context.getResources().getDisplayMetrics().density;
-        mPaint.setColor(0xFFD2D6DE);
+        mPaint.setColor(0xFFD6D6D6);
         setWillNotDraw(false);
     }
 

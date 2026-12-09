@@ -19,7 +19,7 @@ import net.kdt.pojavlaunch.csclient.CsClientSelection;
 
 import java.util.ArrayList;
 
-/** Exclusive full-screen installer for CS Client. It never publishes ProgressKeeper records. */
+/** Exclusive full-screen installer for Evara Client. It never publishes ProgressKeeper records. */
 public class CsClientInstallFragment extends Fragment {
     public static final String TAG="CS_CLIENT_INSTALL";
     private CsClientCatalog.VersionEntry version;

@@ -63,7 +63,7 @@
         android:paddingHorizontal="7dp"
         android:paddingVertical="2dp"
         android:text="@string/shortcut_orphaned"
-        android:textColor="#FF6B6B"
+        android:textColor="#8a8a8a"
         android:textSize="9sp"
         android:visibility="gone" />
 
@@ -74,6 +74,6 @@
         android:background="?android:attr/selectableItemBackgroundBorderless"
         android:contentDescription="@string/shortcut_remove"
         android:src="@drawable/ic_menu_delete_forever"
-        android:tint="#FF6B6B" />
+        android:tint="#8a8a8a" />
 
 </LinearLayout>

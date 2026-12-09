@@ -44,7 +44,7 @@
         android:gravity="center"
         android:paddingHorizontal="8dp"
         android:paddingVertical="3dp"
-        android:textColor="#F0F0F2"
+        android:textColor="#f0f0f0"
         android:textSize="10sp"
         android:fontFamily="sans-serif-medium"
         android:letterSpacing="0.06"
@@ -63,7 +63,7 @@
         android:contentDescription="Favorite profile"
         android:padding="7dp"
         android:src="@drawable/ic_csp_star_outline"
-        android:tint="#A9ABB4" />
+        android:tint="#ababab" />
 
     <!-- Main content -->
     <LinearLayout
@@ -104,7 +104,7 @@
                     android:id="@+id/tv_profile_name"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:textColor="#F4F4F8"
+                    android:textColor="#f4f4f4"
                     android:textSize="15sp"
                     android:fontFamily="@font/minecraftia"
                     android:includeFontPadding="false"
@@ -116,7 +116,7 @@
                     android:id="@+id/tv_profile_version"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:textColor="#9C9CA8"
+                    android:textColor="#9d9d9d"
                     android:textSize="10sp"
                     android:letterSpacing="0.02"
                     android:ellipsize="end"
@@ -143,14 +143,14 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="  •  "
-                        android:textColor="#4A4A54"
+                        android:textColor="#4b4b4b"
                         android:textSize="9.5sp" />
 
                     <TextView
                         android:id="@+id/tv_profile_ram"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:textColor="#7C7C88"
+                        android:textColor="#7d7d7d"
                         android:textSize="9.5sp"
                         android:ellipsize="end"
                         android:maxLines="1" />
@@ -162,7 +162,7 @@
         <View
             android:layout_width="match_parent"
             android:layout_height="0.8dp"
-            android:background="#1FFFFFFF"
+            android:background="#1fffffff"
             android:layout_marginHorizontal="12dp" />
 
         <!-- Action row -->
@@ -211,7 +211,7 @@
                     android:layout_height="18dp"
                     android:layout_gravity="center"
                     android:src="@drawable/ic_profile_drag_handle"
-                    android:tint="#B9BBC4" />
+                    android:tint="#bbbbbb" />
             </FrameLayout>
 
             <!-- Browse Resources -->
@@ -231,7 +231,7 @@
                     android:layout_height="16dp"
                     android:layout_gravity="center"
                     android:src="@drawable/ic_profile_download"
-                    android:tint="#D9DAE0" />
+                    android:tint="#dadada" />
             </FrameLayout>
 
             <!-- Play — Phase 3 premium launch morph (wave + glow + particles) -->
@@ -248,7 +248,7 @@
                     android:layout_height="17dp"
                     android:layout_gravity="center"
                     android:src="@drawable/ic_play_arrow"
-                    android:tint="#0E0E11" />
+                    android:tint="#0e0e0e" />
             </net.kdt.pojavlaunch.ui.PremiumPlayButtonView>
         </LinearLayout>
 

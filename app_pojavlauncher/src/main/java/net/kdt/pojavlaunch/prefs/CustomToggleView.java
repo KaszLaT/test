@@ -153,14 +153,14 @@ public class CustomToggleView extends View {
 
         // Off track: deep neutral graphite
         mPaint.setStyle(Paint.Style.FILL);
-        mPaint.setColor(0xFF141519);
+        mPaint.setColor(0xFF151515);
         canvas.drawRoundRect(mTrackRect, radius, radius, mPaint);
 
         // On track: horizontal light-silver to steel-grey gradient beam fading in
         if (cp > 0.001f) {
             if (mOnTrackShader == null || mOnTrackShaderWidth != w) {
                 mOnTrackShader = new android.graphics.LinearGradient(0, 0, w, 0,
-                        0xFFE2E5EB, 0xFF8A909C, android.graphics.Shader.TileMode.CLAMP);
+                        0xFFE5E5E5, 0xFF909090, android.graphics.Shader.TileMode.CLAMP);
                 mOnTrackShaderWidth = w;
             }
             mPaint.setShader(mOnTrackShader);
@@ -173,7 +173,7 @@ public class CustomToggleView extends View {
         // Rim light on the track (soft silver)
         mPaint.setStyle(Paint.Style.STROKE);
         mPaint.setStrokeWidth(Math.max(1f, density));
-        mPaint.setColor(blendColors(0x338A909C, 0x99E2E5EB, cp));
+        mPaint.setColor(blendColors(0x33909090, 0x99E5E5E5, cp));
         canvas.drawRoundRect(mTrackRect, radius, radius, mPaint);
         mPaint.setStyle(Paint.Style.FILL);
 
@@ -193,25 +193,25 @@ public class CustomToggleView extends View {
 
         // Soft silver halo when enabled
         if (cp > 0.05f) {
-            mPaint.setColor(blendColors(0x00E2E5EB, 0x4DE2E5EB, cp));
+            mPaint.setColor(blendColors(0x00E5E5E5, 0x4DE5E5E5, cp));
             canvas.drawCircle(thumbX, thumbY, ry + padding * 0.8f, mPaint);
         }
 
         // Graphite thumb body (dim grey knob -> bright silver when on)
-        mPaint.setColor(blendColors(0xFF7A808C, 0xFFFFFFFF, cp));
+        mPaint.setColor(blendColors(0xFF808080, 0xFFFFFFFF, cp));
         canvas.drawOval(mThumbRect, mPaint);
 
         // Thumb rim
         mPaint.setStyle(Paint.Style.STROKE);
         mPaint.setStrokeWidth(Math.max(1f, density * 0.8f));
-        mPaint.setColor(blendColors(0x4D8A909C, 0xCCFFFFFF, cp));
+        mPaint.setColor(blendColors(0x4D909090, 0xCCFFFFFF, cp));
         float inset = mPaint.getStrokeWidth() / 2f;
         canvas.drawOval(new RectF(mThumbRect.left + inset, mThumbRect.top + inset,
                 mThumbRect.right - inset, mThumbRect.bottom - inset), mPaint);
         mPaint.setStyle(Paint.Style.FILL);
 
         // Pupil in the center of the thumb
-        mPaint.setColor(blendColors(0xFF1B1D23, 0xFF0A0B0E, cp));
+        mPaint.setColor(blendColors(0xFF1D1D1D, 0xFF0B0B0B, cp));
         canvas.drawCircle(thumbX, thumbY, Math.min(rx, ry) * 0.42f, mPaint);
     }
 

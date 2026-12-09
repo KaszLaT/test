@@ -687,6 +687,12 @@ public class LauncherActivity extends BaseActivity {
         setRequestedOrientation(android.content.pm.ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE);
 
         setContentView(R.layout.activity_pojav_launcher);
+
+        // Discord Rich Presence: back in the launcher after a game session.
+        try {
+            net.kdt.pojavlaunch.discord.DiscordRichPresence.refresh();
+            net.kdt.pojavlaunch.discord.DiscordRichPresence.onLauncherOpen();
+        } catch (Throwable ignored) {}
         // Full-bleed window: cutout mode follows the user's "Ignore camera
         // cutout" preference via BaseActivity.onPostResume (pref-respecting).
         // Each screen pads itself from the REAL platform insets where needed —

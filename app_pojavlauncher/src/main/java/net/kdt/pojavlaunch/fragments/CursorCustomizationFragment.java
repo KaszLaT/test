@@ -64,7 +64,7 @@ public class CursorCustomizationFragment extends Fragment {
     /** Sentinel written to last_pack_id when the saved custom bitmap came from
      *  the user's own image upload (no pack may claim the selection). */
     private static final String PACK_ID_CUSTOM_UPLOAD = "__custom__";
-    private int mGlowColor = android.graphics.Color.parseColor("#A6FF3D"); // Default neon green
+    private int mGlowColor = android.graphics.Color.parseColor("#dedede"); // Default neon green
 
     // ── CS Premium Cursor Studio — pack browser state ──
     private android.content.SharedPreferences mFavPrefs;
@@ -135,7 +135,7 @@ public class CursorCustomizationFragment extends Fragment {
         mHotspotY = LauncherPreferences.DEFAULT_PREF.getInt("custom_cursor_hotspot_y", 0);
         mSizeScale = (int) LauncherPreferences.DEFAULT_PREF.getFloat("custom_cursor_scale", 100f);
         mOpacity = LauncherPreferences.DEFAULT_PREF.getInt("custom_cursor_opacity", 100);
-        mGlowColor = LauncherPreferences.DEFAULT_PREF.getInt("custom_cursor_glow_color", android.graphics.Color.parseColor("#A6FF3D"));
+        mGlowColor = LauncherPreferences.DEFAULT_PREF.getInt("custom_cursor_glow_color", android.graphics.Color.parseColor("#dedede"));
 
         // Set seekbars initial progress
         scaleSeek.setProgress(mSizeScale);
@@ -233,11 +233,11 @@ public class CursorCustomizationFragment extends Fragment {
         });
 
         // Color circle preset click listeners
-        imgGreen.setOnClickListener(v -> selectGlowColor(0xFFA6FF3D, imgGreen));
+        imgGreen.setOnClickListener(v -> selectGlowColor(0xFFDEDEDE, imgGreen));
         imgCyan.setOnClickListener(v -> selectGlowColor(0xFFD0D0D0, imgCyan));
-        imgPurple.setOnClickListener(v -> selectGlowColor(0xFF22C9CB, imgPurple));
-        imgRed.setOnClickListener(v -> selectGlowColor(0xFFFF3D00, imgRed));
-        imgYellow.setOnClickListener(v -> selectGlowColor(0xFFFFEA00, imgYellow));
+        imgPurple.setOnClickListener(v -> selectGlowColor(0xFFA6A6A6, imgPurple));
+        imgRed.setOnClickListener(v -> selectGlowColor(0xFF626262, imgRed));
+        imgYellow.setOnClickListener(v -> selectGlowColor(0xFFDEDEDE, imgYellow));
         imgWhite.setOnClickListener(v -> selectGlowColor(0xFFFFFFFF, imgWhite));
 
         // SeekBar listeners
@@ -376,9 +376,9 @@ public class CursorCustomizationFragment extends Fragment {
     private void initColorSelection(int color, ImageView... views) {
         ImageView selectView = views[0]; // Default green
         if (color == 0xFFD0D0D0) selectView = views[1];
-        else if (color == 0xFF22C9CB) selectView = views[2];
-        else if (color == 0xFFFF3D00) selectView = views[3];
-        else if (color == 0xFFFFEA00) selectView = views[4];
+        else if (color == 0xFFA6A6A6) selectView = views[2];
+        else if (color == 0xFF626262) selectView = views[3];
+        else if (color == 0xFFDEDEDE) selectView = views[4];
         else if (color == 0xFFFFFFFF) selectView = views[5];
 
         selectGlowColor(color, selectView);
@@ -419,7 +419,7 @@ public class CursorCustomizationFragment extends Fragment {
         mHotspotY = 0;
         mOpacity = 100;
         mGlowRadius = 0;
-        mGlowColor = android.graphics.Color.parseColor("#A6FF3D");
+        mGlowColor = android.graphics.Color.parseColor("#dedede");
         mUseCustomBitmap = false;
         mCustomFromUpload = false;
         mSelectedCursorStyleRes = R.drawable.ic_mouse_pointer;
@@ -881,45 +881,45 @@ public class CursorCustomizationFragment extends Fragment {
         mPacks.add(new CursorPack("beam", "Precision Beam", "Classic", R.drawable.ic_cursor_beam, null, false, false, true));
         mPacks.add(new CursorPack("gamepad", "Gamepad Pointer", "Gaming", R.drawable.ic_gamepad_pointer, null, false, true, false));
         mPacks.add(new CursorPack("crosshair", "Crosshair", "Gaming", R.drawable.ic_cursor_crosshair, null, false, false, true));
-        mPacks.add(new CursorPack("sniper", "Sniper Dot", "Gaming", R.drawable.ic_cursor_dot, 0xFFFF4D67, false, false, true));
+        mPacks.add(new CursorPack("sniper", "Sniper Dot", "Gaming", R.drawable.ic_cursor_dot, 0xFF757575, false, false, true));
         mPacks.add(new CursorPack("dot", "Focus Dot", "Minimal", R.drawable.ic_cursor_dot, null, false, false, true));
         mPacks.add(new CursorPack("ring", "Pulse Ring", "Minimal", R.drawable.ic_cursor_ring, null, false, false, true));
-        mPacks.add(new CursorPack("void", "Void", "Dark", R.drawable.ic_mouse_pointer, 0xFF1B1B24, false, false, false));
-        mPacks.add(new CursorPack("midnight", "Midnight", "Dark", R.drawable.ic_mouse_pointer, 0xFF3A4160, false, false, false));
-        mPacks.add(new CursorPack("amethyst", "Amethyst", "RGB", R.drawable.ic_mouse_pointer, 0xFF7C5CFF, false, false, false));
-        mPacks.add(new CursorPack("volt", "Volt", "RGB", R.drawable.ic_mouse_pointer, 0xFFA6FF3D, false, false, false));
-        mPacks.add(new CursorPack("azure", "Azure Ring", "RGB", R.drawable.ic_cursor_ring, 0xFF3DC2FF, false, false, true));
-        mPacks.add(new CursorPack("ember", "Ember", "RGB", R.drawable.ic_cursor_crosshair, 0xFFFF4D67, false, false, true));
+        mPacks.add(new CursorPack("void", "Void", "Dark", R.drawable.ic_mouse_pointer, 0xFF1C1C1C, false, false, false));
+        mPacks.add(new CursorPack("midnight", "Midnight", "Dark", R.drawable.ic_mouse_pointer, 0xFF424242, false, false, false));
+        mPacks.add(new CursorPack("amethyst", "Amethyst", "RGB", R.drawable.ic_mouse_pointer, 0xFF6F6F6F, false, false, false));
+        mPacks.add(new CursorPack("volt", "Volt", "RGB", R.drawable.ic_mouse_pointer, 0xFFDEDEDE, false, false, false));
+        mPacks.add(new CursorPack("azure", "Azure Ring", "RGB", R.drawable.ic_cursor_ring, 0xFFAAAAAA, false, false, true));
+        mPacks.add(new CursorPack("ember", "Ember", "RGB", R.drawable.ic_cursor_crosshair, 0xFF757575, false, false, true));
 
         // ── Expanded library — many more cursors across every category ──
         // Classic
-        mPacks.add(new CursorPack("ivory", "Ivory Arrow", "Classic", R.drawable.ic_mouse_pointer, 0xFFF3EFE7, false, false, false));
-        mPacks.add(new CursorPack("graphite", "Graphite", "Classic", R.drawable.ic_mouse_pointer, 0xFF8A8F98, false, false, false));
-        mPacks.add(new CursorPack("beam_ice", "Ice Beam", "Classic", R.drawable.ic_cursor_beam, 0xFF9BE7FF, false, false, true));
-        mPacks.add(new CursorPack("beam_gold", "Golden Beam", "Classic", R.drawable.ic_cursor_beam, 0xFFFFD24D, false, false, true));
+        mPacks.add(new CursorPack("ivory", "Ivory Arrow", "Classic", R.drawable.ic_mouse_pointer, 0xFFEFEFEF, false, false, false));
+        mPacks.add(new CursorPack("graphite", "Graphite", "Classic", R.drawable.ic_mouse_pointer, 0xFF8F8F8F, false, false, false));
+        mPacks.add(new CursorPack("beam_ice", "Ice Beam", "Classic", R.drawable.ic_cursor_beam, 0xFFD9D9D9, false, false, true));
+        mPacks.add(new CursorPack("beam_gold", "Golden Beam", "Classic", R.drawable.ic_cursor_beam, 0xFFD2D2D2, false, false, true));
         // Gaming
-        mPacks.add(new CursorPack("cross_neon", "Neon Cross", "Gaming", R.drawable.ic_cursor_crosshair, 0xFF39FF14, false, false, true));
-        mPacks.add(new CursorPack("cross_ice", "Frost Cross", "Gaming", R.drawable.ic_cursor_crosshair, 0xFF6EE0FF, false, false, true));
-        mPacks.add(new CursorPack("cross_gold", "Gold Cross", "Gaming", R.drawable.ic_cursor_crosshair, 0xFFFFC93C, false, false, true));
-        mPacks.add(new CursorPack("sniper_green", "Sniper Green", "Gaming", R.drawable.ic_cursor_dot, 0xFF39FF14, false, false, true));
-        mPacks.add(new CursorPack("sniper_cyan", "Sniper Cyan", "Gaming", R.drawable.ic_cursor_dot, 0xFF22D3EE, false, false, true));
-        mPacks.add(new CursorPack("gamepad_neo", "Neo Gamepad", "Gaming", R.drawable.ic_gamepad_pointer, 0xFF7C5CFF, false, true, false));
+        mPacks.add(new CursorPack("cross_neon", "Neon Cross", "Gaming", R.drawable.ic_cursor_crosshair, 0xFFC4C4C4, false, false, true));
+        mPacks.add(new CursorPack("cross_ice", "Frost Cross", "Gaming", R.drawable.ic_cursor_crosshair, 0xFFCACACA, false, false, true));
+        mPacks.add(new CursorPack("cross_gold", "Gold Cross", "Gaming", R.drawable.ic_cursor_crosshair, 0xFFCACACA, false, false, true));
+        mPacks.add(new CursorPack("sniper_green", "Sniper Green", "Gaming", R.drawable.ic_cursor_dot, 0xFFC4C4C4, false, false, true));
+        mPacks.add(new CursorPack("sniper_cyan", "Sniper Cyan", "Gaming", R.drawable.ic_cursor_dot, 0xFFAFAFAF, false, false, true));
+        mPacks.add(new CursorPack("gamepad_neo", "Neo Gamepad", "Gaming", R.drawable.ic_gamepad_pointer, 0xFF6F6F6F, false, true, false));
         // Minimal
         mPacks.add(new CursorPack("dot_white", "White Dot", "Minimal", R.drawable.ic_cursor_dot, 0xFFFFFFFF, false, false, true));
-        mPacks.add(new CursorPack("dot_slate", "Slate Dot", "Minimal", R.drawable.ic_cursor_dot, 0xFF64748B, false, false, true));
+        mPacks.add(new CursorPack("dot_slate", "Slate Dot", "Minimal", R.drawable.ic_cursor_dot, 0xFF727272, false, false, true));
         mPacks.add(new CursorPack("ring_white", "Halo", "Minimal", R.drawable.ic_cursor_ring, 0xFFFFFFFF, false, false, true));
-        mPacks.add(new CursorPack("ring_mint", "Mint Ring", "Minimal", R.drawable.ic_cursor_ring, 0xFF6EE7B7, false, false, true));
+        mPacks.add(new CursorPack("ring_mint", "Mint Ring", "Minimal", R.drawable.ic_cursor_ring, 0xFFCACACA, false, false, true));
         // Dark
-        mPacks.add(new CursorPack("obsidian", "Obsidian", "Dark", R.drawable.ic_mouse_pointer, 0xFF101014, false, false, false));
-        mPacks.add(new CursorPack("charcoal", "Charcoal", "Dark", R.drawable.ic_cursor_beam, 0xFF2B2B33, false, false, true));
-        mPacks.add(new CursorPack("shadow_ring", "Shadow Ring", "Dark", R.drawable.ic_cursor_ring, 0xFF2A2A35, false, false, true));
+        mPacks.add(new CursorPack("obsidian", "Obsidian", "Dark", R.drawable.ic_mouse_pointer, 0xFF101010, false, false, false));
+        mPacks.add(new CursorPack("charcoal", "Charcoal", "Dark", R.drawable.ic_cursor_beam, 0xFF2C2C2C, false, false, true));
+        mPacks.add(new CursorPack("shadow_ring", "Shadow Ring", "Dark", R.drawable.ic_cursor_ring, 0xFF2B2B2B, false, false, true));
         // RGB / vivid
-        mPacks.add(new CursorPack("magenta", "Magenta", "RGB", R.drawable.ic_mouse_pointer, 0xFFFF3DBB, false, false, false));
-        mPacks.add(new CursorPack("lime", "Lime", "RGB", R.drawable.ic_mouse_pointer, 0xFFB6FF3D, false, false, false));
-        mPacks.add(new CursorPack("tangerine", "Tangerine", "RGB", R.drawable.ic_mouse_pointer, 0xFFFF8A3D, false, false, false));
-        mPacks.add(new CursorPack("aqua", "Aqua", "RGB", R.drawable.ic_cursor_ring, 0xFF00E5D0, false, false, true));
-        mPacks.add(new CursorPack("rose", "Rose", "RGB", R.drawable.ic_cursor_crosshair, 0xFFFF6B8A, false, false, true));
-        mPacks.add(new CursorPack("indigo", "Indigo Beam", "RGB", R.drawable.ic_cursor_beam, 0xFF6366F1, false, false, true));
+        mPacks.add(new CursorPack("magenta", "Magenta", "RGB", R.drawable.ic_mouse_pointer, 0xFF6F6F6F, false, false, false));
+        mPacks.add(new CursorPack("lime", "Lime", "RGB", R.drawable.ic_mouse_pointer, 0xFFE1E1E1, false, false, false));
+        mPacks.add(new CursorPack("tangerine", "Tangerine", "RGB", R.drawable.ic_mouse_pointer, 0xFF9D9D9D, false, false, false));
+        mPacks.add(new CursorPack("aqua", "Aqua", "RGB", R.drawable.ic_cursor_ring, 0xFFB3B3B3, false, false, true));
+        mPacks.add(new CursorPack("rose", "Rose", "RGB", R.drawable.ic_cursor_crosshair, 0xFF8D8D8D, false, false, true));
+        mPacks.add(new CursorPack("indigo", "Indigo Beam", "RGB", R.drawable.ic_cursor_beam, 0xFF6F6F6F, false, false, true));
 
         buildCategoryChips();
         buildPackGrid();
@@ -1041,7 +1041,7 @@ public class CursorCustomizationFragment extends Fragment {
             TextView cat = new TextView(requireContext());
             cat.setText(p.category);
             cat.setTextSize(8.5f);
-            cat.setTextColor(0xFF666B7E);
+            cat.setTextColor(0xFF6B6B6B);
             LinearLayout.LayoutParams cp = new LinearLayout.LayoutParams(
                     ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
             cp.topMargin = (int) (d * 1);
@@ -1052,7 +1052,7 @@ public class CursorCustomizationFragment extends Fragment {
 
             ImageView heart = new ImageView(requireContext());
             heart.setImageResource(fav ? R.drawable.ic_heart_filled : R.drawable.ic_heart_outline);
-            heart.setColorFilter(fav ? 0xFFFF2D55 : 0xFF666B7E);
+            heart.setColorFilter(fav ? 0xFF5D5D5D : 0xFF6B6B6B);
             android.widget.FrameLayout.LayoutParams hp = new android.widget.FrameLayout.LayoutParams(
                     (int) (d * 14), (int) (d * 14), Gravity.TOP | Gravity.END);
             hp.topMargin = (int) (d * 6);
@@ -1189,7 +1189,7 @@ public class CursorCustomizationFragment extends Fragment {
                 View heart = card.findViewWithTag("fav_" + mCurrentPack.id);
                 if (heart instanceof ImageView) {
                     ((ImageView) heart).setImageResource(nowFav ? R.drawable.ic_heart_filled : R.drawable.ic_heart_outline);
-                    ((ImageView) heart).setColorFilter(nowFav ? 0xFFFF2D55 : 0xFF666B7E);
+                    ((ImageView) heart).setColorFilter(nowFav ? 0xFF5D5D5D : 0xFF6B6B6B);
                 }
                 break;
             }
@@ -1207,7 +1207,7 @@ public class CursorCustomizationFragment extends Fragment {
         if (mFavButton == null || mCurrentPack == null || mFavPrefs == null) return;
         boolean fav = mFavPrefs.getBoolean(mCurrentPack.id, false);
         mFavButton.setImageResource(fav ? R.drawable.ic_heart_filled : R.drawable.ic_heart_outline);
-        mFavButton.setColorFilter(fav ? 0xFFFF2D55 : 0xFFA8ACBF);
+        mFavButton.setColorFilter(fav ? 0xFF5D5D5D : 0xFFADADAD);
     }
 
     /** Pulse preview loop whose speed follows the Tuning slider. */

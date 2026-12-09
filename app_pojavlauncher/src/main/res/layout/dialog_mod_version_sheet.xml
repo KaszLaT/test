@@ -52,7 +52,7 @@
                 android:includeFontPadding="false"
                 android:letterSpacing="0.16"
                 android:text="FILTERS"
-                android:textColor="#5C6068"
+                android:textColor="#606060"
                 android:textSize="8sp"
                 tools:ignore="HardcodedText,SmallSp" />
 
@@ -76,7 +76,7 @@
                     android:includeFontPadding="false"
                     android:paddingHorizontal="11dp"
                     android:text="✓  Fits my profile"
-                    android:textColor="#141519"
+                    android:textColor="#151515"
                     android:textSize="10sp"
                     tools:ignore="HardcodedText" />
 
@@ -93,7 +93,7 @@
                     android:includeFontPadding="false"
                     android:paddingHorizontal="11dp"
                     android:text="All files"
-                    android:textColor="#C9CED8"
+                    android:textColor="#cecece"
                     android:textSize="10sp"
                     tools:ignore="HardcodedText" />
             </LinearLayout>
@@ -107,7 +107,7 @@
                 android:includeFontPadding="false"
                 android:letterSpacing="0.16"
                 android:text="MINECRAFT"
-                android:textColor="#5C6068"
+                android:textColor="#606060"
                 android:textSize="8sp"
                 tools:ignore="HardcodedText,SmallSp" />
 
@@ -128,7 +128,7 @@
                 android:includeFontPadding="false"
                 android:letterSpacing="0.16"
                 android:text="LOADER"
-                android:textColor="#5C6068"
+                android:textColor="#606060"
                 android:textSize="8sp"
                 tools:ignore="HardcodedText,SmallSp" />
 
@@ -143,7 +143,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
                 android:layout_marginTop="14dp"
-                android:background="#20FFFFFF" />
+                android:background="#20ffffff" />
 
             <TextView
                 android:id="@+id/mvs_count"
@@ -151,7 +151,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
                 android:includeFontPadding="false"
-                android:textColor="#8A909C"
+                android:textColor="#909090"
                 android:textSize="9.5sp"
                 tools:text="12 files · 4 fit" />
 
@@ -167,7 +167,7 @@
                 android:letterSpacing="0.06"
                 android:padding="4dp"
                 android:text="Reset filters"
-                android:textColor="#C9CED8"
+                android:textColor="#cecece"
                 android:textSize="9.5sp"
                 tools:ignore="HardcodedText" />
         </LinearLayout>
@@ -211,7 +211,7 @@
                     android:includeFontPadding="false"
                     android:letterSpacing="0.14"
                     android:text="CHOOSE A FILE TO INSTALL"
-                    android:textColor="#8A909C"
+                    android:textColor="#909090"
                     android:textSize="8.5sp"
                     tools:ignore="HardcodedText,SmallSp" />
 
@@ -224,7 +224,7 @@
                     android:fontFamily="sans-serif-medium"
                     android:includeFontPadding="false"
                     android:maxLines="1"
-                    android:textColor="#F4F6F9"
+                    android:textColor="#f6f6f6"
                     android:textSize="15sp"
                     tools:text="Sodium" />
             </LinearLayout>
@@ -239,7 +239,7 @@
                 android:includeFontPadding="false"
                 android:letterSpacing="0.04"
                 android:paddingHorizontal="10dp"
-                android:textColor="#141519"
+                android:textColor="#151515"
                 android:textSize="9sp"
                 tools:text="MC 1.21.1 · Fabric" />
 
@@ -254,7 +254,7 @@
                 android:gravity="center"
                 android:includeFontPadding="false"
                 android:text="×"
-                android:textColor="#B9BEC7"
+                android:textColor="#bebebe"
                 android:textSize="17sp"
                 tools:ignore="HardcodedText" />
         </LinearLayout>
@@ -262,7 +262,7 @@
         <View
             android:layout_width="match_parent"
             android:layout_height="1dp"
-            android:background="#1AFFFFFF" />
+            android:background="#1affffff" />
 
         <!-- file rows -->
         <ScrollView
@@ -309,7 +309,7 @@
                     android:includeFontPadding="false"
                     android:letterSpacing="0.14"
                     android:text="SELECTED"
-                    android:textColor="#5C6068"
+                    android:textColor="#606060"
                     android:textSize="7.5sp"
                     tools:ignore="HardcodedText,SmallSp" />
 
@@ -321,7 +321,7 @@
                     android:ellipsize="middle"
                     android:includeFontPadding="false"
                     android:maxLines="1"
-                    android:textColor="#F4F6F9"
+                    android:textColor="#f6f6f6"
                     android:textSize="11sp"
                     tools:text="sodium-fabric-0.6.0+mc1.21.1.jar" />
 
@@ -333,7 +333,7 @@
                     android:ellipsize="end"
                     android:includeFontPadding="false"
                     android:maxLines="1"
-                    android:textColor="#8A909C"
+                    android:textColor="#909090"
                     android:textSize="9sp"
                     tools:text="1.21.1  ·  Fabric, Quilt" />
             </LinearLayout>
@@ -352,7 +352,7 @@
                 android:letterSpacing="0.08"
                 android:paddingHorizontal="18dp"
                 android:text="USE THIS FILE"
-                android:textColor="#141519"
+                android:textColor="#151515"
                 android:textSize="10.5sp"
                 tools:ignore="HardcodedText" />
         </LinearLayout>

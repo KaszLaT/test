@@ -5,19 +5,19 @@
     <item>
         <shape android:shape="rectangle">
             <corners android:radius="22dp" />
-            <gradient android:angle="270" android:startColor="#1D1F26" android:endColor="#121318" />
+            <gradient android:angle="270" android:startColor="#1f1f1f" android:endColor="#131313" />
         </shape>
     </item>
     <item>
         <shape android:shape="rectangle">
             <corners android:radius="22dp" />
-            <stroke android:width="1.2dp" android:color="#3A3E48" />
+            <stroke android:width="1.2dp" android:color="#3e3e3e" />
         </shape>
     </item>
     <item android:bottom="1dp" android:left="18dp" android:right="18dp" android:top="1dp">
         <shape android:shape="rectangle">
             <corners android:radius="22dp" />
-            <gradient android:angle="270" android:startColor="#00FFFFFF" android:centerColor="#00FFFFFF" android:endColor="#14FFFFFF" />
+            <gradient android:angle="270" android:startColor="#00ffffff" android:centerColor="#00ffffff" android:endColor="#14ffffff" />
         </shape>
     </item>
 </layer-list>

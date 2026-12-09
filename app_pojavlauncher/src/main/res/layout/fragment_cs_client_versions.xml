@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- ═══════════════════════════════════════════════════════════════════
-     CS CLIENT • GRAPHITE v2 — VERSION SELECTOR (brand-new layout pattern)
+     EVARA CLIENT • GRAPHITE v2 — VERSION SELECTOR (brand-new layout pattern)
      A compact brand strip + a horizontal 1-2-3 step rail, then a plain
      full-width version LIST (no big centered hero card).
      IDs + View types preserved:
@@ -45,7 +45,7 @@
                 android:fontFamily="sans-serif-medium"
                 android:gravity="center"
                 android:text="‹"
-                android:textColor="#D2D6DE"
+                android:textColor="#d6d6d6"
                 android:textSize="26sp" />
 
             <LinearLayout
@@ -59,8 +59,8 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:fontFamily="sans-serif-medium"
-                    android:text="New CS Client"
-                    android:textColor="#F4F6F9"
+                    android:text="New Evara Client"
+                    android:textColor="#f6f6f6"
                     android:textSize="17sp" />
 
                 <TextView
@@ -70,7 +70,7 @@
                     android:letterSpacing="0.08"
                     android:layout_marginTop="1dp"
                     android:text="STEP 1 OF 3  •  PICK VERSION"
-                    android:textColor="#9AA0AC"
+                    android:textColor="#a0a0a0"
                     android:textSize="9sp" />
             </LinearLayout>
 
@@ -82,9 +82,9 @@
                     android:layout_width="22dp"
                     android:layout_height="22dp"
                     android:layout_gravity="center"
-                    android:contentDescription="CS Client"
+                    android:contentDescription="Evara Client"
                     android:src="@drawable/cs_logo"
-                    app:tint="#D2D6DE" />
+                    app:tint="#d6d6d6" />
             </FrameLayout>
         </LinearLayout>
 
@@ -106,7 +106,7 @@
                 android:fontFamily="sans-serif-medium"
                 android:gravity="center"
                 android:text="1"
-                android:textColor="#E6E9EF"
+                android:textColor="#e9e9e9"
                 android:textSize="13sp" />
 
             <View
@@ -123,7 +123,7 @@
                 android:fontFamily="sans-serif-medium"
                 android:gravity="center"
                 android:text="2"
-                android:textColor="#8A8F99"
+                android:textColor="#8f8f8f"
                 android:textSize="13sp" />
 
             <View
@@ -140,7 +140,7 @@
                 android:fontFamily="sans-serif-medium"
                 android:gravity="center"
                 android:text="3"
-                android:textColor="#8A8F99"
+                android:textColor="#8f8f8f"
                 android:textSize="13sp" />
         </LinearLayout>
 
@@ -166,7 +166,7 @@
                 android:fontFamily="sans-serif-medium"
                 android:letterSpacing="0.05"
                 android:text="AVAILABLE MINECRAFT VERSIONS"
-                android:textColor="#F4F6F9"
+                android:textColor="#f6f6f6"
                 android:textSize="13sp" />
 
             <TextView
@@ -178,7 +178,7 @@
                 android:letterSpacing="0.05"
                 android:paddingHorizontal="12dp"
                 android:text="FABRIC"
-                android:textColor="#9AA0AC"
+                android:textColor="#a0a0a0"
                 android:textSize="9sp" />
         </LinearLayout>
 
@@ -211,7 +211,7 @@
                 android:layout_height="38dp"
                 android:layout_gravity="center"
                 android:indeterminate="true"
-                android:indeterminateTint="#C9CED8" />
+                android:indeterminateTint="#cecece" />
         </FrameLayout>
     </LinearLayout>
 </FrameLayout>

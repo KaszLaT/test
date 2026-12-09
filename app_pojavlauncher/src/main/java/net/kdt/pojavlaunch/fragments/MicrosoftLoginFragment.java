@@ -123,7 +123,7 @@ public class MicrosoftLoginFragment extends Fragment {
             android.widget.TextView label = mRoot.findViewById(labels[i]);
             boolean on = i <= stepReached;
             if (dot != null) dot.setBackgroundResource(on ? R.drawable.mvs_state_ok : R.drawable.pk_check_dot);
-            if (label != null) label.setTextColor(on ? 0xFFF4F6F9 : 0xFF8A909C);
+            if (label != null) label.setTextColor(on ? 0xFFF6F6F6 : 0xFF909090);
         }
         View progress = mRoot.findViewById(R.id.ms_progress);
         if (progress != null) progress.setVisibility(stepReached >= 1 ? View.GONE : View.VISIBLE);

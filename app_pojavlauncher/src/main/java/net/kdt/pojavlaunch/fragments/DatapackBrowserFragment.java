@@ -171,7 +171,7 @@ public class DatapackBrowserFragment extends Fragment {
             if (chip == null) continue;
             boolean sel = i == mSelectedSort;
             chip.setBackgroundResource(sel ? R.drawable.bg_cs_pill_active : R.drawable.bg_cs_pill_idle);
-            chip.setTextColor(sel ? 0xFF0D0D0D : 0xFF9CA3AF);
+            chip.setTextColor(sel ? 0xFF0D0D0D : 0xFFA2A2A2);
         }
     }
 
@@ -182,7 +182,7 @@ public class DatapackBrowserFragment extends Fragment {
         if (mVersionFilter != null) input.setText(mVersionFilter);
         input.setSelection(input.getText() != null ? input.getText().length() : 0);
         input.setTextColor(0xFFFFFFFF);
-        input.setHintTextColor(0xFF6B7280);
+        input.setHintTextColor(0xFF727272);
         input.setBackgroundResource(R.drawable.bg_cs_input_field);
         int pad = (int) (14 * getResources().getDisplayMetrics().density);
         input.setPadding(pad, pad, pad, pad);

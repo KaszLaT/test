@@ -6,29 +6,29 @@
     android:viewportWidth="24"
     android:viewportHeight="24">
     <path
-        android:fillColor="#F0F0F3"
+        android:fillColor="#f0f0f0"
         android:pathData="M6,2h8l6,6v14H6z" />
     <path
         android:fillColor="#00000000"
-        android:strokeColor="#8A8A96"
+        android:strokeColor="#8b8b8b"
         android:strokeWidth="1.5"
         android:strokeLineJoin="round"
         android:pathData="M6,2h8l6,6v14H6z" />
     <path
         android:fillColor="#00000000"
-        android:strokeColor="#8A8A96"
+        android:strokeColor="#8b8b8b"
         android:strokeWidth="1.5"
         android:strokeLineJoin="round"
         android:pathData="M14,2v6h6" />
     <path
         android:fillColor="#00000000"
-        android:strokeColor="#0E0E11"
+        android:strokeColor="#0e0e0e"
         android:strokeWidth="1.6"
         android:strokeLineCap="round"
         android:pathData="M12,12.5v6" />
     <path
         android:fillColor="#00000000"
-        android:strokeColor="#0E0E11"
+        android:strokeColor="#0e0e0e"
         android:strokeWidth="1.6"
         android:strokeLineCap="round"
         android:strokeLineJoin="round"
